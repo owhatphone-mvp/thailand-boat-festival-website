@@ -259,6 +259,31 @@
   force = true
 
 # Phuket Property Expo domains -> /property (host rules must come before path rules)
+# Final Boarding registration round (from 1 Dec 2026) - same Luma event as /earlybird
+[[redirects]]
+  from = "https://propertyexpophuket.com/finalboarding"
+  to = "https://luma.com/phuket-property-expo"
+  status = 302
+  force = true
+
+[[redirects]]
+  from = "http://propertyexpophuket.com/finalboarding"
+  to = "https://luma.com/phuket-property-expo"
+  status = 302
+  force = true
+
+[[redirects]]
+  from = "https://www.propertyexpophuket.com/finalboarding"
+  to = "https://luma.com/phuket-property-expo"
+  status = 302
+  force = true
+
+[[redirects]]
+  from = "http://www.propertyexpophuket.com/finalboarding"
+  to = "https://luma.com/phuket-property-expo"
+  status = 302
+  force = true
+
 # Early Bird registration on Luma (Phuket Property Expo event)
 [[redirects]]
   from = "https://propertyexpophuket.com/earlybird"
@@ -516,6 +541,19 @@
 [[redirects]]
   from = "/property/facebook"
   to = "https://www.facebook.com/profile.php?id=61594883987623"
+  status = 302
+  force = true
+
+# Final Boarding registration round (from 1 Dec 2026)
+[[redirects]]
+  from = "/finalboarding"
+  to = "https://luma.com/pa711ooy"
+  status = 302
+  force = true
+
+[[redirects]]
+  from = "/property/finalboarding"
+  to = "https://luma.com/phuket-property-expo"
   status = 302
   force = true
 
