@@ -6,7 +6,7 @@
 - 1st edition. The luxury property show inside Thailand Boat Festival 2027.
 - 14–17 January 2027, 13:00–19:00 daily (festival docks 14:00–21:00).
 - White House hall (air-conditioned, 50 × 20 m), Boat Lagoon Marina, steps from the docks; 9 km from Phuket Town, ~20 min from the airport.
-- Entry by registration, no ticket. One registration, through either event, admits to both. Early Bird closes 30 November 2026: https://thailandboatfestival.com/property/earlybird
+- Entry by registration, no ticket. One registration, through either event, admits to both. Final Boarding registration (the round after Early Bird) closes 30 December 2026: https://thailandboatfestival.com/property/finalboarding
 - Site: https://thailandboatfestival.com/property (Thai: /property/th) · 3D walkthrough of the hall: https://thailandboatfestival.com/property/3d/ · Facebook: https://www.facebook.com/profile.php?id=61594883987623
 - Organised by M Vision PCL, co-organised with Dr. Phongthon Tharachai (PP Richer is Better).
 - Contact (OK to share when asked): info@propertyexpophuket.com

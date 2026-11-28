@@ -73,6 +73,12 @@
   force = true
 
 [[redirects]]
+  from = "https://thailandpropertyexpo.com/finalboarding"
+  to = "https://luma.com/phuket-property-expo"
+  status = 302
+  force = true
+
+[[redirects]]
   from = "https://thailandpropertyexpo.com/th"
   to = "https://www.thailandboatfestival.com/property/th/"
   status = 301
@@ -92,6 +98,12 @@
 
 [[redirects]]
   from = "http://thailandpropertyexpo.com/earlybird"
+  to = "https://luma.com/phuket-property-expo"
+  status = 302
+  force = true
+
+[[redirects]]
+  from = "http://thailandpropertyexpo.com/finalboarding"
   to = "https://luma.com/phuket-property-expo"
   status = 302
   force = true
@@ -121,6 +133,12 @@
   force = true
 
 [[redirects]]
+  from = "https://www.thailandpropertyexpo.com/finalboarding"
+  to = "https://luma.com/phuket-property-expo"
+  status = 302
+  force = true
+
+[[redirects]]
   from = "https://www.thailandpropertyexpo.com/th"
   to = "https://www.thailandboatfestival.com/property/th/"
   status = 301
@@ -140,6 +158,12 @@
 
 [[redirects]]
   from = "http://www.thailandpropertyexpo.com/earlybird"
+  to = "https://luma.com/phuket-property-expo"
+  status = 302
+  force = true
+
+[[redirects]]
+  from = "http://www.thailandpropertyexpo.com/finalboarding"
   to = "https://luma.com/phuket-property-expo"
   status = 302
   force = true
@@ -316,7 +340,19 @@
   force = true
 
 [[redirects]]
+  from = "https://phuketpropertyxpo.com/finalboarding"
+  to = "https://luma.com/phuket-property-expo"
+  status = 302
+  force = true
+
+[[redirects]]
   from = "http://phuketpropertyxpo.com/earlybird"
+  to = "https://luma.com/phuket-property-expo"
+  status = 302
+  force = true
+
+[[redirects]]
+  from = "http://phuketpropertyxpo.com/finalboarding"
   to = "https://luma.com/phuket-property-expo"
   status = 302
   force = true
@@ -328,7 +364,19 @@
   force = true
 
 [[redirects]]
+  from = "https://www.phuketpropertyxpo.com/finalboarding"
+  to = "https://luma.com/phuket-property-expo"
+  status = 302
+  force = true
+
+[[redirects]]
   from = "http://www.phuketpropertyxpo.com/earlybird"
+  to = "https://luma.com/phuket-property-expo"
+  status = 302
+  force = true
+
+[[redirects]]
+  from = "http://www.phuketpropertyxpo.com/finalboarding"
   to = "https://luma.com/phuket-property-expo"
   status = 302
   force = true
@@ -570,13 +618,37 @@
   force = true
 
 [[redirects]]
+  from = "/PPXfinalboarding"
+  to = "https://luma.com/phuket-property-expo"
+  status = 302
+  force = true
+
+[[redirects]]
   from = "/earlybird"
   to = "https://luma.com/pa711ooy"
   status = 302
   force = true
 
 [[redirects]]
+  from = "/final-boarding"
+  to = "https://luma.com/pa711ooy"
+  status = 302
+  force = true
+
+[[redirects]]
+  from = "/FinalBoarding"
+  to = "https://luma.com/pa711ooy"
+  status = 302
+  force = true
+
+[[redirects]]
   from = "/TBFearlybird"
+  to = "https://luma.com/pa711ooy"
+  status = 302
+  force = true
+
+[[redirects]]
+  from = "/TBFfinalboarding"
   to = "https://luma.com/pa711ooy"
   status = 302
   force = true

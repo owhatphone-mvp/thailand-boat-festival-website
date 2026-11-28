@@ -13,7 +13,7 @@
     var a = e.target.closest && e.target.closest('a[href]');
     if (!a) return;
     var h = a.getAttribute('href') || '';
-    if (!/\/earlybird\b/.test(h)) return;
+    if (!/\/(earlybird|finalboarding)\b/.test(h)) return;
     gtag('event', 'register_click', { pass_type: 'earlybird', page_lang: document.documentElement.lang, page_section: 'property_expo', transport_type: 'beacon' });
     gtag('event', 'conversion', { send_to: 'AW-18503297653/76DYCIzI2JYdEPXUh_dE', value: 1.0, currency: 'THB', transport_type: 'beacon' });
   }, true);
@@ -104,7 +104,7 @@
         <div><dt>{{f4t}}</dt><dd>{{f4s}}</dd></div>
       </dl>
       <div class="doors">
-        <a class="door door-visit" href="/property/earlybird"><span class="door-h">{{door_v_h}}</span><span class="door-s">{{door_v_s}}</span></a>
+        <a class="door door-visit" href="/property/finalboarding"><span class="door-h">{{door_v_h}}</span><span class="door-s">{{door_v_s}}</span></a>
         <a class="door door-exhibit" href="#exhibit"><span class="door-h">{{door_e_h}}</span><span class="door-s">{{door_e_s}}</span></a>
       </div>
     </div>
@@ -146,7 +146,7 @@
         <li><span>{{h_fest}}</span><b>14:00–21:00</b></li>
       </ul>
       <p class="both">{{a1_plain}}</p>
-      <a class="btn" href="/property/earlybird">{{cta1}}</a>
+      <a class="btn" href="/property/finalboarding">{{cta1}}</a>
     </div>
   </div>
 </section>
@@ -252,7 +252,7 @@
     <div class="foot-brand">
       <img src="/property/assets/logo-horizontal-reversed.svg" alt="Phuket Property Expo" width="198" height="40" loading="lazy">
       <p>{{foot_p}}</p>
-      <a class="btn btn-plaque" href="/property/earlybird">{{cta1}}</a>
+      <a class="btn btn-plaque" href="/property/finalboarding">{{cta1}}</a>
     </div>
     <div>
       <h2>{{org}}</h2>
@@ -273,7 +273,7 @@
   </div>
 </footer>
 <div class="dock" id="dock" hidden>
-  <a class="dock-a dock-primary" href="/property/earlybird">{{dock_visit}}</a>
+  <a class="dock-a dock-primary" href="/property/finalboarding">{{dock_visit}}</a>
   <a class="dock-a" href="#exhibit">{{dock_exhibit}}</a>
 </div>
 </body>

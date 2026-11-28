@@ -688,17 +688,17 @@ function formatBot(text) {
 }
 // Big tap targets under the reply when Sand gives the registration or VIP link.
 const CTA_LABELS = {
-    en: { eb: 'Register Early Bird', vip: 'Get your VIP Pass', ppx: 'Register: Property Expo', broker: 'Broker registration' },
-    th: { eb: 'ลงทะเบียน Early Bird', vip: 'ซื้อบัตร VIP Pass', ppx: 'ลงทะเบียน งานอสังหาภูเก็ต', broker: 'ลงทะเบียนโบรกเกอร์' },
-    zh: { eb: '早鸟登记', vip: '购买 VIP 通行证', ppx: '房产展登记', broker: '经纪人登记' }
+    en: { eb: 'Register: Final Boarding', vip: 'Get your VIP Pass', ppx: 'Register: Property Expo', broker: 'Broker registration' },
+    th: { eb: 'ลงทะเบียน Final Boarding', vip: 'ซื้อบัตร VIP Pass', ppx: 'ลงทะเบียน งานอสังหาภูเก็ต', broker: 'ลงทะเบียนโบรกเกอร์' },
+    zh: { eb: '最后登船登记', vip: '购买 VIP 通行证', ppx: '房产展登记', broker: '经纪人登记' }
 };
 function addCtas(text) {
     const lang = /[\u0E00-\u0E7F]/.test(text) ? 'th' : /[\u4E00-\u9FFF]/.test(text) ? 'zh' : (CTA_LABELS[currentLang] ? currentLang : 'en');
     const L = CTA_LABELS[lang] || CTA_LABELS.en;
     const found = [];
-    if (/thailandboatfestival\.com\/(?:earlybird|register|TBFearlybird)\b/i.test(text)) found.push(['eb', 'https://thailandboatfestival.com/earlybird', '']);
+    if (/thailandboatfestival\.com\/(?:finalboarding|earlybird|register|TBFearlybird|TBFfinalboarding)\b/i.test(text)) found.push(['eb', 'https://thailandboatfestival.com/finalboarding', '']);
     if (/thailandboatfestival\.com\/vip\b/i.test(text)) found.push(['vip', 'https://thailandboatfestival.com/vip', 'gold']);
-    if (/thailandboatfestival\.com\/property\/earlybird\b/i.test(text)) found.push(['ppx', 'https://thailandboatfestival.com/property/earlybird', '']);
+    if (/thailandboatfestival\.com\/property\/(?:finalboarding|earlybird)\b/i.test(text)) found.push(['ppx', 'https://thailandboatfestival.com/property/finalboarding', '']);
     if (/thailandboatfestival\.com\/broker\b/i.test(text)) found.push(['broker', 'https://thailandboatfestival.com/broker', '']);
     if (!found.length) return;
     const row = document.createElement('div');

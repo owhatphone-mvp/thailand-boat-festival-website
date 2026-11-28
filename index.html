@@ -14,7 +14,7 @@
     var a = e.target.closest && e.target.closest('a[href]');
     if (!a) return;
     var h = a.getAttribute('href') || '';
-    var kind = /\/earlybird\b/.test(h) ? 'earlybird' : (/\/vip\b/.test(h) ? 'vip' : null);
+    var kind = /\/(earlybird|finalboarding)\b/.test(h) ? 'earlybird' : (/\/vip\b/.test(h) ? 'vip' : null);
     if (!kind) return;
     gtag('event', 'register_click', { pass_type: kind, page_lang: document.documentElement.lang, transport_type: 'beacon' });
     if (kind === 'earlybird') gtag('event', 'conversion', { send_to: 'AW-18503297653/76DYCIzI2JYdEPXUh_dE', value: 1.0, currency: 'THB', transport_type: 'beacon' });
@@ -23,7 +23,7 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Thailand Boat Festival 2027 · Boat Show &amp; Yacht Show in Phuket, Thailand</title>
-<meta name="description" content="Thailand boat show and yacht show in Phuket, 14–17 January 2027 at Boat Lagoon Marina. 50+ yachts in the water, 100+ booths on land. Register by 30 Nov 2026 for complimentary entry.">
+<meta name="description" content="Thailand boat show and yacht show in Phuket, 14–17 January 2027 at Boat Lagoon Marina. 50+ yachts in the water, 100+ booths on land. Register by 30 Dec 2026 for complimentary entry.">
 <meta property="og:title" content="Thailand Boat Festival 2027">
 <meta property="og:description" content="Boat show and yacht show in the heart of Phuket, Thailand. 14–17 January 2027 · Boat Lagoon Marina.">
 <meta property="og:type" content="website">
@@ -50,7 +50,7 @@
     "TBF 2027",
     "Phuket Boat Festival 2027"
   ],
-  "description": "Boat show, yacht show and lifestyle festival at Boat Lagoon Marina, Phuket, Thailand, 14–17 January 2027, daily 14:00–21:00. 50+ yachts in the water and 100+ booths on land with supercars, luxury property, private aviation, marine equipment and lifestyle brands. Early Bird registration by 30 Nov 2026 gives complimentary entry all 4 days.",
+  "description": "Boat show, yacht show and lifestyle festival at Boat Lagoon Marina, Phuket, Thailand, 14–17 January 2027, daily 14:00–21:00. 50+ yachts in the water and 100+ booths on land with supercars, luxury property, private aviation, marine equipment and lifestyle brands. Final Boarding registration by 30 Dec 2026 gives complimentary entry all 4 days.",
   "startDate": "2027-01-14T14:00:00+07:00",
   "endDate": "2027-01-17T21:00:00+07:00",
   "eventStatus": "https://schema.org/EventScheduled",
@@ -105,13 +105,13 @@
   "offers": [
     {
       "@type": "Offer",
-      "name": "Early Bird 4-Day Pass",
+      "name": "Final Boarding 4-Day Pass",
       "price": "0",
       "priceCurrency": "THB",
       "availability": "https://schema.org/InStock",
       "validFrom": "2026-10-01T00:00:00+07:00",
-      "validThrough": "2026-11-30T23:59:00+07:00",
-      "url": "https://thailandboatfestival.com/earlybird"
+      "validThrough": "2026-12-30T23:59:00+07:00",
+      "url": "https://thailandboatfestival.com/finalboarding"
     },
     {
       "@type": "Offer",
@@ -471,7 +471,7 @@ footer .legal{grid-column:1/-1;border-top:1px solid #163946;padding-top:20px;fon
    "name": "How much is entry?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Register for the Early Bird 4-Day Pass by 30 November 2026 and entry is complimentary for all four days (worth 400 THB). The VIP Pass is 3,900 THB including VAT until 31 December 2026 (regular 5,500 THB). Get your Early Bird Pass."
+    "text": "Register for the Final Boarding 4-Day Pass by 30 December 2026 and entry is complimentary for all four days (worth 400 THB). The VIP Pass is 3,900 THB including VAT until 31 December 2026 (regular 5,500 THB). Get your Final Boarding Pass."
    }
   },
   {
@@ -525,7 +525,7 @@ footer .legal{grid-column:1/-1;border-top:1px solid #163946;padding-top:20px;fon
       <a href="#contact">Contact</a>
       <a href="/th/" hreflang="th" lang="th">ภาษาไทย</a>
     </nav>
-    <a class="btn btn-primary" href="/earlybird">Early Bird Pass</a>
+    <a class="btn btn-primary" href="/finalboarding">Final Boarding Pass</a>
   </div>
 </header>
 
@@ -537,10 +537,10 @@ footer .legal{grid-column:1/-1;border-top:1px solid #163946;padding-top:20px;fon
     <h1>The boat festival<em>in the heart of Phuket</em></h1>
     <p class="lede">50+ yachts in the water, 100+ booths on land and a resort hotel inside the marina. Four days at Boat Lagoon, 9 km from Phuket Town.<span class="th" lang="th">เรือยอชท์ในน้ำ 50+ ลำ บูธบนบก 100+ บูธ และรีสอร์ตในมารีน่า 4 วันที่ Boat Lagoon ห่างตัวเมืองภูเก็ต 9 กม.</span></p>
     <div class="ctas">
-      <a class="btn btn-primary" href="/earlybird">Get Your Early Bird Pass <span class="arr">→</span></a>
+      <a class="btn btn-primary" href="/finalboarding">Get Your Final Boarding Pass <span class="arr">→</span></a>
       <a class="btn btn-ghost" href="#exhibit">Exhibit at TBF 2027</a>
     </div>
-    <p class="note mono">Complimentary entry, all 4 days (worth 400 THB) · Until 30 Nov 2026<span class="th" lang="th">ลงทะเบียนล่วงหน้า เข้างานฟรีทั้ง 4 วัน (มูลค่า 400 บาท) ถึง 30 พ.ย. 2569</span></p>
+    <p class="note mono">Complimentary entry, all 4 days (worth 400 THB) · Until 30 Dec 2026<span class="th" lang="th">ลงทะเบียนล่วงหน้า เข้างานฟรีทั้ง 4 วัน (มูลค่า 400 บาท) ถึง 30 ธ.ค. 2569</span></p>
   </div>
   <div class="chartline">
     <div class="wrap">
@@ -804,12 +804,12 @@ footer .legal{grid-column:1/-1;border-top:1px solid #163946;padding-top:20px;fon
     </div>
     <div class="passes">
       <div class="pass">
-        <span class="mono">Early Bird · until 30 Nov 2026</span>
+        <span class="mono">Final Boarding · until 30 Dec 2026</span>
         <h3>4-Day Pass</h3>
         <div class="price">Complimentary<small>worth 400 THB</small></div>
         <ul><li>Entry all four days, 14–17 January 2027</li><li>Docks, yachts and land exhibition</li><li>Register once, confirmation by email</li></ul>
         <p class="th" lang="th" style="font-size:.85rem;margin:0 0 8px;color:var(--muted)">เข้างานฟรีทั้ง 4 วัน (มูลค่า 400 บาท) ทั้งท่าเรือ เรือยอชท์ และนิทรรศการบนบก ลงทะเบียนครั้งเดียว ยืนยันทางอีเมล</p>
-        <a class="btn btn-ink" href="/earlybird">Get Your Early Bird Pass</a>
+        <a class="btn btn-ink" href="/finalboarding">Get Your Final Boarding Pass</a>
       </div>
       <div class="pass featured">
         <span class="mono">VIP · Early Bird until 31 Dec 2026</span>
@@ -849,7 +849,7 @@ footer .legal{grid-column:1/-1;border-top:1px solid #163946;padding-top:20px;fon
       <details><summary>Who organises Thailand Boat Festival 2027?</summary>
         <p>M Vision Public Company Limited, with co-organising partner <a href="/co-organiser/">Dr. Phongthon Tharachai</a> of PP Richer is Better (ปป รวยกว่าย่อมดีกว่า), which is also the festival's Exclusive Media Partner.</p></details>
       <details><summary>How much is entry?</summary>
-        <p>Register for the Early Bird 4-Day Pass by 30 November 2026 and entry is complimentary for all four days (worth 400 THB). The VIP Pass is 3,900 THB including VAT until 31 December 2026 (regular 5,500 THB). <a href="/earlybird">Get your Early Bird Pass</a>.</p></details>
+        <p>Register for the Final Boarding 4-Day Pass by 30 December 2026 and entry is complimentary for all four days (worth 400 THB). The VIP Pass is 3,900 THB including VAT until 31 December 2026 (regular 5,500 THB). <a href="/finalboarding">Get your Final Boarding Pass</a>.</p></details>
       <details><summary>What is there to see?</summary>
         <p>50+ yachts in the water across five docks, from day boats to yachts of about 29 m, and 100+ booths on land with supercars and luxury cars, coastal real estate, private aviation, marine equipment and lifestyle brands. The 2027 line-up is announced as brands confirm.</p></details>
       <details><summary>Can I see the yachts up close?</summary>

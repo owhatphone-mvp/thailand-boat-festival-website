@@ -14,7 +14,7 @@
     var a = e.target.closest && e.target.closest('a[href]');
     if (!a) return;
     var h = a.getAttribute('href') || '';
-    var kind = /\/earlybird\b/.test(h) ? 'earlybird' : (/\/vip\b/.test(h) ? 'vip' : null);
+    var kind = /\/(earlybird|finalboarding)\b/.test(h) ? 'earlybird' : (/\/vip\b/.test(h) ? 'vip' : null);
     if (!kind) return;
     gtag('event', 'register_click', { pass_type: kind, page_lang: document.documentElement.lang, transport_type: 'beacon' });
     if (kind === 'earlybird') gtag('event', 'conversion', { send_to: 'AW-18503297653/76DYCIzI2JYdEPXUh_dE', value: 1.0, currency: 'THB', transport_type: 'beacon' });
@@ -23,9 +23,9 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>งานเรือ งานแสดงเรือยอชท์ ภูเก็ต 14–17 ม.ค. 2570 · Thailand Boat Festival 2027</title>
-<meta name="description" content="งานเรือและงานแสดงเรือยอชท์ (boat show) ใจกลางภูเก็ต 14–17 ม.ค. 2570 ที่ Boat Lagoon Marina เรือในน้ำ 50+ ลำ บูธบนบก 100+ บูธ ลงทะเบียนภายใน 30 พ.ย. 2569 เข้างานฟรีทั้ง 4 วัน">
+<meta name="description" content="งานเรือและงานแสดงเรือยอชท์ (boat show) ใจกลางภูเก็ต 14–17 ม.ค. 2570 ที่ Boat Lagoon Marina เรือในน้ำ 50+ ลำ บูธบนบก 100+ บูธ ลงทะเบียนภายใน 30 ธ.ค. 2569 เข้างานฟรีทั้ง 4 วัน">
 <meta property="og:title" content="Thailand Boat Festival 2027 · งานแสดงเรือยอชท์ ภูเก็ต">
-<meta property="og:description" content="14–17 มกราคม 2570 · Boat Lagoon Marina ภูเก็ต · ลงทะเบียน Early Bird เข้างานฟรีทั้ง 4 วัน">
+<meta property="og:description" content="14–17 มกราคม 2570 · Boat Lagoon Marina ภูเก็ต · ลงทะเบียน Final Boarding เข้างานฟรีทั้ง 4 วัน">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://thailandboatfestival.com/th/">
 <meta property="og:image" content="https://thailandboatfestival.com/images/7.jpg">
@@ -50,7 +50,7 @@
     "TBF 2027",
     "งานแสดงเรือ Thailand Boat Festival 2027"
   ],
-  "description": "งานแสดงเรือยอชท์และไลฟ์สไตล์ที่ Boat Lagoon Marina ภูเก็ต 14–17 มกราคม 2570 เวลา 14:00–21:00 น. เรือยอชท์ในน้ำ 50+ ลำ บูธบนบก 100+ บูธ ทั้งรถหรู อสังหาฯ หรู เครื่องบินส่วนตัว อุปกรณ์เรือ และแบรนด์ไลฟ์สไตล์ ลงทะเบียน Early Bird ภายใน 30 พ.ย. 2569 เข้างานฟรีทั้ง 4 วัน",
+  "description": "งานแสดงเรือยอชท์และไลฟ์สไตล์ที่ Boat Lagoon Marina ภูเก็ต 14–17 มกราคม 2570 เวลา 14:00–21:00 น. เรือยอชท์ในน้ำ 50+ ลำ บูธบนบก 100+ บูธ ทั้งรถหรู อสังหาฯ หรู เครื่องบินส่วนตัว อุปกรณ์เรือ และแบรนด์ไลฟ์สไตล์ ลงทะเบียน Final Boarding ภายใน 30 ธ.ค. 2569 เข้างานฟรีทั้ง 4 วัน",
   "startDate": "2027-01-14T14:00:00+07:00",
   "endDate": "2027-01-17T21:00:00+07:00",
   "eventStatus": "https://schema.org/EventScheduled",
@@ -105,13 +105,13 @@
   "offers": [
     {
       "@type": "Offer",
-      "name": "Early Bird 4-Day Pass",
+      "name": "Final Boarding 4-Day Pass",
       "price": "0",
       "priceCurrency": "THB",
       "availability": "https://schema.org/InStock",
       "validFrom": "2026-10-01T00:00:00+07:00",
-      "validThrough": "2026-11-30T23:59:00+07:00",
-      "url": "https://thailandboatfestival.com/earlybird"
+      "validThrough": "2026-12-30T23:59:00+07:00",
+      "url": "https://thailandboatfestival.com/finalboarding"
     },
     {
       "@type": "Offer",
@@ -472,7 +472,7 @@ body{font-family:"Noto Sans Thai",var(--display)}
    "name": "เข้างานต้องเสียเงินไหม",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "ลงทะเบียน Early Bird ภายใน 30 พฤศจิกายน 2569 เข้างานฟรีทั้ง 4 วัน (มูลค่า 400 บาท) ส่วนบัตร VIP ราคา 3,900 บาท รวม VAT ถึง 31 ธันวาคม 2569 (ราคาปกติ 5,500 บาท) ลงทะเบียน Early Bird"
+    "text": "ลงทะเบียน Final Boarding ภายใน 30 ธันวาคม 2569 เข้างานฟรีทั้ง 4 วัน (มูลค่า 400 บาท) ส่วนบัตร VIP ราคา 3,900 บาท รวม VAT ถึง 31 ธันวาคม 2569 (ราคาปกติ 5,500 บาท) ลงทะเบียน Final Boarding"
    }
   },
   {
@@ -526,7 +526,7 @@ body{font-family:"Noto Sans Thai",var(--display)}
       <a href="#contact">ติดต่อ</a>
       <a href="/" hreflang="en" lang="en">English</a>
     </nav>
-    <a class="btn btn-primary" href="/earlybird">ลงทะเบียน Early Bird</a>
+    <a class="btn btn-primary" href="/finalboarding">ลงทะเบียน Final Boarding</a>
   </div>
 </header>
 
@@ -538,10 +538,10 @@ body{font-family:"Noto Sans Thai",var(--display)}
     <h1 lang="th">งานแสดงเรือยอชท์<em>ใจกลางภูเก็ต</em></h1>
     <p class="lede">Thailand Boat Festival 2027 · 14–17 มกราคม 2570 ที่ Boat Lagoon Marina ภูเก็ต เรือยอชท์ลอยลำในน้ำ 50+ ลำ บูธบนบก 100+ บูธ และรีสอร์ตในมารีน่า ตลอด 4 วัน ห่างตัวเมืองภูเก็ตเพียง 9 กม.</p>
     <div class="ctas">
-      <a class="btn btn-primary" href="/earlybird">ลงทะเบียนเข้างานฟรี <span class="arr">→</span></a>
+      <a class="btn btn-primary" href="/finalboarding">ลงทะเบียนเข้างานฟรี <span class="arr">→</span></a>
       <a class="btn btn-ghost" href="#exhibit">สนใจออกงาน TBF 2027</a>
     </div>
-    <p class="note mono">ลงทะเบียนล่วงหน้า เข้างานฟรีทั้ง 4 วัน (มูลค่า 400 บาท) · ถึง 30 พ.ย. 2569</p>
+    <p class="note mono">ลงทะเบียนล่วงหน้า เข้างานฟรีทั้ง 4 วัน (มูลค่า 400 บาท) · ถึง 30 ธ.ค. 2569</p>
   </div>
   <div class="chartline">
     <div class="wrap">
@@ -805,11 +805,11 @@ body{font-family:"Noto Sans Thai",var(--display)}
     </div>
     <div class="passes">
       <div class="pass">
-        <span class="mono">Early Bird · ถึง 30 พ.ย. 2569</span>
+        <span class="mono">Final Boarding · ถึง 30 ธ.ค. 2569</span>
         <h3>บัตร 4 วัน</h3>
         <div class="price">เข้างานฟรี<small>(มูลค่า 400 บาท)</small></div>
         <ul><li>เข้างานได้ทั้ง 4 วัน 14–17 มกราคม 2570</li><li>ท่าเรือ เรือยอชท์ และนิทรรศการบนบก</li><li>ลงทะเบียนครั้งเดียว ยืนยันทางอีเมล</li></ul>
-        <a class="btn btn-ink" href="/earlybird">ลงทะเบียน Early Bird</a>
+        <a class="btn btn-ink" href="/finalboarding">ลงทะเบียน Final Boarding</a>
       </div>
       <div class="pass featured">
         <span class="mono">VIP · ราคา Early Bird ถึง 31 ธ.ค. 2569</span>
@@ -848,7 +848,7 @@ body{font-family:"Noto Sans Thai",var(--display)}
       <details><summary>ใครเป็นผู้จัดงาน Thailand Boat Festival 2027</summary>
         <p>บริษัท เอ็ม วิชั่น จำกัด (มหาชน) ร่วมกับ <a href="/co-organiser/">ดร.พงศ์ธร ธาราไชย</a> (Dr. Phongthon Tharachai) เจ้าของช่อง ปป รวยกว่าย่อมดีกว่า (PP Richer is Better) ในฐานะผู้ร่วมจัดงาน และช่อง ปป รวยกว่าย่อมดีกว่า เป็นพันธมิตรสื่ออย่างเป็นทางการของงาน</p></details>
       <details><summary>เข้างานต้องเสียเงินไหม</summary>
-        <p>ลงทะเบียน Early Bird ภายใน 30 พฤศจิกายน 2569 เข้างานฟรีทั้ง 4 วัน (มูลค่า 400 บาท) ส่วนบัตร VIP ราคา 3,900 บาท รวม VAT ถึง 31 ธันวาคม 2569 (ราคาปกติ 5,500 บาท) <a href="/earlybird">ลงทะเบียน Early Bird</a></p></details>
+        <p>ลงทะเบียน Final Boarding ภายใน 30 ธันวาคม 2569 เข้างานฟรีทั้ง 4 วัน (มูลค่า 400 บาท) ส่วนบัตร VIP ราคา 3,900 บาท รวม VAT ถึง 31 ธันวาคม 2569 (ราคาปกติ 5,500 บาท) <a href="/finalboarding">ลงทะเบียน Final Boarding</a></p></details>
       <details><summary>ในงานมีอะไรให้ชมบ้าง</summary>
         <p>เรือยอชท์ลอยลำในน้ำ 50+ ลำ ใน 5 ท่าจอด ตั้งแต่เรือ day boat ถึงเรือยอชท์ยาวราว 29 เมตร และบูธบนบก 100+ บูธ ทั้งซูเปอร์คาร์และรถหรู อสังหาฯ ริมทะเล เครื่องบินส่วนตัว อุปกรณ์เรือ และแบรนด์ไลฟ์สไตล์ รายชื่อแบรนด์ปี 2027 จะประกาศเมื่อแบรนด์ยืนยัน</p></details>
       <details><summary>ชมเรือได้ใกล้แค่ไหน</summary>

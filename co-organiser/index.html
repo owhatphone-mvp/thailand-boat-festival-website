@@ -14,7 +14,7 @@
     var a = e.target.closest && e.target.closest('a[href]');
     if (!a) return;
     var h = a.getAttribute('href') || '';
-    var kind = /\/earlybird\b/.test(h) ? 'earlybird' : (/\/vip\b/.test(h) ? 'vip' : null);
+    var kind = /\/(earlybird|finalboarding)\b/.test(h) ? 'earlybird' : (/\/vip\b/.test(h) ? 'vip' : null);
     if (!kind) return;
     gtag('event', 'register_click', { pass_type: kind, page_lang: document.documentElement.lang, transport_type: 'beacon' });
     if (kind === 'earlybird') gtag('event', 'conversion', { send_to: 'AW-18503297653/76DYCIzI2JYdEPXUh_dE', value: 1.0, currency: 'THB', transport_type: 'beacon' });
@@ -89,7 +89,7 @@ footer{background:var(--sea);color:var(--contour);padding:28px 16px;font-size:.9
     <div><span class="mono">Venue</span>Boat Lagoon Marina<br>Phuket, Thailand</div>
     <div><span class="mono">Organiser</span>M Vision PCL<br>with Dr. Phongthon Tharachai</div>
   </div>
-  <a class="cta" href="/earlybird">Register for your pass →</a>
+  <a class="cta" href="/finalboarding">Register for your pass →</a>
 </div></section>
 <section class="th" lang="th"><div class="wrap">
   <h2>ดร.พงศ์ธร ธาราไชย ร่วมจัดงาน Thailand Boat Festival 2027</h2>
@@ -104,7 +104,7 @@ footer{background:var(--sea);color:var(--contour);padding:28px 16px;font-size:.9
     <div><span class="mono">สถานที่</span>Boat Lagoon Marina<br>ภูเก็ต</div>
     <div><span class="mono">ผู้จัด</span>บมจ. เอ็ม วิชั่น<br>ร่วมกับ ดร.พงศ์ธร ธาราไชย</div>
   </div>
-  <a class="cta" href="/earlybird">ลงทะเบียนเข้างาน →</a>
+  <a class="cta" href="/finalboarding">ลงทะเบียนเข้างาน →</a>
 </div></section>
 </main>
 <footer><div class="wrap">© 2026 Thailand Boat Festival · Organised by M Vision PCL · <a href="/">thailandboatfestival.com</a> · <a href="/th/" lang="th">ภาษาไทย</a></div></footer>
