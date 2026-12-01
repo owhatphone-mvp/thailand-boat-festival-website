@@ -310,6 +310,12 @@ section{padding-block:clamp(64px,9vw,120px)}
 .lookup-msg a{color:var(--foam)}
 .finder .fine{font-size:.8rem;color:var(--contour);margin-top:16px}
 .finder .btn{margin-top:18px}
+.conf27{border:1px solid var(--buoy);padding:20px 22px;margin-bottom:34px}
+.conf27 .mono{color:var(--buoy);display:block;margin-bottom:14px}
+.conf27 ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:10px 30px}
+.conf27 li{font-weight:600;font-variation-settings:"wdth" 118;text-transform:uppercase;font-size:1.12rem;letter-spacing:.02em}
+.conf27 p{margin:14px 0 0;color:var(--contour);font-size:.9rem}
+.lbl26{display:block;color:var(--contour);margin-bottom:14px}
 .priority{margin-top:28px;display:grid;grid-template-columns:auto 1fr;gap:18px;align-items:start;border:1px solid var(--buoy);padding:20px 22px}
 .priority .mono{color:var(--buoy);padding-top:3px}
 .priority p{color:var(--foam)}
@@ -471,7 +477,7 @@ footer .legal{grid-column:1/-1;border-top:1px solid #163946;padding-top:20px;fon
    "name": "How much is entry?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Register for the Final Boarding 4-Day Pass by 30 December 2026 and entry is complimentary for all four days (worth 400 THB). The VIP Pass is 3,900 THB including VAT until 31 December 2026 (regular 5,500 THB). Get your Final Boarding Pass."
+    "text": "Register for the Final Boarding 4-Day Pass by 30 December 2026 and entry is complimentary for all four days. The VIP Pass is 3,900 THB including VAT until 31 December 2026 (regular 5,500 THB). Get your Final Boarding Pass."
    }
   },
   {
@@ -479,7 +485,7 @@ footer .legal{grid-column:1/-1;border-top:1px solid #163946;padding-top:20px;fon
    "name": "What is there to see?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "50+ yachts in the water across five docks, from day boats to yachts of about 29 m, and 100+ booths on land with supercars and luxury cars, coastal real estate, private aviation, marine equipment and lifestyle brands. The 2027 line-up is announced as brands confirm."
+    "text": "50+ yachts in the water across five docks, from day boats to yachts of about 29 m, and 100+ booths on land with supercars and luxury cars, coastal real estate, private aviation, marine equipment and lifestyle brands. Confirmed for 2027 so far: Sunseeker, Prestige, Derani Yachts, V Yachts Asia, Alpha Revati and East Marine Asia, with more announced as brands confirm."
    }
   },
   {
@@ -495,7 +501,7 @@ footer .legal{grid-column:1/-1;border-top:1px solid #163946;padding-top:20px;fon
    "name": "How do I exhibit a boat or take a booth?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Berths are available across Docks C, E, F, G and MC for yachts up to about 29 m. Land booths come in 3 × 3 m, 6 × 6 m and 10 × 4 m, and property developers can exhibit at Phuket Property Expo in the White House hall. 2026 exhibitors choose their berths first, with Early Bird rates on a 50% deposit by 6 November 2026. Email info@thailandboatfestival.com for the berth plan, land plan and rates."
+    "text": "Berths are available across Docks C, E, F, G and MC for yachts up to about 29 m. Land booths come in 3 × 3 m, 6 × 6 m and 10 × 4 m, and property developers can exhibit at Phuket Property Expo in the White House hall. Ask about the berths and booths still available: email info@thailandboatfestival.com for the berth plan, land plan and rates."
    }
   },
   {
@@ -516,11 +522,12 @@ footer .legal{grid-column:1/-1;border-top:1px solid #163946;padding-top:20px;fon
   <div class="wrap">
     <a href="#top" aria-label="Thailand Boat Festival home"><img src="images/cropped-log-01.png" alt="Thailand Boat Festival"></a>
     <nav aria-label="Main">
+      <a href="#visit">Visit &amp; VIP</a>
+      <a href="#lineup">Line-up</a>
       <a href="#marina">The marina</a>
+      <a href="#gallery">2026</a>
       <a href="#exhibit">Exhibit</a>
       <a href="#berths">Berths</a>
-            <a href="#gallery">2026</a>
-      <a href="#visit">Visit &amp; VIP</a>
       <a href="#faq">FAQ</a>
       <a href="#contact">Contact</a>
       <a href="/th/" hreflang="th" lang="th">ภาษาไทย</a>
@@ -538,9 +545,9 @@ footer .legal{grid-column:1/-1;border-top:1px solid #163946;padding-top:20px;fon
     <p class="lede">50+ yachts in the water, 100+ booths on land and a resort hotel inside the marina. Four days at Boat Lagoon, 9 km from Phuket Town.<span class="th" lang="th">เรือยอชท์ในน้ำ 50+ ลำ บูธบนบก 100+ บูธ และรีสอร์ตในมารีน่า 4 วันที่ Boat Lagoon ห่างตัวเมืองภูเก็ต 9 กม.</span></p>
     <div class="ctas">
       <a class="btn btn-primary" href="/finalboarding">Get Your Final Boarding Pass <span class="arr">→</span></a>
-      <a class="btn btn-ghost" href="#exhibit">Exhibit at TBF 2027</a>
+      <a class="btn btn-ghost" href="#visit">Plan your visit</a>
     </div>
-    <p class="note mono">Complimentary entry, all 4 days (worth 400 THB) · Until 30 Dec 2026<span class="th" lang="th">ลงทะเบียนล่วงหน้า เข้างานฟรีทั้ง 4 วัน (มูลค่า 400 บาท) ถึง 30 ธ.ค. 2569</span></p>
+    <p class="note mono">Complimentary entry, all 4 days · Register by 30 Dec 2026<span class="th" lang="th">ลงทะเบียนล่วงหน้า เข้างานฟรีทั้ง 4 วัน ถึง 30 ธ.ค. 2569</span></p>
   </div>
   <div class="chartline">
     <div class="wrap">
@@ -561,52 +568,53 @@ footer .legal{grid-column:1/-1;border-top:1px solid #163946;padding-top:20px;fon
   </div>
 </section>
 
-<section id="marina" style="padding-bottom:0">
+<section id="visit">
   <div class="wrap">
     <div class="head">
-      <div><div class="mono">The venue</div><h2>Land and water in <em>one</em> marina</h2></div>
-      <p>Boat Lagoon is a marina village on Phuket's east coast, with docks, a waterfront promenade, restaurants, shops and a resort hotel in one place. For four days all of it becomes the festival.<span class="th" lang="th">หมู่บ้านมารีน่าฝั่งตะวันออกของภูเก็ต มีท่าเรือ ทางเดินริมน้ำ ร้านอาหาร ร้านค้า และรีสอร์ต ครบในที่เดียว</span></p>
+      <div><div class="mono">Visit</div><h2>Your pass to <em>the docks</em></h2></div>
+      <p>Register once and choose what brings you: visiting, buying, exhibiting, partnering or press. VIP Passes are on sale now: pay by card, Apple Pay or Google Pay and your pass is confirmed straight away.<span class="th" lang="th">ลงทะเบียนครั้งเดียว เลือกได้ว่ามาเพื่อชม ซื้อ ออกบูธ เป็นพาร์ทเนอร์ หรือสื่อมวลชน บัตร VIP เปิดขายแล้ว ชำระผ่านบัตร Apple Pay หรือ Google Pay ได้รับการยืนยันทันที</span></p>
     </div>
-  </div>
-  <figure class="marina-photo"><img src="images/6.jpg" alt="Aerial view of Boat Lagoon Marina at sunset, with the docks, waterfront buildings and the Phuket hills behind"></figure>
-  <div class="wrap">
-    <div class="pillars">
-      <div class="pillar"><span class="mono">On the water</span><div class="big">50+</div><h3>Yachts across five docks</h3><p>From day boats to side-tie berths for yachts of about 29 m. Buyers step aboard and see each yacht as it floats.</p></div>
-      <div class="pillar"><span class="mono">On land</span><div class="big">100+</div><h3>Booths beside the docks</h3><p>Along the waterfront promenade and the main road from the Archway. Room for cars, property, aviation, marine equipment and lifestyle brands.</p></div>
-      <div class="pillar"><span class="mono">Stay</span><div class="big serif">On site</div><h3>A resort hotel inside the marina</h3><p>Exhibitors, captains and buyers walk from their room to the dock, and host clients for dinner without leaving the festival.</p></div>
-      <div class="pillar"><span class="mono">Town</span><div class="big">9 km</div><h3>From Phuket Town</h3><p>Central, on the east coast and the gateway to Phang Nga Bay. Residents and business owners can come straight after work, every evening until 21:00.</p></div>
-    </div>
-  </div>
-</section>
-
-<section id="exhibit">
-  <div class="wrap">
-    <div class="head">
-      <div><div class="mono">Why exhibit</div><h2>Where boating meets the <em>Phuket</em> lifestyle</h2></div>
-      <p>Yacht buyers come for the boats. They stay for the cars, the property and the evening on the promenade, and visitors who came for the evening often leave with a boat in mind.<span class="th" lang="th">ผู้ซื้อเรือมาเพื่อดูเรือ และอยู่ต่อเพื่อรถ อสังหาฯ และบรรยากาศยามค่ำริมทางเดินมารีน่า</span></p>
-    </div>
-    <div class="why-grid">
-      <figure class="why-photo" style="margin:0">
-        <img src="images/4.jpg" alt="Buyers and crew on the dock beside exhibiting yachts, Thailand Boat Festival 2026">
-        <figcaption class="mono">Docks and land exhibition · TBF 2026</figcaption>
-      </figure>
-      <div class="points">
-        <div class="point"><span class="mono">Land &amp; water</span><div><h3>Boats and the lifestyle around them, side by side</h3><p>Yachts on the docks, supercars, coastal real estate, private aviation and lifestyle brands on land. Each category brings its own clients, and they all walk the same marina.</p></div></div>
-        <div class="point"><span class="mono">Central</span><div><h3>In the heart of Phuket</h3><p>Boat Lagoon is 9 km from Phuket Town. Phuket's residents, business owners and expat community reach the festival in minutes, and the 14:00–21:00 hours suit an after-work visit.</p></div></div>
-        <div class="point"><span class="mono">Hospitality</span><div><h3>Stay where you show</h3><p>The resort hotel and restaurants inside the marina let you host VIP clients, hold meetings and close deals without a transfer.</p></div></div>
-        <div class="point"><span class="mono">In the water</span><div><h3>Step aboard and take a closer look</h3><p>Buyers walk the pontoons and see the yachts up close, in the water. VIP guests can book viewings by appointment.</p></div></div>
-        <div class="point"><span class="mono">In season</span><div><h3>Mid-January, Phuket's peak season</h3><p>January is high season in Phuket, when owners and charter guests are on the island.</p></div></div>
+    <div class="passes">
+      <div class="pass">
+        <span class="mono">Final Boarding · until 30 Dec 2026</span>
+        <h3>4-Day Pass</h3>
+        <div class="price">Complimentary<small>all four days</small></div>
+        <ul><li>Entry all four days, 14–17 January 2027</li><li>Docks, yachts and land exhibition</li><li>Register once, confirmation by email</li></ul>
+        <p class="th" lang="th" style="font-size:.85rem;margin:0 0 8px;color:var(--muted)">เข้างานฟรีทั้ง 4 วัน ทั้งท่าเรือ เรือยอชท์ และนิทรรศการบนบก ลงทะเบียนครั้งเดียว ยืนยันทางอีเมล</p>
+        <a class="btn btn-ink" href="/finalboarding">Get Your Final Boarding Pass</a>
+      </div>
+      <div class="pass featured">
+        <span class="mono" data-vip-tag>VIP · Early Bird until 31 Dec 2026</span>
+        <h3>VIP Pass</h3>
+        <div class="price" data-vip-price>3,900 THB<small>incl. VAT · regular 5,500 THB</small></div>
+        <ul><li>Yacht viewings by appointment</li><li>VIP Lounge by the water, with hosts</li><li>Welcome drink, then free-flow beer, wine and soft drinks with light bites</li><li>VIP entrance</li><li>A TBF 2027 VIP gift</li><li>Entry all four days</li></ul>
+        <p class="th" lang="th" style="font-size:.85rem;margin:0 0 8px">นัดหมายขึ้นชมเรือล่วงหน้า · VIP Lounge ริมน้ำ พร้อมทีมงานดูแล · Welcome drink และ free-flow เบียร์ ไวน์ ซอฟต์ดริงก์ พร้อมของว่าง · ทางเข้า VIP · ของที่ระลึก · เข้างานได้ทั้ง 4 วัน · ราคารวม VAT</p>
+        <p data-vip-refund style="font-size:.8rem;color:var(--contour);margin:0">Prices include VAT. Refundable with notice by 30 Dec 2026, less payment fees.<span class="th" lang="th">ขอคืนเงินได้ หากแจ้งภายใน 30 ธ.ค. 2569 หักค่าธรรมเนียมการชำระเงิน</span></p>
+        <a class="btn btn-primary" href="/vip">Get Your VIP Pass</a>
+      </div>
+      <div class="pass getting">
+        <dl>
+          <div><dt>Address</dt><dd>22/1 Moo 2, Thepkrasattri Rd, Koh Kaew, Phuket 83000</dd></div>
+          <div><dt>From Phuket Town</dt><dd>9 km, a short drive</dd></div>
+          <div><dt>From the airport</dt><dd>About 20 minutes by car</dd></div>
+          <div><dt>Stay</dt><dd>Resort hotel inside the marina</dd></div>
+          <div><dt>Parking</dt><dd>On-site parking for all guests</dd></div>
+          <div><dt>By sea</dt><dd>Boat Lagoon channel, Ao Tha Rua · VHF 71</dd></div>
+        </dl>
+        <a class="btn btn-ink" href="https://maps.google.com/?q=Phuket+Boat+Lagoon" style="margin-top:20px">Open in Maps</a>
       </div>
     </div>
   </div>
 </section>
 
-<section class="dark">
+<section class="dark" id="lineup">
   <div class="wrap">
     <div class="head">
-      <div><div class="mono">On the dock in 2026</div><h2>The last edition's <em>line-up</em></h2></div>
-      <p>Brands and companies that exhibited at Thailand Boat Festival 2026, on the water and on land. The 2027 line-up is announced as brands confirm.<span class="th" lang="th">แบรนด์และบริษัทที่ร่วมแสดงในงานปี 2026 ทั้งในน้ำและบนบก รายชื่อปี 2027 จะประกาศเมื่อแบรนด์ยืนยัน</span></p>
+      <div><div class="mono">On the dock</div><h2>The <em>line-up</em></h2></div>
+      <p>Brands confirmed for 2027 so far, and the brands and companies that exhibited in 2026, on the water and on land.<span class="th" lang="th">แบรนด์ที่ยืนยันร่วมงานปี 2027 แล้ว และแบรนด์ที่ร่วมแสดงในงานปี 2026 ทั้งในน้ำและบนบก</span></p>
     </div>
+    <div class="conf27"><span class="mono">Confirmed for 2027 so far</span><ul><li>Sunseeker</li><li>Prestige</li><li>Derani Yachts</li><li>V Yachts Asia</li><li>Alpha Revati</li><li>East Marine Asia</li></ul><p>More are announced as brands confirm.</p></div>
+    <span class="mono lbl26">Exhibited in 2026</span>
     <div class="brands">
       <div class="bcol water"><span class="mono">On the water</span><ul>
         <li>Sunseeker<small>DCH Marine</small></li>
@@ -671,6 +679,65 @@ footer .legal{grid-column:1/-1;border-top:1px solid #163946;padding-top:20px;fon
   </div>
 </section>
 
+<section id="marina" style="padding-bottom:0">
+  <div class="wrap">
+    <div class="head">
+      <div><div class="mono">The venue</div><h2>Land and water in <em>one</em> marina</h2></div>
+      <p>Boat Lagoon is a marina village on Phuket's east coast, with docks, a waterfront promenade, restaurants, shops and a resort hotel in one place. For four days all of it becomes the festival.<span class="th" lang="th">หมู่บ้านมารีน่าฝั่งตะวันออกของภูเก็ต มีท่าเรือ ทางเดินริมน้ำ ร้านอาหาร ร้านค้า และรีสอร์ต ครบในที่เดียว</span></p>
+    </div>
+  </div>
+  <figure class="marina-photo"><img src="images/6.jpg" alt="Aerial view of Boat Lagoon Marina at sunset, with the docks, waterfront buildings and the Phuket hills behind"></figure>
+  <div class="wrap">
+    <div class="pillars">
+      <div class="pillar"><span class="mono">On the water</span><div class="big">50+</div><h3>Yachts across five docks</h3><p>From day boats to side-tie berths for yachts of about 29 m. Buyers step aboard and see each yacht as it floats.</p></div>
+      <div class="pillar"><span class="mono">On land</span><div class="big">100+</div><h3>Booths beside the docks</h3><p>Along the waterfront promenade and the main road from the Archway. Room for cars, property, aviation, marine equipment and lifestyle brands.</p></div>
+      <div class="pillar"><span class="mono">Stay</span><div class="big serif">On site</div><h3>A resort hotel inside the marina</h3><p>Exhibitors, captains and buyers walk from their room to the dock, and host clients for dinner without leaving the festival.</p></div>
+      <div class="pillar"><span class="mono">Town</span><div class="big">9 km</div><h3>From Phuket Town</h3><p>Central, on the east coast and the gateway to Phang Nga Bay. Residents and business owners can come straight after work, every evening until 21:00.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="dark" id="gallery">
+  <div class="wrap">
+    <div class="head">
+      <div><div class="mono">Thailand Boat Festival 2026</div><h2>Four days at <em>Boat Lagoon</em></h2></div>
+      <p>Real photos from the last edition, from first light on the pontoons to the marina lit up after dark.<span class="th" lang="th">ภาพจริงจากงานครั้งที่ผ่านมา</span></p>
+    </div>
+    <div class="gallery">
+      <figure class="g1"><img src="images/2-1.jpg" alt="Aerial view of the show docks lit at night, Thailand Boat Festival 2026" loading="lazy"><figcaption>The show docks after dark</figcaption></figure>
+      <figure class="g2"><img src="images/1-1.jpg" alt="Guests aboard and around exhibiting yachts at dusk" loading="lazy"><figcaption>Aboard at dusk</figcaption></figure>
+      <figure class="g3"><img src="images/8.jpg" alt="Flybridge yachts berthed side by side on the show pontoons" loading="lazy"><figcaption>Flybridge row</figcaption></figure>
+      <figure class="g4"><img src="images/9.jpg" alt="Power catamaran and motor yachts on the show dock" loading="lazy"><figcaption>Catamarans &amp; motor yachts</figcaption></figure>
+      <figure class="g5"><img src="images/5.jpg" alt="Visitors on yachts with the Boat Lagoon lighthouse behind" loading="lazy"><figcaption>Boat Lagoon lighthouse</figcaption></figure>
+      <figure class="g6"><img src="images/3-1.jpg" alt="Boat Lagoon Marina at sunset with show boats lit along the docks" loading="lazy"><figcaption>Sunset over the lagoon</figcaption></figure>
+      <figure class="g7"><img src="images/6.jpg" alt="Aerial view of Boat Lagoon Marina and the Phuket hills at sunset" loading="lazy"><figcaption>Boat Lagoon from above</figcaption></figure>
+    </div>
+    <div class="gallery-foot mono"><span>Photos: Thailand Boat Festival 2026</span><a href="https://www.youtube.com/@ThailandBoatFestival">Watch the highlight films →</a></div>
+  </div>
+</section>
+
+<section id="exhibit">
+  <div class="wrap">
+    <div class="head">
+      <div><div class="mono">Why exhibit</div><h2>Where boating meets the <em>Phuket</em> lifestyle</h2></div>
+      <p>Yacht buyers come for the boats. They stay for the cars, the property and the evening on the promenade, and visitors who came for the evening often leave with a boat in mind.<span class="th" lang="th">ผู้ซื้อเรือมาเพื่อดูเรือ และอยู่ต่อเพื่อรถ อสังหาฯ และบรรยากาศยามค่ำริมทางเดินมารีน่า</span></p>
+    </div>
+    <div class="why-grid">
+      <figure class="why-photo" style="margin:0">
+        <img src="images/4.jpg" alt="Buyers and crew on the dock beside exhibiting yachts, Thailand Boat Festival 2026">
+        <figcaption class="mono">Docks and land exhibition · TBF 2026</figcaption>
+      </figure>
+      <div class="points">
+        <div class="point"><span class="mono">Land &amp; water</span><div><h3>Boats and the lifestyle around them, side by side</h3><p>Yachts on the docks, supercars, coastal real estate, private aviation and lifestyle brands on land. Each category brings its own clients, and they all walk the same marina.</p></div></div>
+        <div class="point"><span class="mono">Central</span><div><h3>In the heart of Phuket</h3><p>Boat Lagoon is 9 km from Phuket Town. Phuket's residents, business owners and expat community reach the festival in minutes, and the 14:00–21:00 hours suit an after-work visit.</p></div></div>
+        <div class="point"><span class="mono">Hospitality</span><div><h3>Stay where you show</h3><p>The resort hotel and restaurants inside the marina let you host VIP clients, hold meetings and close deals without a transfer.</p></div></div>
+        <div class="point"><span class="mono">In the water</span><div><h3>Step aboard and take a closer look</h3><p>Buyers walk the pontoons and see the yachts up close, in the water. VIP guests can book viewings by appointment.</p></div></div>
+        <div class="point"><span class="mono">In season</span><div><h3>Mid-January, Phuket's peak season</h3><p>January is high season in Phuket, when owners and charter guests are on the island.</p></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
 <section id="land">
   <div class="wrap">
     <div class="head">
@@ -723,8 +790,8 @@ footer .legal{grid-column:1/-1;border-top:1px solid #163946;padding-top:20px;fon
       </div>
     </div>
     <div class="priority">
-      <span class="mono">Early Bird</span>
-      <p><b>2026 exhibitors choose their berths first,</b> before general booking opens. Early Bird rates apply with a 50% deposit by <b>6 November 2026</b>.</p>
+      <span class="mono">Berths 2027</span>
+      <p><b>Remaining berths are allocated by the TBF team to suit your boat.</b> Tell us your model or size and we send the berth plan and rates.</p>
     </div>
   </div>
 </section>
@@ -777,64 +844,6 @@ footer .legal{grid-column:1/-1;border-top:1px solid #163946;padding-top:20px;fon
   </div>
 </section>
 
-<section class="dark" id="gallery">
-  <div class="wrap">
-    <div class="head">
-      <div><div class="mono">Thailand Boat Festival 2026</div><h2>Four days at <em>Boat Lagoon</em></h2></div>
-      <p>Real photos from the last edition, from first light on the pontoons to the marina lit up after dark.<span class="th" lang="th">ภาพจริงจากงานครั้งที่ผ่านมา</span></p>
-    </div>
-    <div class="gallery">
-      <figure class="g1"><img src="images/2-1.jpg" alt="Aerial view of the show docks lit at night, Thailand Boat Festival 2026" loading="lazy"><figcaption>The show docks after dark</figcaption></figure>
-      <figure class="g2"><img src="images/1-1.jpg" alt="Guests aboard and around exhibiting yachts at dusk" loading="lazy"><figcaption>Aboard at dusk</figcaption></figure>
-      <figure class="g3"><img src="images/8.jpg" alt="Flybridge yachts berthed side by side on the show pontoons" loading="lazy"><figcaption>Flybridge row</figcaption></figure>
-      <figure class="g4"><img src="images/9.jpg" alt="Power catamaran and motor yachts on the show dock" loading="lazy"><figcaption>Catamarans &amp; motor yachts</figcaption></figure>
-      <figure class="g5"><img src="images/5.jpg" alt="Visitors on yachts with the Boat Lagoon lighthouse behind" loading="lazy"><figcaption>Boat Lagoon lighthouse</figcaption></figure>
-      <figure class="g6"><img src="images/3-1.jpg" alt="Boat Lagoon Marina at sunset with show boats lit along the docks" loading="lazy"><figcaption>Sunset over the lagoon</figcaption></figure>
-      <figure class="g7"><img src="images/6.jpg" alt="Aerial view of Boat Lagoon Marina and the Phuket hills at sunset" loading="lazy"><figcaption>Boat Lagoon from above</figcaption></figure>
-    </div>
-    <div class="gallery-foot mono"><span>Photos: Thailand Boat Festival 2026</span><a href="https://www.youtube.com/@ThailandBoatFestival">Watch the highlight films →</a></div>
-  </div>
-</section>
-
-<section id="visit">
-  <div class="wrap">
-    <div class="head">
-      <div><div class="mono">Visit</div><h2>Your pass to <em>the docks</em></h2></div>
-      <p>Register once and choose what brings you: visiting, buying, exhibiting, partnering or press. VIP Passes are on sale now: pay by card, Apple Pay or Google Pay and your pass is confirmed straight away.<span class="th" lang="th">ลงทะเบียนครั้งเดียว เลือกได้ว่ามาเพื่อชม ซื้อ ออกบูธ เป็นพาร์ทเนอร์ หรือสื่อมวลชน บัตร VIP เปิดขายแล้ว ชำระผ่านบัตร Apple Pay หรือ Google Pay ได้รับการยืนยันทันที</span></p>
-    </div>
-    <div class="passes">
-      <div class="pass">
-        <span class="mono">Final Boarding · until 30 Dec 2026</span>
-        <h3>4-Day Pass</h3>
-        <div class="price">Complimentary<small>worth 400 THB</small></div>
-        <ul><li>Entry all four days, 14–17 January 2027</li><li>Docks, yachts and land exhibition</li><li>Register once, confirmation by email</li></ul>
-        <p class="th" lang="th" style="font-size:.85rem;margin:0 0 8px;color:var(--muted)">เข้างานฟรีทั้ง 4 วัน (มูลค่า 400 บาท) ทั้งท่าเรือ เรือยอชท์ และนิทรรศการบนบก ลงทะเบียนครั้งเดียว ยืนยันทางอีเมล</p>
-        <a class="btn btn-ink" href="/finalboarding">Get Your Final Boarding Pass</a>
-      </div>
-      <div class="pass featured">
-        <span class="mono">VIP · Early Bird until 31 Dec 2026</span>
-        <h3>VIP Pass</h3>
-        <div class="price">3,900 THB<small>incl. VAT · regular 5,500 THB</small></div>
-        <ul><li>Yacht viewings by appointment</li><li>VIP Lounge by the water, with hosts</li><li>Welcome drink, then free-flow beer, wine and soft drinks with light bites</li><li>VIP entrance</li><li>A TBF 2027 VIP gift</li><li>Entry all four days</li></ul>
-        <p class="th" lang="th" style="font-size:.85rem;margin:0 0 8px">นัดหมายขึ้นชมเรือล่วงหน้า · VIP Lounge ริมน้ำ พร้อมทีมงานดูแล · Welcome drink และ free-flow เบียร์ ไวน์ ซอฟต์ดริงก์ พร้อมของว่าง · ทางเข้า VIP · ของที่ระลึก · เข้างานได้ทั้ง 4 วัน · ราคารวม VAT</p>
-        <p style="font-size:.8rem;color:var(--contour);margin:0">Prices include VAT. Refundable with notice by 30 Dec 2026, less payment fees.<span class="th" lang="th">ขอคืนเงินได้ หากแจ้งภายใน 30 ธ.ค. 2569 หักค่าธรรมเนียมการชำระเงิน</span></p>
-        <a class="btn btn-primary" href="/vip">Get Your VIP Pass</a>
-      </div>
-      <div class="pass getting">
-        <dl>
-          <div><dt>Address</dt><dd>22/1 Moo 2, Thepkrasattri Rd, Koh Kaew, Phuket 83000</dd></div>
-          <div><dt>From Phuket Town</dt><dd>9 km, a short drive</dd></div>
-          <div><dt>From the airport</dt><dd>About 20 minutes by car</dd></div>
-          <div><dt>Stay</dt><dd>Resort hotel inside the marina</dd></div>
-          <div><dt>Parking</dt><dd>On-site parking for all guests</dd></div>
-          <div><dt>By sea</dt><dd>Boat Lagoon channel, Ao Tha Rua · VHF 71</dd></div>
-        </dl>
-        <a class="btn btn-ink" href="https://maps.google.com/?q=Phuket+Boat+Lagoon" style="margin-top:20px">Open in Maps</a>
-      </div>
-    </div>
-  </div>
-</section>
-
 <section id="faq">
   <div class="wrap">
     <div class="head">
@@ -849,13 +858,13 @@ footer .legal{grid-column:1/-1;border-top:1px solid #163946;padding-top:20px;fon
       <details><summary>Who organises Thailand Boat Festival 2027?</summary>
         <p>M Vision Public Company Limited, with co-organising partner <a href="/co-organiser/">Dr. Phongthon Tharachai</a> of PP Richer is Better (ปป รวยกว่าย่อมดีกว่า), which is also the festival's Exclusive Media Partner.</p></details>
       <details><summary>How much is entry?</summary>
-        <p>Register for the Final Boarding 4-Day Pass by 30 December 2026 and entry is complimentary for all four days (worth 400 THB). The VIP Pass is 3,900 THB including VAT until 31 December 2026 (regular 5,500 THB). <a href="/finalboarding">Get your Final Boarding Pass</a>.</p></details>
+        <p>Register for the Final Boarding 4-Day Pass by 30 December 2026 and entry is complimentary for all four days. The VIP Pass is 3,900 THB including VAT until 31 December 2026 (regular 5,500 THB). <a href="/finalboarding">Get your Final Boarding Pass</a>.</p></details>
       <details><summary>What is there to see?</summary>
-        <p>50+ yachts in the water across five docks, from day boats to yachts of about 29 m, and 100+ booths on land with supercars and luxury cars, coastal real estate, private aviation, marine equipment and lifestyle brands. The 2027 line-up is announced as brands confirm.</p></details>
+        <p>50+ yachts in the water across five docks, from day boats to yachts of about 29 m, and 100+ booths on land with supercars and luxury cars, coastal real estate, private aviation, marine equipment and lifestyle brands. Confirmed for 2027 so far: Sunseeker, Prestige, Derani Yachts, V Yachts Asia, Alpha Revati and East Marine Asia, with more announced as brands confirm.</p></details>
       <details><summary>Can I see the yachts up close?</summary>
         <p>Yes. Visitors walk the floating pontoons and see each yacht up close as it floats. VIP Pass holders can book yacht viewings by appointment.</p></details>
       <details><summary>How do I exhibit a boat or take a booth?</summary>
-        <p>Berths are available across Docks C, E, F, G and MC for yachts up to about 29 m. Land booths come in 3 × 3 m, 6 × 6 m and 10 × 4 m, and property developers can exhibit at <a href="/property/">Phuket Property Expo</a> in the White House hall. 2026 exhibitors choose their berths first, with Early Bird rates on a 50% deposit by 6 November 2026. Email <a href="mailto:info@thailandboatfestival.com">info@thailandboatfestival.com</a> for the berth plan, land plan and rates.</p></details>
+        <p>Berths are available across Docks C, E, F, G and MC for yachts up to about 29 m. Land booths come in 3 × 3 m, 6 × 6 m and 10 × 4 m, and property developers can exhibit at <a href="/property/">Phuket Property Expo</a> in the White House hall. Ask about the berths and booths still available: email <a href="mailto:info@thailandboatfestival.com">info@thailandboatfestival.com</a> for the berth plan, land plan and rates.</p></details>
       <details><summary>Is there parking, and where can I stay?</summary>
         <p>There is on-site parking for all guests, and a resort hotel inside the marina. Arriving by sea, use the Boat Lagoon channel on the rising tide and call the Harbour Master on VHF 71.</p></details>
     </div>
@@ -891,6 +900,14 @@ footer .legal{grid-column:1/-1;border-top:1px solid #163946;padding-top:20px;fon
     <p class="sand">Quick answers in your language, any hour: <a href="/ask-sand">Ask Sand</a></p>
   </div>
 </section>
+<script>
+(function(){var now=Date.now(),L=document.documentElement.lang==='th';
+ function q(s){return document.querySelector(s)}
+ if(now>=Date.parse('2026-12-30T17:00:00Z')){var r=q('[data-vip-refund]');if(r)r.textContent=L?'ราคารวม VAT':'Prices include VAT.';}
+ if(now>=Date.parse('2026-12-31T17:00:00Z')){var t=q('[data-vip-tag]'),p=q('[data-vip-price]');
+  if(t)t.textContent='VIP';if(p)p.innerHTML=L?'5,500 บาท<small>รวม VAT</small>':'5,500 THB<small>incl. VAT</small>';}
+})();
+</script>
 </main>
 
 <footer>

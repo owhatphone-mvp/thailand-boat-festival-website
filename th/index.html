@@ -310,6 +310,12 @@ section{padding-block:clamp(64px,9vw,120px)}
 .lookup-msg a{color:var(--foam)}
 .finder .fine{font-size:.8rem;color:var(--contour);margin-top:16px}
 .finder .btn{margin-top:18px}
+.conf27{border:1px solid var(--buoy);padding:20px 22px;margin-bottom:34px}
+.conf27 .mono{color:var(--buoy);display:block;margin-bottom:14px}
+.conf27 ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:10px 30px}
+.conf27 li{font-weight:600;font-variation-settings:"wdth" 118;text-transform:uppercase;font-size:1.12rem;letter-spacing:.02em}
+.conf27 p{margin:14px 0 0;color:var(--contour);font-size:.9rem}
+.lbl26{display:block;color:var(--contour);margin-bottom:14px}
 .priority{margin-top:28px;display:grid;grid-template-columns:auto 1fr;gap:18px;align-items:start;border:1px solid var(--buoy);padding:20px 22px}
 .priority .mono{color:var(--buoy);padding-top:3px}
 .priority p{color:var(--foam)}
@@ -472,7 +478,7 @@ body{font-family:"Noto Sans Thai",var(--display)}
    "name": "เข้างานต้องเสียเงินไหม",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "ลงทะเบียน Final Boarding ภายใน 30 ธันวาคม 2569 เข้างานฟรีทั้ง 4 วัน (มูลค่า 400 บาท) ส่วนบัตร VIP ราคา 3,900 บาท รวม VAT ถึง 31 ธันวาคม 2569 (ราคาปกติ 5,500 บาท) ลงทะเบียน Final Boarding"
+    "text": "ลงทะเบียน Final Boarding ภายใน 30 ธันวาคม 2569 เข้างานฟรีทั้ง 4 วัน ส่วนบัตร VIP ราคา 3,900 บาท รวม VAT ถึง 31 ธันวาคม 2569 (ราคาปกติ 5,500 บาท) ลงทะเบียน Final Boarding"
    }
   },
   {
@@ -480,7 +486,7 @@ body{font-family:"Noto Sans Thai",var(--display)}
    "name": "ในงานมีอะไรให้ชมบ้าง",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "เรือยอชท์ลอยลำในน้ำ 50+ ลำ ใน 5 ท่าจอด ตั้งแต่เรือ day boat ถึงเรือยอชท์ยาวราว 29 เมตร และบูธบนบก 100+ บูธ ทั้งซูเปอร์คาร์และรถหรู อสังหาฯ ริมทะเล เครื่องบินส่วนตัว อุปกรณ์เรือ และแบรนด์ไลฟ์สไตล์ รายชื่อแบรนด์ปี 2027 จะประกาศเมื่อแบรนด์ยืนยัน"
+    "text": "เรือยอชท์ลอยลำในน้ำ 50+ ลำ ใน 5 ท่าจอด ตั้งแต่เรือ day boat ถึงเรือยอชท์ยาวราว 29 เมตร และบูธบนบก 100+ บูธ ทั้งซูเปอร์คาร์และรถหรู อสังหาฯ ริมทะเล เครื่องบินส่วนตัว อุปกรณ์เรือ และแบรนด์ไลฟ์สไตล์ ยืนยันร่วมงานปี 2027 แล้ว ได้แก่ Sunseeker Prestige Derani Yachts V Yachts Asia Alpha Revati และ East Marine Asia และจะประกาศเพิ่มเมื่อแบรนด์ยืนยัน"
    }
   },
   {
@@ -496,7 +502,7 @@ body{font-family:"Noto Sans Thai",var(--display)}
    "name": "อยากนำเรือมาแสดงหรือออกบูธ ต้องทำอย่างไร",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "มีท่าจอดใน Dock C, E, F, G และ MC สำหรับเรือยาวถึงราว 29 เมตร บูธบนบกขนาด 3 × 3 ม., 6 × 6 ม. และ 10 × 4 ม. และผู้พัฒนาโครงการอสังหาออกบูธได้ที่ Phuket Property Expo ในฮอลล์ White House ผู้ออกงานปี 2026 ได้สิทธิ์เลือกท่าจอดก่อนเปิดจองทั่วไป รับราคา Early Bird เมื่อวางมัดจำ 50% ภายใน 6 พฤศจิกายน 2569 ขอผังและราคาได้ที่ info@thailandboatfestival.com"
+    "text": "มีท่าจอดใน Dock C, E, F, G และ MC สำหรับเรือยาวถึงราว 29 เมตร บูธบนบกขนาด 3 × 3 ม., 6 × 6 ม. และ 10 × 4 ม. และผู้พัฒนาโครงการอสังหาออกบูธได้ที่ Phuket Property Expo ในฮอลล์ White House สอบถามท่าจอดและบูธที่ยังว่าง พร้อมผังและราคาได้ที่ info@thailandboatfestival.com"
    }
   },
   {
@@ -517,11 +523,12 @@ body{font-family:"Noto Sans Thai",var(--display)}
   <div class="wrap">
     <a href="/th/" aria-label="Thailand Boat Festival หน้าแรก"><img src="/images/cropped-log-01.png" alt="Thailand Boat Festival"></a>
     <nav aria-label="เมนูหลัก">
+      <a href="#visit">บัตรเข้างาน</a>
+      <a href="#lineup">แบรนด์</a>
       <a href="#marina">มารีน่า</a>
+      <a href="#gallery">ภาพงาน 2026</a>
       <a href="#exhibit">ออกงาน</a>
       <a href="#berths">ท่าจอดเรือ</a>
-      <a href="#gallery">ภาพงาน 2026</a>
-      <a href="#visit">บัตรเข้างาน</a>
       <a href="#faq">คำถามที่พบบ่อย</a>
       <a href="#contact">ติดต่อ</a>
       <a href="/" hreflang="en" lang="en">English</a>
@@ -539,9 +546,9 @@ body{font-family:"Noto Sans Thai",var(--display)}
     <p class="lede">Thailand Boat Festival 2027 · 14–17 มกราคม 2570 ที่ Boat Lagoon Marina ภูเก็ต เรือยอชท์ลอยลำในน้ำ 50+ ลำ บูธบนบก 100+ บูธ และรีสอร์ตในมารีน่า ตลอด 4 วัน ห่างตัวเมืองภูเก็ตเพียง 9 กม.</p>
     <div class="ctas">
       <a class="btn btn-primary" href="/finalboarding">ลงทะเบียนเข้างานฟรี <span class="arr">→</span></a>
-      <a class="btn btn-ghost" href="#exhibit">สนใจออกงาน TBF 2027</a>
+      <a class="btn btn-ghost" href="#visit">ข้อมูลเข้าชมงาน</a>
     </div>
-    <p class="note mono">ลงทะเบียนล่วงหน้า เข้างานฟรีทั้ง 4 วัน (มูลค่า 400 บาท) · ถึง 30 ธ.ค. 2569</p>
+    <p class="note mono">ลงทะเบียนล่วงหน้า เข้างานฟรีทั้ง 4 วัน · ถึง 30 ธ.ค. 2569</p>
   </div>
   <div class="chartline">
     <div class="wrap">
@@ -562,52 +569,51 @@ body{font-family:"Noto Sans Thai",var(--display)}
   </div>
 </section>
 
-<section id="marina" style="padding-bottom:0">
+<section id="visit">
   <div class="wrap">
     <div class="head">
-      <div><div class="mono">สถานที่จัดงาน</div><h2>ทั้งบนบกและในน้ำ <em>ในมารีน่าเดียว</em></h2></div>
-      <p>Boat Lagoon คือหมู่บ้านมารีน่าฝั่งตะวันออกของเกาะภูเก็ต มีท่าเรือ ทางเดินริมน้ำ ร้านอาหาร ร้านค้า และรีสอร์ตครบในที่เดียว ตลอด 4 วัน ทั้งมารีน่ากลายเป็นพื้นที่ของงาน</p>
+      <div><div class="mono">เข้าชมงาน</div><h2>บัตรผ่านสู่ <em>ท่าเรือ</em></h2></div>
+      <p>ลงทะเบียนครั้งเดียว เลือกได้ว่ามาเพื่อชม ซื้อ ออกบูธ เป็นพาร์ทเนอร์ หรือสื่อมวลชน บัตร VIP เปิดขายแล้ว ชำระด้วยบัตรเครดิต/เดบิต Apple Pay หรือ Google Pay ได้รับการยืนยันทันที</p>
     </div>
-  </div>
-  <figure class="marina-photo"><img src="/images/6.jpg" alt="ภาพมุมสูง Boat Lagoon Marina ภูเก็ต ยามพระอาทิตย์ตก เห็นท่าเรือ อาคารริมน้ำ และภูเขา"></figure>
-  <div class="wrap">
-    <div class="pillars">
-      <div class="pillar"><span class="mono">ในน้ำ</span><div class="big">50+</div><h3>เรือยอชท์ใน 5 ท่าจอด</h3><p>ตั้งแต่เรือ day boat ไปจนถึงเรือยอชท์ยาวราว 29 เมตรที่จอดเทียบข้าง ผู้ซื้อขึ้นชมเรือแต่ละลำได้ขณะลอยลำอยู่จริง</p></div>
-      <div class="pillar"><span class="mono">บนบก</span><div class="big">100+</div><h3>บูธริมท่าเรือ</h3><p>เรียงตามทางเดินริมน้ำและถนนหลักจากซุ้มทางเข้า สำหรับรถยนต์ อสังหาริมทรัพย์ การบิน อุปกรณ์เรือ และแบรนด์ไลฟ์สไตล์</p></div>
-      <div class="pillar"><span class="mono">ที่พัก</span><div class="big serif">ในงาน</div><h3>รีสอร์ตในมารีน่า</h3><p>ผู้ออกงาน กัปตัน และผู้ซื้อ เดินจากห้องพักถึงท่าเรือได้เลย และรับรองลูกค้ามื้อค่ำได้โดยไม่ต้องออกจากงาน</p></div>
-      <div class="pillar"><span class="mono">ตัวเมือง</span><div class="big">9 กม.</div><h3>จากตัวเมืองภูเก็ต</h3><p>อยู่ใจกลางฝั่งตะวันออก ประตูสู่อ่าวพังงา คนภูเก็ตและเจ้าของธุรกิจแวะมาหลังเลิกงานได้ทุกเย็นจนถึง 21:00 น.</p></div>
-    </div>
-  </div>
-</section>
-
-<section id="exhibit">
-  <div class="wrap">
-    <div class="head">
-      <div><div class="mono">ทำไมต้องออกงาน</div><h2>เมื่อเรือยอชท์พบ <em>ไลฟ์สไตล์ภูเก็ต</em></h2></div>
-      <p>ผู้ซื้อเรือมาเพื่อดูเรือ และอยู่ต่อเพื่อรถ อสังหาฯ และบรรยากาศยามค่ำริมทางเดินมารีน่า ส่วนคนที่มาเที่ยวยามเย็นก็มักกลับไปพร้อมความคิดอยากมีเรือสักลำ</p>
-    </div>
-    <div class="why-grid">
-      <figure class="why-photo" style="margin:0">
-        <img src="/images/4.jpg" alt="ผู้ซื้อและลูกเรือบนท่าเรือข้างเรือยอชท์ที่จัดแสดง งาน Thailand Boat Festival 2026">
-        <figcaption class="mono">ท่าเรือและนิทรรศการบนบก · TBF 2026</figcaption>
-      </figure>
-      <div class="points">
-        <div class="point"><span class="mono">บกและน้ำ</span><div><h3>เรือยอชท์และไลฟ์สไตล์หรู ในที่เดียวกัน</h3><p>เรือยอชท์ที่ท่าจอด ส่วนบนบกมีซูเปอร์คาร์ อสังหาฯ ริมทะเล เครื่องบินส่วนตัว และแบรนด์ไลฟ์สไตล์ แต่ละหมวดมีกลุ่มลูกค้าของตัวเอง และทุกคนเดินในมารีน่าเดียวกัน</p></div></div>
-        <div class="point"><span class="mono">ทำเลใจกลางภูเก็ต</span><div><h3>ใจกลางภูเก็ต</h3><p>Boat Lagoon ห่างตัวเมืองภูเก็ต 9 กม. คนภูเก็ต เจ้าของธุรกิจ และชาวต่างชาติที่อาศัยบนเกาะมาถึงได้ในไม่กี่นาที และเวลา 14:00–21:00 น. เหมาะกับการแวะหลังเลิกงาน</p></div></div>
-        <div class="point"><span class="mono">รับรองลูกค้า</span><div><h3>พักในงาน ไม่ต้องเดินทาง</h3><p>รีสอร์ตและร้านอาหารในมารีน่า ให้คุณรับรองลูกค้า VIP ประชุม และปิดการขายได้โดยไม่ต้องเดินทาง</p></div></div>
-        <div class="point"><span class="mono">ในน้ำ</span><div><h3>ขึ้นชมเรือใกล้ๆ</h3><p>ผู้ซื้อเดินบนทุ่นลอยและชมเรือยอชท์ได้ใกล้ๆ ขณะลอยลำในน้ำ ผู้ถือบัตร VIP นัดหมายขึ้นชมเรือล่วงหน้าได้</p></div></div>
-        <div class="point"><span class="mono">ช่วงไฮซีซัน</span><div><h3>กลางเดือนมกราคม ช่วงพีคของภูเก็ต</h3><p>มกราคมคือไฮซีซันของภูเก็ต ช่วงที่เจ้าของเรือและแขกเช่าเรืออยู่บนเกาะ</p></div></div>
+    <div class="passes">
+      <div class="pass">
+        <span class="mono">Final Boarding · ถึง 30 ธ.ค. 2569</span>
+        <h3>บัตร 4 วัน</h3>
+        <div class="price">เข้างานฟรี<small>ทั้ง 4 วัน</small></div>
+        <ul><li>เข้างานได้ทั้ง 4 วัน 14–17 มกราคม 2570</li><li>ท่าเรือ เรือยอชท์ และนิทรรศการบนบก</li><li>ลงทะเบียนครั้งเดียว ยืนยันทางอีเมล</li></ul>
+        <a class="btn btn-ink" href="/finalboarding">ลงทะเบียน Final Boarding</a>
+      </div>
+      <div class="pass featured">
+        <span class="mono" data-vip-tag>VIP · ราคา Early Bird ถึง 31 ธ.ค. 2569</span>
+        <h3>บัตร VIP</h3>
+        <div class="price" data-vip-price>3,900 บาท<small>รวม VAT · ราคาปกติ 5,500 บาท</small></div>
+        <ul><li>นัดหมายขึ้นชมเรือล่วงหน้า</li><li>VIP Lounge ริมน้ำ พร้อมทีมงานดูแล</li><li>Welcome drink และ free-flow เบียร์ ไวน์ ซอฟต์ดริงก์ พร้อมของว่าง</li><li>ทางเข้า VIP</li><li>ของที่ระลึก VIP งาน TBF 2027</li><li>เข้างานได้ทั้ง 4 วัน</li></ul>
+        <p data-vip-refund style="font-size:.8rem;color:var(--contour);margin:0">ราคารวม VAT ขอคืนเงินได้ หากแจ้งภายใน 30 ธ.ค. 2569 หักค่าธรรมเนียมการชำระเงิน</p>
+        <a class="btn btn-primary" href="/vip">ซื้อบัตร VIP</a>
+      </div>
+      <div class="pass getting">
+        <dl>
+          <div><dt>ที่อยู่</dt><dd>22/1 หมู่ 2 ถ.เทพกระษัตรี ต.เกาะแก้ว อ.เมือง จ.ภูเก็ต 83000</dd></div>
+          <div><dt>จากตัวเมืองภูเก็ต</dt><dd>9 กม. ขับรถไม่นาน</dd></div>
+          <div><dt>จากสนามบิน</dt><dd>ขับรถประมาณ 20 นาที</dd></div>
+          <div><dt>ที่พัก</dt><dd>รีสอร์ตภายในมารีน่า</dd></div>
+          <div><dt>ที่จอดรถ</dt><dd>มีที่จอดรถในงานสำหรับทุกคน</dd></div>
+          <div><dt>มาทางเรือ</dt><dd>ร่องน้ำ Boat Lagoon อ่าวท่าเรือ · VHF 71</dd></div>
+        </dl>
+        <a class="btn btn-ink" href="https://maps.google.com/?q=Phuket+Boat+Lagoon" style="margin-top:20px">เปิดแผนที่</a>
       </div>
     </div>
   </div>
 </section>
 
-<section class="dark">
+<section class="dark" id="lineup">
   <div class="wrap">
     <div class="head">
-      <div><div class="mono">บนท่าเรือปี 2026</div><h2>แบรนด์ในงาน <em>ปี 2026</em></h2></div>
-      <p>แบรนด์และบริษัทที่ร่วมแสดงในงาน Thailand Boat Festival 2026 ทั้งในน้ำและบนบก รายชื่อปี 2027 จะประกาศเมื่อแบรนด์ยืนยัน</p>
+      <div><div class="mono">บนท่าเรือ</div><h2>แบรนด์ <em>ในงาน</em></h2></div>
+      <p>แบรนด์ที่ยืนยันร่วมงานปี 2027 แล้ว และแบรนด์กับบริษัทที่ร่วมแสดงในงานปี 2026 ทั้งในน้ำและบนบก</p>
     </div>
+    <div class="conf27"><span class="mono">ยืนยันร่วมงานปี 2027 แล้ว</span><ul><li>Sunseeker</li><li>Prestige</li><li>Derani Yachts</li><li>V Yachts Asia</li><li>Alpha Revati</li><li>East Marine Asia</li></ul><p>จะประกาศเพิ่มเมื่อแบรนด์ยืนยัน</p></div>
+    <span class="mono lbl26">ร่วมแสดงในงานปี 2026</span>
     <div class="brands">
       <div class="bcol water"><span class="mono">ในน้ำ</span><ul>
         <li>Sunseeker<small>DCH Marine</small></li>
@@ -672,6 +678,65 @@ body{font-family:"Noto Sans Thai",var(--display)}
   </div>
 </section>
 
+<section id="marina" style="padding-bottom:0">
+  <div class="wrap">
+    <div class="head">
+      <div><div class="mono">สถานที่จัดงาน</div><h2>ทั้งบนบกและในน้ำ <em>ในมารีน่าเดียว</em></h2></div>
+      <p>Boat Lagoon คือหมู่บ้านมารีน่าฝั่งตะวันออกของเกาะภูเก็ต มีท่าเรือ ทางเดินริมน้ำ ร้านอาหาร ร้านค้า และรีสอร์ตครบในที่เดียว ตลอด 4 วัน ทั้งมารีน่ากลายเป็นพื้นที่ของงาน</p>
+    </div>
+  </div>
+  <figure class="marina-photo"><img src="/images/6.jpg" alt="ภาพมุมสูง Boat Lagoon Marina ภูเก็ต ยามพระอาทิตย์ตก เห็นท่าเรือ อาคารริมน้ำ และภูเขา"></figure>
+  <div class="wrap">
+    <div class="pillars">
+      <div class="pillar"><span class="mono">ในน้ำ</span><div class="big">50+</div><h3>เรือยอชท์ใน 5 ท่าจอด</h3><p>ตั้งแต่เรือ day boat ไปจนถึงเรือยอชท์ยาวราว 29 เมตรที่จอดเทียบข้าง ผู้ซื้อขึ้นชมเรือแต่ละลำได้ขณะลอยลำอยู่จริง</p></div>
+      <div class="pillar"><span class="mono">บนบก</span><div class="big">100+</div><h3>บูธริมท่าเรือ</h3><p>เรียงตามทางเดินริมน้ำและถนนหลักจากซุ้มทางเข้า สำหรับรถยนต์ อสังหาริมทรัพย์ การบิน อุปกรณ์เรือ และแบรนด์ไลฟ์สไตล์</p></div>
+      <div class="pillar"><span class="mono">ที่พัก</span><div class="big serif">ในงาน</div><h3>รีสอร์ตในมารีน่า</h3><p>ผู้ออกงาน กัปตัน และผู้ซื้อ เดินจากห้องพักถึงท่าเรือได้เลย และรับรองลูกค้ามื้อค่ำได้โดยไม่ต้องออกจากงาน</p></div>
+      <div class="pillar"><span class="mono">ตัวเมือง</span><div class="big">9 กม.</div><h3>จากตัวเมืองภูเก็ต</h3><p>อยู่ใจกลางฝั่งตะวันออก ประตูสู่อ่าวพังงา คนภูเก็ตและเจ้าของธุรกิจแวะมาหลังเลิกงานได้ทุกเย็นจนถึง 21:00 น.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="dark" id="gallery">
+  <div class="wrap">
+    <div class="head">
+      <div><div class="mono">Thailand Boat Festival 2026</div><h2>4 วันที่ <em>Boat Lagoon</em></h2></div>
+      <p>ภาพจริงจากงานครั้งที่ผ่านมา ตั้งแต่แสงแรกบนทุ่นลอยจนถึงมารีน่าที่เปิดไฟยามค่ำ</p>
+    </div>
+    <div class="gallery">
+      <figure class="g1"><img src="/images/2-1.jpg" alt="ภาพมุมสูงท่าเรือจัดงานยามค่ำคืน Thailand Boat Festival 2026" loading="lazy"><figcaption>ท่าเรือยามค่ำ</figcaption></figure>
+      <figure class="g2"><img src="/images/1-1.jpg" alt="แขกบนเรือและรอบเรือยอชท์ที่จัดแสดงยามโพล้เพล้" loading="lazy"><figcaption>บนเรือยามเย็น</figcaption></figure>
+      <figure class="g3"><img src="/images/8.jpg" alt="เรือยอชท์ฟลายบริดจ์จอดเรียงบนทุ่นลอยของงาน" loading="lazy"><figcaption>แถวเรือฟลายบริดจ์</figcaption></figure>
+      <figure class="g4"><img src="/images/9.jpg" alt="เรือคาตามารันและมอเตอร์ยอชท์ที่ท่าจัดแสดง" loading="lazy"><figcaption>คาตามารันและมอเตอร์ยอชท์</figcaption></figure>
+      <figure class="g5"><img src="/images/5.jpg" alt="ผู้เข้าชมบนเรือยอชท์ ด้านหลังคือประภาคาร Boat Lagoon" loading="lazy"><figcaption>ประภาคาร Boat Lagoon</figcaption></figure>
+      <figure class="g6"><img src="/images/3-1.jpg" alt="Boat Lagoon Marina ยามพระอาทิตย์ตก เรือในงานเปิดไฟเรียงตามท่า" loading="lazy"><figcaption>พระอาทิตย์ตกที่ลากูน</figcaption></figure>
+      <figure class="g7"><img src="/images/6.jpg" alt="ภาพมุมสูง Boat Lagoon Marina และภูเขาภูเก็ตยามพระอาทิตย์ตก" loading="lazy"><figcaption>Boat Lagoon จากมุมสูง</figcaption></figure>
+    </div>
+    <div class="gallery-foot mono"><span>ภาพ: Thailand Boat Festival 2026</span><a href="https://www.youtube.com/@ThailandBoatFestival">ดูคลิปไฮไลต์ →</a></div>
+  </div>
+</section>
+
+<section id="exhibit">
+  <div class="wrap">
+    <div class="head">
+      <div><div class="mono">ทำไมต้องออกงาน</div><h2>เมื่อเรือยอชท์พบ <em>ไลฟ์สไตล์ภูเก็ต</em></h2></div>
+      <p>ผู้ซื้อเรือมาเพื่อดูเรือ และอยู่ต่อเพื่อรถ อสังหาฯ และบรรยากาศยามค่ำริมทางเดินมารีน่า ส่วนคนที่มาเที่ยวยามเย็นก็มักกลับไปพร้อมความคิดอยากมีเรือสักลำ</p>
+    </div>
+    <div class="why-grid">
+      <figure class="why-photo" style="margin:0">
+        <img src="/images/4.jpg" alt="ผู้ซื้อและลูกเรือบนท่าเรือข้างเรือยอชท์ที่จัดแสดง งาน Thailand Boat Festival 2026">
+        <figcaption class="mono">ท่าเรือและนิทรรศการบนบก · TBF 2026</figcaption>
+      </figure>
+      <div class="points">
+        <div class="point"><span class="mono">บกและน้ำ</span><div><h3>เรือยอชท์และไลฟ์สไตล์หรู ในที่เดียวกัน</h3><p>เรือยอชท์ที่ท่าจอด ส่วนบนบกมีซูเปอร์คาร์ อสังหาฯ ริมทะเล เครื่องบินส่วนตัว และแบรนด์ไลฟ์สไตล์ แต่ละหมวดมีกลุ่มลูกค้าของตัวเอง และทุกคนเดินในมารีน่าเดียวกัน</p></div></div>
+        <div class="point"><span class="mono">ทำเลใจกลางภูเก็ต</span><div><h3>ใจกลางภูเก็ต</h3><p>Boat Lagoon ห่างตัวเมืองภูเก็ต 9 กม. คนภูเก็ต เจ้าของธุรกิจ และชาวต่างชาติที่อาศัยบนเกาะมาถึงได้ในไม่กี่นาที และเวลา 14:00–21:00 น. เหมาะกับการแวะหลังเลิกงาน</p></div></div>
+        <div class="point"><span class="mono">รับรองลูกค้า</span><div><h3>พักในงาน ไม่ต้องเดินทาง</h3><p>รีสอร์ตและร้านอาหารในมารีน่า ให้คุณรับรองลูกค้า VIP ประชุม และปิดการขายได้โดยไม่ต้องเดินทาง</p></div></div>
+        <div class="point"><span class="mono">ในน้ำ</span><div><h3>ขึ้นชมเรือใกล้ๆ</h3><p>ผู้ซื้อเดินบนทุ่นลอยและชมเรือยอชท์ได้ใกล้ๆ ขณะลอยลำในน้ำ ผู้ถือบัตร VIP นัดหมายขึ้นชมเรือล่วงหน้าได้</p></div></div>
+        <div class="point"><span class="mono">ช่วงไฮซีซัน</span><div><h3>กลางเดือนมกราคม ช่วงพีคของภูเก็ต</h3><p>มกราคมคือไฮซีซันของภูเก็ต ช่วงที่เจ้าของเรือและแขกเช่าเรืออยู่บนเกาะ</p></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
 <section id="land">
   <div class="wrap">
     <div class="head">
@@ -724,8 +789,8 @@ body{font-family:"Noto Sans Thai",var(--display)}
       </div>
     </div>
     <div class="priority">
-      <span class="mono">Early Bird</span>
-      <p><b>ผู้ออกงานปี 2026 ได้สิทธิ์เลือกท่าจอดก่อน</b>เปิดจองทั่วไป รับราคา Early Bird เมื่อวางมัดจำ 50% ภายใน <b>6 พฤศจิกายน 2569</b></p>
+      <span class="mono">ท่าจอดปี 2027</span>
+      <p><b>ทีมงานจัดสรรท่าจอดที่ยังว่างให้ตามขนาดเรือ</b> แจ้งรุ่นหรือขนาดเรือของคุณ ทีมงานจะส่งผังท่าจอดและราคาให้</p>
     </div>
   </div>
 </section>
@@ -778,62 +843,6 @@ body{font-family:"Noto Sans Thai",var(--display)}
   </div>
 </section>
 
-<section class="dark" id="gallery">
-  <div class="wrap">
-    <div class="head">
-      <div><div class="mono">Thailand Boat Festival 2026</div><h2>4 วันที่ <em>Boat Lagoon</em></h2></div>
-      <p>ภาพจริงจากงานครั้งที่ผ่านมา ตั้งแต่แสงแรกบนทุ่นลอยจนถึงมารีน่าที่เปิดไฟยามค่ำ</p>
-    </div>
-    <div class="gallery">
-      <figure class="g1"><img src="/images/2-1.jpg" alt="ภาพมุมสูงท่าเรือจัดงานยามค่ำคืน Thailand Boat Festival 2026" loading="lazy"><figcaption>ท่าเรือยามค่ำ</figcaption></figure>
-      <figure class="g2"><img src="/images/1-1.jpg" alt="แขกบนเรือและรอบเรือยอชท์ที่จัดแสดงยามโพล้เพล้" loading="lazy"><figcaption>บนเรือยามเย็น</figcaption></figure>
-      <figure class="g3"><img src="/images/8.jpg" alt="เรือยอชท์ฟลายบริดจ์จอดเรียงบนทุ่นลอยของงาน" loading="lazy"><figcaption>แถวเรือฟลายบริดจ์</figcaption></figure>
-      <figure class="g4"><img src="/images/9.jpg" alt="เรือคาตามารันและมอเตอร์ยอชท์ที่ท่าจัดแสดง" loading="lazy"><figcaption>คาตามารันและมอเตอร์ยอชท์</figcaption></figure>
-      <figure class="g5"><img src="/images/5.jpg" alt="ผู้เข้าชมบนเรือยอชท์ ด้านหลังคือประภาคาร Boat Lagoon" loading="lazy"><figcaption>ประภาคาร Boat Lagoon</figcaption></figure>
-      <figure class="g6"><img src="/images/3-1.jpg" alt="Boat Lagoon Marina ยามพระอาทิตย์ตก เรือในงานเปิดไฟเรียงตามท่า" loading="lazy"><figcaption>พระอาทิตย์ตกที่ลากูน</figcaption></figure>
-      <figure class="g7"><img src="/images/6.jpg" alt="ภาพมุมสูง Boat Lagoon Marina และภูเขาภูเก็ตยามพระอาทิตย์ตก" loading="lazy"><figcaption>Boat Lagoon จากมุมสูง</figcaption></figure>
-    </div>
-    <div class="gallery-foot mono"><span>ภาพ: Thailand Boat Festival 2026</span><a href="https://www.youtube.com/@ThailandBoatFestival">ดูคลิปไฮไลต์ →</a></div>
-  </div>
-</section>
-
-<section id="visit">
-  <div class="wrap">
-    <div class="head">
-      <div><div class="mono">เข้าชมงาน</div><h2>บัตรผ่านสู่ <em>ท่าเรือ</em></h2></div>
-      <p>ลงทะเบียนครั้งเดียว เลือกได้ว่ามาเพื่อชม ซื้อ ออกบูธ เป็นพาร์ทเนอร์ หรือสื่อมวลชน บัตร VIP เปิดขายแล้ว ชำระด้วยบัตรเครดิต/เดบิต Apple Pay หรือ Google Pay ได้รับการยืนยันทันที</p>
-    </div>
-    <div class="passes">
-      <div class="pass">
-        <span class="mono">Final Boarding · ถึง 30 ธ.ค. 2569</span>
-        <h3>บัตร 4 วัน</h3>
-        <div class="price">เข้างานฟรี<small>(มูลค่า 400 บาท)</small></div>
-        <ul><li>เข้างานได้ทั้ง 4 วัน 14–17 มกราคม 2570</li><li>ท่าเรือ เรือยอชท์ และนิทรรศการบนบก</li><li>ลงทะเบียนครั้งเดียว ยืนยันทางอีเมล</li></ul>
-        <a class="btn btn-ink" href="/finalboarding">ลงทะเบียน Final Boarding</a>
-      </div>
-      <div class="pass featured">
-        <span class="mono">VIP · ราคา Early Bird ถึง 31 ธ.ค. 2569</span>
-        <h3>บัตร VIP</h3>
-        <div class="price">3,900 บาท<small>รวม VAT · ราคาปกติ 5,500 บาท</small></div>
-        <ul><li>นัดหมายขึ้นชมเรือล่วงหน้า</li><li>VIP Lounge ริมน้ำ พร้อมทีมงานดูแล</li><li>Welcome drink และ free-flow เบียร์ ไวน์ ซอฟต์ดริงก์ พร้อมของว่าง</li><li>ทางเข้า VIP</li><li>ของที่ระลึก VIP งาน TBF 2027</li><li>เข้างานได้ทั้ง 4 วัน</li></ul>
-        <p style="font-size:.8rem;color:var(--contour);margin:0">ราคารวม VAT ขอคืนเงินได้ หากแจ้งภายใน 30 ธ.ค. 2569 หักค่าธรรมเนียมการชำระเงิน</p>
-        <a class="btn btn-primary" href="/vip">ซื้อบัตร VIP</a>
-      </div>
-      <div class="pass getting">
-        <dl>
-          <div><dt>ที่อยู่</dt><dd>22/1 หมู่ 2 ถ.เทพกระษัตรี ต.เกาะแก้ว อ.เมือง จ.ภูเก็ต 83000</dd></div>
-          <div><dt>จากตัวเมืองภูเก็ต</dt><dd>9 กม. ขับรถไม่นาน</dd></div>
-          <div><dt>จากสนามบิน</dt><dd>ขับรถประมาณ 20 นาที</dd></div>
-          <div><dt>ที่พัก</dt><dd>รีสอร์ตภายในมารีน่า</dd></div>
-          <div><dt>ที่จอดรถ</dt><dd>มีที่จอดรถในงานสำหรับทุกคน</dd></div>
-          <div><dt>มาทางเรือ</dt><dd>ร่องน้ำ Boat Lagoon อ่าวท่าเรือ · VHF 71</dd></div>
-        </dl>
-        <a class="btn btn-ink" href="https://maps.google.com/?q=Phuket+Boat+Lagoon" style="margin-top:20px">เปิดแผนที่</a>
-      </div>
-    </div>
-  </div>
-</section>
-
 <section id="faq">
   <div class="wrap">
     <div class="head">
@@ -848,13 +857,13 @@ body{font-family:"Noto Sans Thai",var(--display)}
       <details><summary>ใครเป็นผู้จัดงาน Thailand Boat Festival 2027</summary>
         <p>บริษัท เอ็ม วิชั่น จำกัด (มหาชน) ร่วมกับ <a href="/co-organiser/">ดร.พงศ์ธร ธาราไชย</a> (Dr. Phongthon Tharachai) เจ้าของช่อง ปป รวยกว่าย่อมดีกว่า (PP Richer is Better) ในฐานะผู้ร่วมจัดงาน และช่อง ปป รวยกว่าย่อมดีกว่า เป็นพันธมิตรสื่ออย่างเป็นทางการของงาน</p></details>
       <details><summary>เข้างานต้องเสียเงินไหม</summary>
-        <p>ลงทะเบียน Final Boarding ภายใน 30 ธันวาคม 2569 เข้างานฟรีทั้ง 4 วัน (มูลค่า 400 บาท) ส่วนบัตร VIP ราคา 3,900 บาท รวม VAT ถึง 31 ธันวาคม 2569 (ราคาปกติ 5,500 บาท) <a href="/finalboarding">ลงทะเบียน Final Boarding</a></p></details>
+        <p>ลงทะเบียน Final Boarding ภายใน 30 ธันวาคม 2569 เข้างานฟรีทั้ง 4 วัน ส่วนบัตร VIP ราคา 3,900 บาท รวม VAT ถึง 31 ธันวาคม 2569 (ราคาปกติ 5,500 บาท) <a href="/finalboarding">ลงทะเบียน Final Boarding</a></p></details>
       <details><summary>ในงานมีอะไรให้ชมบ้าง</summary>
-        <p>เรือยอชท์ลอยลำในน้ำ 50+ ลำ ใน 5 ท่าจอด ตั้งแต่เรือ day boat ถึงเรือยอชท์ยาวราว 29 เมตร และบูธบนบก 100+ บูธ ทั้งซูเปอร์คาร์และรถหรู อสังหาฯ ริมทะเล เครื่องบินส่วนตัว อุปกรณ์เรือ และแบรนด์ไลฟ์สไตล์ รายชื่อแบรนด์ปี 2027 จะประกาศเมื่อแบรนด์ยืนยัน</p></details>
+        <p>เรือยอชท์ลอยลำในน้ำ 50+ ลำ ใน 5 ท่าจอด ตั้งแต่เรือ day boat ถึงเรือยอชท์ยาวราว 29 เมตร และบูธบนบก 100+ บูธ ทั้งซูเปอร์คาร์และรถหรู อสังหาฯ ริมทะเล เครื่องบินส่วนตัว อุปกรณ์เรือ และแบรนด์ไลฟ์สไตล์ ยืนยันร่วมงานปี 2027 แล้ว ได้แก่ Sunseeker Prestige Derani Yachts V Yachts Asia Alpha Revati และ East Marine Asia และจะประกาศเพิ่มเมื่อแบรนด์ยืนยัน</p></details>
       <details><summary>ชมเรือได้ใกล้แค่ไหน</summary>
         <p>ผู้เข้าชมเดินบนทุ่นลอยและชมเรือแต่ละลำได้ใกล้ๆ ขณะลอยลำอยู่ในน้ำ ผู้ถือบัตร VIP นัดหมายขึ้นชมเรือล่วงหน้าได้</p></details>
       <details><summary>อยากนำเรือมาแสดงหรือออกบูธ ต้องทำอย่างไร</summary>
-        <p>มีท่าจอดใน Dock C, E, F, G และ MC สำหรับเรือยาวถึงราว 29 เมตร บูธบนบกขนาด 3 × 3 ม., 6 × 6 ม. และ 10 × 4 ม. และผู้พัฒนาโครงการอสังหาออกบูธได้ที่ <a href="/property/th/">Phuket Property Expo</a> ในฮอลล์ White House ผู้ออกงานปี 2026 ได้สิทธิ์เลือกท่าจอดก่อนเปิดจองทั่วไป รับราคา Early Bird เมื่อวางมัดจำ 50% ภายใน 6 พฤศจิกายน 2569 ขอผังและราคาได้ที่ <a href="mailto:info@thailandboatfestival.com">info@thailandboatfestival.com</a></p></details>
+        <p>มีท่าจอดใน Dock C, E, F, G และ MC สำหรับเรือยาวถึงราว 29 เมตร บูธบนบกขนาด 3 × 3 ม., 6 × 6 ม. และ 10 × 4 ม. และผู้พัฒนาโครงการอสังหาออกบูธได้ที่ <a href="/property/th/">Phuket Property Expo</a> ในฮอลล์ White House สอบถามท่าจอดและบูธที่ยังว่าง พร้อมผังและราคาได้ที่ <a href="mailto:info@thailandboatfestival.com">info@thailandboatfestival.com</a></p></details>
       <details><summary>มีที่จอดรถและที่พักไหม</summary>
         <p>มีที่จอดรถในงานสำหรับทุกคน และมีรีสอร์ตอยู่ภายในมารีน่า หากมาทางเรือ ใช้ร่องน้ำ Boat Lagoon ช่วงน้ำขึ้น และติดต่อ Harbour Master ทาง VHF 71</p></details>
     </div>
@@ -890,6 +899,14 @@ body{font-family:"Noto Sans Thai",var(--display)}
     <p class="sand">ถามเป็นภาษาของคุณได้ทุกเวลา: <a href="/ask-sand">ถามทราย</a></p>
   </div>
 </section>
+<script>
+(function(){var now=Date.now(),L=document.documentElement.lang==='th';
+ function q(s){return document.querySelector(s)}
+ if(now>=Date.parse('2026-12-30T17:00:00Z')){var r=q('[data-vip-refund]');if(r)r.textContent=L?'ราคารวม VAT':'Prices include VAT.';}
+ if(now>=Date.parse('2026-12-31T17:00:00Z')){var t=q('[data-vip-tag]'),p=q('[data-vip-price]');
+  if(t)t.textContent='VIP';if(p)p.innerHTML=L?'5,500 บาท<small>รวม VAT</small>':'5,500 THB<small>incl. VAT</small>';}
+})();
+</script>
 </main>
 
 <footer>
