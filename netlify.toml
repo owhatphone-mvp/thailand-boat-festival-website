@@ -684,6 +684,18 @@
   force = true
 
 [[redirects]]
+  from = "/vip-guest"
+  to = "https://luma.com/tbf-vip-guest"
+  status = 302
+  force = true
+
+[[redirects]]
+  from = "/vipguest"
+  to = "https://luma.com/tbf-vip-guest"
+  status = 302
+  force = true
+
+[[redirects]]
   from = "/brokers"
   to = "https://luma.com/tbf-broker"
   status = 302
