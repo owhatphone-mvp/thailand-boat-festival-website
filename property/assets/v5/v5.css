@@ -310,3 +310,10 @@ p{margin:0 0 1em;max-width:68ch}
   .walk::before{content:"";position:absolute;top:0;left:0;right:0;height:96px;pointer-events:none;
     background:linear-gradient(180deg,rgba(16,39,43,.62) 0,rgba(16,39,43,0) 100%)}
 }
+
+/* ---- Dec 2026 plan: 24 Standard + 6 Prime + stage. Three larger cards instead of five booth types ---- */
+.booth-types ul.bt3{grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+@media (max-width:960px){.booth-types ul.bt3{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (max-width:700px){.booth-types ul.bt3{display:flex;grid-template-columns:none}}
+.mods button{font-size:.75rem}
+@media (max-width:700px){.plan-wrap .plan-text{grid-column:1/-1}}

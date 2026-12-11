@@ -60,6 +60,19 @@
   [headers.values]
     Cache-Control = "public, max-age=0, must-revalidate"
 
+# The 3D walkthrough shows the superseded 52-booth layout (Oct 2026). Files stay in the repo; visitors go to the current plan.
+[[redirects]]
+  from = "/property/3d/*"
+  to = "/property/#exhibit"
+  status = 302
+  force = true
+
+[[redirects]]
+  from = "/property/3d"
+  to = "/property/#exhibit"
+  status = 302
+  force = true
+
 [[redirects]]
   from = "/property/_build/*"
   to = "/404.html"

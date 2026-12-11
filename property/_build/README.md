@@ -15,3 +15,12 @@ Edit the strings or templates here and rebuild; don't hand-edit property/index.h
 - `render_hall.py` (pip `bpy` 5.2, Cycles CPU, OIDN denoise) rebuilds the hall with real materials (polished stone floor, lacquered joinery, oak, brass), dark venue shell via env `WALL=1d3a3c CEIL=22393a WORLD=0.25`, area lights + stage spots, bevelled edges, DOF.
   Desktop: `render_hall.py out.png 1920 1080 96 "4.5,2.9,0" "44,1.0,0" 54 14` (~17 min on 2 cores). Mobile: `... 1080 1920 96 "4.5,2.6,0" "44,0.6,0" 70 14`.
 - Outputs → property/assets/v5/hall-hero.webp (1920), hall-hero-1280.webp, hall-hero-m.webp (1080×1920).
+
+## December 2026 plan (24 Standard + 6 Prime + stage)
+
+The 52-module layout is superseded by the organiser's plan `white_house_07` (11 Dec 2026).
+
+- `plan30.py` draws the hall to scale (49.5 × 19.5 m) and writes `plan30_en.svg`, `plan30_th.svg` and `plan30_layout.json` (hotspots as % of the 1820 × 720 image; `build_v5.py` reads the JSON). Render the SVGs to `assets/v5/plan30-{en,th}.webp` at 1820 × 720 with the Anuphan fonts loaded.
+- Hero `hall-wh*.webp`, `booth-standard.webp`, `booth-prime.webp`, `hall-stage.webp`: to-scale concept illustrations built from a Blender model of the real marquee. Keep the "concept illustration / ภาพจำลอง" caption; no real project names on them.
+- `/property/3d/` (the 52-booth model) is redirected to `/property/#exhibit` in `netlify.toml`; the files are kept.
+- Rates stay on request. Do not publish package inclusions beyond table, chairs and power outlet until the organisers confirm them.

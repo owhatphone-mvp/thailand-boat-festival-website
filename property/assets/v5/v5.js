@@ -33,10 +33,12 @@
     var kinds = JSON.parse(mods.getAttribute('data-kinds'));
     var read2 = document.querySelector('.plan-read'), lab2 = mods.getAttribute('data-mod'), size2 = mods.getAttribute('data-size'), sel2 = null;
     lay.m.forEach(function (m) {
-      var b = document.createElement('button'), num = (m[0] < 10 ? '0' : '') + m[0], txt = lab2 + ' ' + num + ' · ' + size2 + ' · ' + kinds[m[3]];
+      /* v2 (Dec 2026 plan): each hotspot carries its own booth number and size — [label, x%, y%, kind, w%, h%] */
+      var v2 = lay.v === 2, b = document.createElement('button'), num = v2 ? m[0] : (m[0] < 10 ? '0' : '') + m[0];
+      var txt = v2 ? num + ' · ' + kinds[m[3]] : lab2 + ' ' + num + ' · ' + size2 + ' · ' + kinds[m[3]];
       b.type = 'button'; b.textContent = num;
       b.style.left = m[1] + '%'; b.style.top = m[2] + '%';
-      b.style.width = (lay.w - 0.3) + '%'; b.style.height = (lay.h - 0.8) + '%';
+      b.style.width = ((v2 ? m[4] : lay.w) - 0.3) + '%'; b.style.height = ((v2 ? m[5] : lay.h) - 0.8) + '%';
       b.setAttribute('aria-pressed', 'false'); b.setAttribute('aria-label', txt);
       b.addEventListener('click', function () { if (sel2) sel2.setAttribute('aria-pressed', 'false'); sel2 = b; b.setAttribute('aria-pressed', 'true'); read2.textContent = txt; });
       b.addEventListener('mouseenter', function () { read2.textContent = txt; });

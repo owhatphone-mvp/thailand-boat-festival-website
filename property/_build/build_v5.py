@@ -124,6 +124,53 @@ TH.update(
   bt5='บูธคู่', bt5s='6 × 3 ม. · รวมสองโมดูล',
 )
 
+# Dec 2026 organiser plan (white_house_07; โอ 11 Dec 2026): 24 Standard booths (3 × 3 m) on the two long walls,
+# 6 Prime booths (6 × 6 m) down the centre, stage at the far end, food and drinks beside it. Replaces the 52-module layout.
+# Images are to-scale concept illustrations of the real marquee (50 × 20 × 4 m). Rates stay on request.
+_lay = open(os.path.join(SP, 'plan30_layout.json'), encoding='utf-8').read()
+EN.update(
+  plan_layout=_lay,
+  door_e_s='Book a booth · 24 Standard and 6 Prime',
+  ld_desc='Luxury property show in the air-conditioned White House hall at Thailand Boat Festival 2027, Boat Lagoon Marina, Phuket: luxury villas, branded residences and condominiums from Phuket developers and agencies, in 24 Standard booths and 6 Prime booths. Daily 13:00–19:00.',
+  walk_alt='Concept illustration inside the White House marquee, seen from the entrance: Prime booths down the centre, Standard booths along both walls and the stage at the far end',
+  walk_cap='Inside the White House hall · concept illustration, drawn to scale',
+  hall_h='30 booths and a stage',
+  hall_p1='24 Standard booths of 3 × 3 m line the two long walls. 6 Prime booths of 6 × 6 m run down the centre of the hall, open to the aisle on both sides.',
+  hall_p2='The entrance is on the short side. Two aisles run the length of the hall to the stage, with food and drinks beside it. Stage programme to be announced.',
+  plan_alt='Plan of the hall from above, to scale: 13 Standard booths on one long wall and 11 on the other, six Prime booths down the centre, the stage at the far end with seating in front and a food and drinks counter beside it, and the entrance on the short side',
+  plan_tip='Select a booth to see its number and size.',
+  plan_cap='Hall 50 × 20 m, drawn to scale. Final positions to be confirmed on site.',
+  m_kinds=_j.dumps({'s': 'Standard booth · 3 × 3 m · on the wall, opens onto the aisle', 'p': 'Prime booth · 6 × 6 m · centre of the hall, open on both sides'}).replace('"', '&quot;'),
+  o1t='Standard booth', o1='A 3 × 3 m booth on the wall of the White House hall. Your project listed on the expo website and floor plan.',
+  o3t='Prime booth', o3='A 6 × 6 m booth in the centre of the hall, open to both aisles. Six only.',
+  bt_h='Booths and stage',
+  bt1='Standard booth', bt1s='3 × 3 m · on the wall · 24 booths', bt1_alt='Concept illustration of a Standard booth: a project backdrop on the wall side, a table and two chairs, open to the aisle',
+  bt2='Prime booth', bt2s='6 × 6 m · centre of the hall · 6 booths', bt2_alt='Concept illustration of a Prime booth: a feature wall with a large project image, a counter and seating groups on an open floor',
+  bt3='Stage', bt3s='At the far end of the hall · programme to be announced', bt3_alt='Concept illustration of the stage at the far end of the hall, with rows of seats in front',
+  bt_note='Every booth comes with a table, chairs and a power outlet, in an air-conditioned hall. Backdrops, graphics and furniture in these images are illustrative; fit-out is confirmed with each exhibitor. Concept illustrations drawn to the scale of the hall.',
+)
+TH.update(
+  plan_layout=_lay,
+  door_e_s='จองบูธ · Standard 24 บูธ และ Prime 6 บูธ',
+  ld_desc='งานอสังหาหรูในฮอลล์ติดแอร์ White House ภายในงาน Thailand Boat Festival 2027 ที่ Boat Lagoon Marina ภูเก็ต: วิลล่าหรู branded residence และคอนโดจากผู้พัฒนาโครงการและเอเจนซี่ในภูเก็ต บูธ Standard 24 บูธ และบูธ Prime 6 บูธ เปิด 13:00–19:00 น.',
+  walk_alt='ภาพจำลองภายในฮอลล์ White House มองจากทางเข้า: บูธ Prime เรียงกลางฮอลล์ บูธ Standard ตามผนังสองฝั่ง และเวทีท้ายฮอลล์',
+  walk_cap='ภายในฮอลล์ White House · ภาพจำลอง ตามสัดส่วนจริงของฮอลล์',
+  hall_h='30 บูธ และเวที',
+  hall_p1='บูธ Standard ขนาด 3 × 3 ม. 24 บูธ เรียงตามผนังยาวสองฝั่ง บูธ Prime ขนาด 6 × 6 ม. 6 บูธ เรียงกลางฮอลล์ เปิดหาทางเดินทั้งสองด้าน',
+  hall_p2='ทางเข้าอยู่ด้านสั้นของฮอลล์ ทางเดินสองเส้นยาวตลอดฮอลล์ไปถึงเวที มีจุดอาหารและเครื่องดื่มอยู่ข้างเวที ประกาศโปรแกรมเวทีภายหลัง',
+  plan_alt='ผังฮอลล์มุมบนตามสัดส่วนจริง: บูธ Standard 13 บูธตามผนังยาวด้านหนึ่งและ 11 บูธอีกด้านหนึ่ง บูธ Prime 6 บูธกลางฮอลล์ เวทีท้ายฮอลล์พร้อมที่นั่งด้านหน้าและจุดอาหารเครื่องดื่มด้านข้าง ทางเข้าอยู่ด้านสั้น',
+  plan_tip='เลือกบูธเพื่อดูเลขบูธและขนาด',
+  plan_cap='ฮอลล์ 50 × 20 ม. วาดตามสัดส่วนจริง ตำแหน่งสุดท้ายยืนยันหน้างานอีกครั้ง',
+  m_kinds=_j.dumps({'s': 'บูธ Standard · 3 × 3 ม. · ริมผนัง เปิดออกทางเดิน', 'p': 'บูธ Prime · 6 × 6 ม. · กลางฮอลล์ เปิดสองด้าน'}, ensure_ascii=False).replace('"', '&quot;'),
+  o1t='บูธ Standard', o1='บูธ 3 × 3 ม. ริมผนังในฮอลล์ White House ชื่อโครงการขึ้นบนเว็บไซต์และผังงาน',
+  o3t='บูธ Prime', o3='บูธ 6 × 6 ม. กลางฮอลล์ เปิดหาทางเดินทั้งสองด้าน มีเพียงหกบูธ',
+  bt_h='บูธและเวที',
+  bt1='บูธ Standard', bt1s='3 × 3 ม. · ริมผนัง · 24 บูธ', bt1_alt='ภาพจำลองบูธ Standard: แบ็กดรอปโครงการด้านผนัง โต๊ะและเก้าอี้สองตัว เปิดออกทางเดิน',
+  bt2='บูธ Prime', bt2s='6 × 6 ม. · กลางฮอลล์ · 6 บูธ', bt2_alt='ภาพจำลองบูธ Prime: ผนังโชว์ภาพโครงการขนาดใหญ่ เคาน์เตอร์ และชุดที่นั่งบนพื้นที่เปิด',
+  bt3='เวที', bt3s='ท้ายฮอลล์ · ประกาศโปรแกรมภายหลัง', bt3_alt='ภาพจำลองเวทีท้ายฮอลล์ พร้อมที่นั่งเรียงแถวด้านหน้า',
+  bt_note='ทุกบูธมีโต๊ะ เก้าอี้ และปลั๊กไฟ ในฮอลล์ติดแอร์ แบ็กดรอป กราฟิก และเฟอร์นิเจอร์ในภาพเป็นภาพประกอบ รายละเอียดการตกแต่งยืนยันกับผู้ออกบูธแต่ละราย ภาพจำลองวาดตามสัดส่วนจริงของฮอลล์',
+)
+
 import re
 NOBREAK = ['คอนโด', 'เรซิเดนซ์', 'เอเจนซี่', 'เอเจนต์', 'วิลล่า', 'เลานจ์', 'โมดูล', 'ฮอลล์', 'มารีน่า', 'ไฮซีซั่น', 'ทอล์ก', 'แบรนด์', 'ดีไซน์', 'โบรกเกอร์', 'พาร์ทเนอร์', 'เรือยอชท์', 'ทุกวัน', 'มกราคม', 'พฤศจิกายน', 'ธันวาคม', 'ลงทะเบียน', 'ผังงาน', 'จัดงาน', 'โครงการ', 'ผู้พัฒนา', 'ประเทศ', 'ที่ปรึกษา', 'เมื่อประกาศ', 'นำเสนอ', 'เดินรอบเดียวครบ', 'สำรองสิทธิ์', 'เข้างาน']
 def keep_words(html):
