@@ -186,6 +186,9 @@ p{margin:0}
 .btn{display:inline-flex;align-items:center;gap:.6em;padding:.95em 1.4em;font-family:var(--display);font-weight:600;font-variation-settings:"wdth" 112;font-size:.92rem;letter-spacing:.02em;text-decoration:none;border:1.5px solid transparent;transition:background .2s,color .2s,border-color .2s}
 .btn-primary{background:var(--buoy);color:var(--buoy-ink)}
 .btn-primary:hover{background:#c63d16}
+.btn-vip{background:var(--foam);color:var(--sea);border-color:var(--foam)}
+.btn-vip:hover{background:var(--contour);border-color:var(--contour)}
+.top-cta{display:flex;gap:8px;align-items:center}
 .btn-ghost{border-color:rgba(247,249,246,.55);color:var(--foam)}
 .btn-ghost:hover{background:var(--foam);color:var(--sea)}
 .btn-ink{border-color:var(--ink);color:var(--ink)}
@@ -534,7 +537,7 @@ footer .legal{grid-column:1/-1;border-top:1px solid #163946;padding-top:20px;fon
       <a href="#contact">Contact</a>
       <a href="/th/" hreflang="th" lang="th">ภาษาไทย</a>
     </nav>
-    <a class="btn btn-primary" href="/finalboarding">Final Boarding Pass</a>
+    <span class="top-cta"><a class="btn btn-vip" href="/vip">VIP</a><a class="btn btn-primary" href="/finalboarding">Final Boarding Pass</a></span>
   </div>
 </header>
 
@@ -548,7 +551,7 @@ footer .legal{grid-column:1/-1;border-top:1px solid #163946;padding-top:20px;fon
     <div class="ctas">
       <a class="btn btn-primary" href="/finalboarding">Get Your Final Boarding Pass <span class="arr">→</span></a>
       <a class="btn btn-ghost" href="#visit">Plan your visit</a>
-      <a class="btn btn-ghost" href="/vip">VIP Pass <span class="arr">→</span></a>
+      <a class="btn btn-vip" href="/vip" data-vip-cta>VIP Pass · 3,900 THB <span class="arr">→</span></a>
     </div>
     <p class="note mono">Complimentary entry, all 4 days · Register by 30 Dec 2026<span class="th" lang="th">ลงทะเบียนล่วงหน้า เข้างานฟรีทั้ง 4 วัน ถึง 30 ธ.ค. 2569</span></p>
   </div>
@@ -908,7 +911,7 @@ footer .legal{grid-column:1/-1;border-top:1px solid #163946;padding-top:20px;fon
  function q(s){return document.querySelector(s)}
  if(now>=Date.parse('2026-12-30T17:00:00Z')){var r=q('[data-vip-refund]');if(r)r.textContent=L?'ราคารวม VAT':'Prices include VAT.';}
  if(now>=Date.parse('2026-12-31T17:00:00Z')){var t=q('[data-vip-tag]'),p=q('[data-vip-price]');
-  if(t)t.textContent='VIP';if(p)p.innerHTML=L?'5,500 บาท<small>รวม VAT</small>':'5,500 THB<small>incl. VAT</small>';}
+  if(t)t.textContent='VIP';var c=q('[data-vip-cta]');if(c)c.firstChild.nodeValue=L?'บัตร VIP · 5,500 บาท ':'VIP Pass · 5,500 THB ';if(p)p.innerHTML=L?'5,500 บาท<small>รวม VAT</small>':'5,500 THB<small>incl. VAT</small>';}
 })();
 </script>
 </main>
