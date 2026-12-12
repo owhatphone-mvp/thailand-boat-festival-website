@@ -200,7 +200,7 @@ header.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:50;backgroun
 .top nav a{text-decoration:none;opacity:.82}
 .top nav a:hover{opacity:1}
 .top .btn{padding:.7em 1.1em;font-size:.82rem}
-@media (max-width:860px){.top nav{display:none}}
+@media (max-width:860px){.top .wrap{flex-wrap:wrap;row-gap:0}.top nav{order:3;flex:0 0 100%;min-width:0;display:flex;gap:22px;overflow-x:auto;white-space:nowrap;padding:9px 0 11px;border-top:1px solid var(--sea-line);scrollbar-width:none;-webkit-overflow-scrolling:touch}.top nav::-webkit-scrollbar{display:none}html{scroll-padding-top:118px}}
 
 /* hero */
 .hero{position:relative;background:var(--sea);color:var(--foam);overflow:hidden}
@@ -523,7 +523,8 @@ footer .legal{grid-column:1/-1;border-top:1px solid #163946;padding-top:20px;fon
   <div class="wrap">
     <a href="#top" aria-label="Thailand Boat Festival home"><img src="images/cropped-log-01.png" alt="Thailand Boat Festival"></a>
     <nav aria-label="Main">
-      <a href="#visit">Visit &amp; VIP</a>
+      <a href="#visit">Visit</a>
+      <a href="#vip">VIP Pass</a>
       <a href="#lineup">Line-up</a>
       <a href="#marina">The marina</a>
       <a href="#gallery">2026</a>
@@ -547,6 +548,7 @@ footer .legal{grid-column:1/-1;border-top:1px solid #163946;padding-top:20px;fon
     <div class="ctas">
       <a class="btn btn-primary" href="/finalboarding">Get Your Final Boarding Pass <span class="arr">→</span></a>
       <a class="btn btn-ghost" href="#visit">Plan your visit</a>
+      <a class="btn btn-ghost" href="/vip">VIP Pass <span class="arr">→</span></a>
     </div>
     <p class="note mono">Complimentary entry, all 4 days · Register by 30 Dec 2026<span class="th" lang="th">ลงทะเบียนล่วงหน้า เข้างานฟรีทั้ง 4 วัน ถึง 30 ธ.ค. 2569</span></p>
   </div>
@@ -584,7 +586,7 @@ footer .legal{grid-column:1/-1;border-top:1px solid #163946;padding-top:20px;fon
         <p class="th" lang="th" style="font-size:.85rem;margin:0 0 8px;color:var(--muted)">เข้างานฟรีทั้ง 4 วัน ทั้งท่าเรือ เรือยอชท์ และนิทรรศการบนบก ลงทะเบียนครั้งเดียว ยืนยันทางอีเมล</p>
         <a class="btn btn-ink" href="/finalboarding">Get Your Final Boarding Pass</a>
       </div>
-      <div class="pass featured">
+      <div class="pass featured" id="vip">
         <span class="mono" data-vip-tag>VIP · Early Bird until 31 Dec 2026</span>
         <h3>VIP Pass</h3>
         <div class="price" data-vip-price>3,900 THB<small>incl. VAT · regular 5,500 THB</small></div>
