@@ -1,9 +1,9 @@
 # Saxdor
 
-> **File path:** `knowledge/yachts/saxdor.md`
-> **Keywords:** `["saxdor", "แซกดอร์", "saxdor yachts"]`
-> **Last updated:** 2026-10-03
+> **Last updated:** 2026-12-18 (TBF 2027 status)
 > **Source confidence:** Web-sourced (saxdoryachts.com, Yacht Style, Yachting, Boote, Marine Industry News, Malibu Boats filings)
+
+> **Confirmed for TBF 2027:** Motor Field brings the Saxdor 340 GTWA (Best for Adventure, Best of Boats 2025; twin Mercury V8 300 hp, 40–50 knots; listed at THB 12.9M) plus Mercury engines.
 
 ## Identity
 

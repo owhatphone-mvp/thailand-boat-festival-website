@@ -2,14 +2,16 @@
 
 > **File path:** `knowledge/yachts/ferretti.md`
 > **Keywords:** `["ferretti", "เฟอเรตติ", "ferretti yachts", "ferretti group"]`
-> **Last updated:** 2026-10-03
+> **Last updated:** 2026-12-18 (TBF 2027 status)
 > **Source confidence:** Verified (ferretti-yachts.com / Ferretti Group releases, Pressmare, YachtBuyer, Marine Industry News, Borsa Italiana, Yacht Style)
+
+> **Confirmed for TBF 2027 (announced 8 Dec 2026):** LP Yachts Asia (the new name of V Yachts Asia), exclusive dealer for Ferretti Yachts, Pershing and Riva, brings the Ferretti Yachts 720, 580 and 500.
 
 ## Identity
 Ferretti Yachts is the founding brand of **Ferretti Group** (est. 1968, Forlì, Italy), known for comfortable Italian flybridge yachts. The group — which also owns Riva, Pershing, Wally, Itama and Custom Line — is listed in Hong Kong and Milan. Weichai Group (China) is the largest shareholder (~39.5% as of May 2026).
 
 ## Asian Market & Thai Dealer
-- **V Yachts Asia** has been the Thailand dealer for Ferretti Yachts, Riva and Pershing since 2021, based at Phuket Boat Lagoon with an office in Pattaya; still active in 2026 — verify current brand coverage with Ferretti Group.
+- **LP Yachts Asia** (formerly V Yachts Asia, renamed Dec 2026) has been the Thailand dealer for Ferretti Yachts, Riva and Pershing since 2021, based at Phuket Boat Lagoon with an office in Pattaya; still active in 2026 — verify current brand coverage with Ferretti Group.
 - Ferretti Group has a regional Asia-Pacific set-up and separate dealers in other Asian markets.
 
 ## Lineup (current models)
@@ -41,4 +43,3 @@ At the last edition (TBF 2026), V Yachts Asia presented Ferretti Group brands, w
 - Quote definitive prices
 - Name owners
 - Suggest Chinese shareholding makes the brand less Italian — yachts are built in Italy
-- Say Ferretti or V Yachts Asia will exhibit at TBF 2027

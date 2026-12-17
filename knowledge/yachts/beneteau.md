@@ -2,8 +2,10 @@
 
 > **File path:** `knowledge/yachts/beneteau.md`
 > **Keywords:** `["beneteau", "beneteau-boats", "เบเนโต", "groupe-beneteau"]`
-> **Last updated:** 2026-10-03
+> **Last updated:** 2026-12-18 (TBF 2027 status)
 > **Source confidence:** Web-sourced (Groupe Beneteau press, Marine Industry News, Yacht Style, Figaro Nautisme, Ancasta)
+
+> **Confirmed for TBF 2027 (announced 29 Nov 2026):** Primus Marine brings the Beneteau Oceanis 40.1 among its six yachts.
 
 ## Identity
 
@@ -50,4 +52,3 @@ Beneteau's participation and the specific models shown at the last edition (TBF 
 - Call Monte Carlo Yachts a current group brand.
 - Quote definitive prices; always give ballpark ranges.
 - Name owners.
-- Say or imply that Beneteau or Primus Marine will exhibit at TBF 2027.

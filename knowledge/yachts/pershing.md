@@ -2,14 +2,16 @@
 
 > **File path:** `knowledge/yachts/pershing.md`
 > **Keywords:** `["pershing", "เปอร์ชิ่ง", "pershing yacht"]`
-> **Last updated:** 2026-10-03
+> **Last updated:** 2026-12-18 (TBF 2027 status)
 > **Source confidence:** Verified (pershing-yacht.com, Yacht Style, YachtBuyer, Forbes Italia, Pressmare, Ferretti Group releases)
+
+> **TBF 2027:** the dealer LP Yachts Asia (the new name of V Yachts Asia) is confirmed, but the boats announced so far are Ferretti Yachts (720, 580, 500). No Pershing model has been announced: never say a Pershing will be on display.
 
 ## Identity
 Pershing is the high-performance sport yacht brand of **Ferretti Group**, built in Mondolfo, Italy. Founded in 1985 (40th anniversary in 2025) and part of Ferretti Group since 2004, it is known for aggressive styling, lightweight construction and very high speeds. Since 2022 its GTX "Sport Utility Yacht" line adds more outdoor space and comfort.
 
 ## Asian Market & Thai Dealer
-- **V Yachts Asia** has been the Thailand dealer for Pershing (with Ferretti Yachts and Riva) since 2021, based at Phuket Boat Lagoon with a Pattaya office; still active in 2026 — verify current coverage with Ferretti Group.
+- **LP Yachts Asia** (formerly V Yachts Asia, renamed Dec 2026) has been the Thailand dealer for Pershing (with Ferretti Yachts and Riva) since 2021, based at Phuket Boat Lagoon with a Pattaya office; still active in 2026 — verify current coverage with Ferretti Group.
 - Elsewhere in Asia, Pershing is sold via Ferretti Group's Asia-Pacific network and local dealers.
 
 ## Lineup (current models)
@@ -40,4 +42,3 @@ At the last edition (TBF 2026), Pershing was part of the Ferretti Group brands r
 - Say every Pershing uses waterjets — propulsion varies by model
 - Present Pershing as a long-range displacement cruiser
 - Quote definitive prices or name owners
-- Say Pershing or V Yachts Asia will exhibit at TBF 2027

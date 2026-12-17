@@ -1,9 +1,9 @@
 # Axopar
 
-> **File path:** `knowledge/yachts/axopar.md`
-> **Keywords:** `["axopar", "อักษพาร", "axopar boats", "brabus shadow"]`
-> **Last updated:** 2026-10-03
+> **Last updated:** 2026-12-18 (TBF 2027 status)
 > **Source confidence:** Web-sourced (axopar.com, Yacht Style, YachtBuyer, Figaro Nautisme, Derani Yachts)
+
+> **Confirmed for TBF 2027 (announced 12 Nov 2026):** Derani Yachts brings the Axopar 37 (800 hp, up to 50 knots) and Axopar 29 (400 hp), both for sale.
 
 ## Identity
 
@@ -50,4 +50,3 @@ At the last edition (TBF 2026), Derani Yachts showed five Axopars: the 37 XC, a 
 - Call Axopar and Saxdor sister brands. There is no corporate link.
 - Say Derani covers Indonesia. That expansion was only announced as a plan.
 - Quote definitive prices, since options add a lot.
-- Say or imply that Axopar or Derani will exhibit at TBF 2027.

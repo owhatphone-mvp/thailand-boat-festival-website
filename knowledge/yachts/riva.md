@@ -2,14 +2,16 @@
 
 > **File path:** `knowledge/yachts/riva.md`
 > **Keywords:** `["riva", "ริว่า", "riva yacht", "riva aquarama"]`
-> **Last updated:** 2026-10-03
+> **Last updated:** 2026-12-18 (TBF 2027 status)
 > **Source confidence:** Verified (riva-yacht.com, Pressmare, YachtBuyer, Yacht Style, Ferretti Group releases)
+
+> **TBF 2027:** the dealer LP Yachts Asia (the new name of V Yachts Asia) is confirmed, but the boats announced so far are Ferretti Yachts (720, 580, 500). No Riva model has been announced: never say a Riva will be on display.
 
 ## Identity
 Riva is the most storied name in Italian boating — founded 1842 on Lake Iseo and made iconic by Carlo Riva's mahogany Aquarama runabouts. Part of **Ferretti Group** since 2000, it now builds modern GRP boats and yachts from ~8m runabouts to the 40m 130' Bellissima; its historic yard is in Sarnico.
 
 ## Asian Market & Thai Dealer
-- **V Yachts Asia** has been the Thailand dealer for Riva (with Ferretti Yachts and Pershing) since 2021, based at Phuket Boat Lagoon with a Pattaya office; still active in 2026 — verify current coverage with Ferretti Group.
+- **LP Yachts Asia** (formerly V Yachts Asia, renamed Dec 2026) has been the Thailand dealer for Riva (with Ferretti Yachts and Pershing) since 2021, based at Phuket Boat Lagoon with a Pattaya office; still active in 2026 — verify current coverage with Ferretti Group.
 - Other Asian markets are served through Ferretti Group's Asia-Pacific network and local dealers.
 
 ## Lineup (current models)
@@ -41,4 +43,3 @@ At the last edition (TBF 2026), Riva was presented by V Yachts Asia as part of t
 - Say current Riva hulls are mahogany — they are GRP with wood details
 - Name celebrity or private owners
 - Give exact prices or limited-edition production numbers
-- Say Riva or V Yachts Asia will exhibit at TBF 2027

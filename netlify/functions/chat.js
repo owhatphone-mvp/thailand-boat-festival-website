@@ -28,6 +28,19 @@ const BRAND_KEYWORDS = {
     'seaplane': 'events/phuket-property-expo-2027.md',
     'phuket property': 'events/phuket-property-expo-2027.md',
     'อสังหาภูเก็ต': 'events/phuket-property-expo-2027.md',
+    'sirinda': 'events/phuket-property-expo-2027.md',
+    'christie': 'events/phuket-property-expo-2027.md',
+    'botanica': 'events/phuket-property-expo-2027.md',
+    'yadalong': 'events/phuket-property-expo-2027.md',
+    'goshen': 'events/phuket-property-expo-2027.md',
+    'oasis dream': 'events/phuket-property-expo-2027.md',
+    '3d relax': 'events/phuket-property-expo-2027.md',
+    'sun moon': 'events/phuket-property-expo-2027.md',
+    'siam legal': 'events/phuket-property-expo-2027.md',
+    'andaman asset': 'events/phuket-property-expo-2027.md',
+    'lp yachts': 'yachts/ferretti.md',
+    'merry fisher': 'yachts/jeanneau.md',
+    'cap camarat': 'yachts/jeanneau.md',
     'property': 'events/phuket-property-expo-2027.md',
     'residence': 'events/phuket-property-expo-2027.md',
     'apartment': 'events/phuket-property-expo-2027.md',
@@ -542,6 +555,30 @@ function stripAbusiveTurns(messages) {
     return merged;
 }
 
+// ─── TODAY block: Bangkok date + which registration round / VIP price applies now.
+function todayChunk() {
+    const bkk = new Date(Date.now() + 7 * 3600 * 1000);
+    const ymd = bkk.toISOString().slice(0, 10);
+    const human = bkk.toUTCString().slice(0, 16);
+    const lines = [`Today is ${human} (Bangkok time).`];
+    if (ymd <= '2026-12-30') {
+        lines.push('Final Boarding (complimentary registration for all 4 days) is OPEN until 30 December 2026: give https://thailandboatfestival.com/finalboarding (property: https://thailandboatfestival.com/property/finalboarding).');
+    } else if (ymd <= '2027-01-17') {
+        lines.push('Final Boarding CLOSED on 30 December 2026. Guests who registered enter with the QR code from their confirmation email. Anyone not registered pays 100 THB per person per day at the gate. Do not offer /finalboarding as a free pass any more. The VIP Pass is still on sale at https://thailandboatfestival.com/vip.');
+    }
+    if (ymd <= '2026-12-31') {
+        lines.push('VIP Pass: Early Bird 3,900 THB incl. VAT until 31 December 2026 (5,500 THB from 1 January 2027).' + (ymd <= '2026-12-30' ? ' Refunds with notice by 30 December 2026, less payment fees.' : ' The refund window has closed.'));
+    } else if (ymd <= '2027-01-17') {
+        lines.push('VIP Pass: 5,500 THB incl. VAT (the 3,900 THB Early Bird has ended; never quote it). The refund window has closed.');
+    }
+    if (ymd > '2027-01-17') {
+        lines.push('Thailand Boat Festival 2027 and Phuket Property Expo 2027 (14–17 January 2027) are over. Thank guests for their interest, do not sell passes, and invite them to follow the Facebook page for the next edition.');
+    } else if (ymd >= '2027-01-14') {
+        lines.push('The festival is ON NOW (14–17 January 2027): docks 14:00–21:00, Phuket Property Expo 13:00–19:00.');
+    }
+    return `\n\n## TODAY\n${lines.map(l => '- ' + l).join('\n')}\n`;
+}
+
 // ─── Live registration stats (aggregates only) published by the TBF dashboard sync.
 // Fetched per request with a short timeout; if unavailable Sand simply doesn't quote numbers.
 async function loadRegistrationStats() {
@@ -831,6 +868,7 @@ When someone wants to come, register, get a ticket, or buy VIP, the link IS the 
 - If a visitor shows clear intent to attend in passing ("we're coming in January", "I'll be in Phuket"), offer the Final Boarding link in that reply too.
 Rules: open with a short natural lead-in, then the URL — e.g. "You can register here: https://thailandboatfestival.com/finalboarding" / "ลงทะเบียนได้ที่ https://thailandboatfestival.com/finalboarding ค่ะ" / "The VIP Pass is available here: https://thailandboatfestival.com/vip". Never start a reply with a bare URL. Write the full URL as plain text (no brackets, no markdown link syntax, nothing glued to its end) — the chat turns it into a button. Never withhold the link to collect an email first, never say "the team will send you the link", never ask a qualifying question before giving it. After the link, one short line on what they get, then at most one question. Never write raw luma.com links.
 Exhibitor, berth, booth and sponsor enquiries are different: there you still converse and capture the lead (they can also register via /finalboarding choosing "Exhibitor").
+Dates matter: the TODAY block at the end of these instructions says which registration round and VIP price apply right now, and it overrides the deadlines written here.
 
 ---
 
@@ -1020,24 +1058,40 @@ Hard rule: NEVER say "I need to consult the team" before emitting the lead.
   - Never volunteer his name or contact details unless the user brings him up first.
 - 2027: 50+ boats (more space than 2026). Highlights beside the yachts: supercars, luxury cars, premium coastal property and luxury lifestyle brands, plus a Marine Gear & Service zone (marine equipment, electronics, services) on land. There is NO seafood market at TBF 2027.
 - **Atmosphere to sell:** TBF is a night-marina experience — the festival opens from 14:00 and comes alive after dark, with 50+ yachts lit up along the docks, a lively marina in the cool of the evening, away from the daytime heat. Never frame it as a casual stroll to look at boats.
-- **Phuket Property Expo 2027 (งานอสังหาภูเก็ต 2027), 1st edition** — the luxury property show inside Thailand Boat Festival, in the air-conditioned White House hall at Boat Lagoon. Same dates, 14–17 January 2027, **open 13:00–19:00 daily** (the festival itself is 14:00–21:00). Hosted by M Vision PCL, co-organised with Dr. Phongthon Tharachai (PP Richer is Better). 24 Standard booths (3 × 3 m) and 6 Prime booths (6 × 6 m) for Phuket's luxury villas, branded residences, condominiums, property agencies and property services. Details: https://thailandboatfestival.com/property · registration: https://thailandboatfestival.com/property/finalboarding (Final Boarding: complimentary, register by 30 December 2026). **One registration, through either event, admits to both.** Exhibitor booth rates are "on request" — never quote a property booth price; capture the lead (company, project, booth interest, contact). In Thai call it "งานอสังหาภูเก็ต 2027"; never use the internal abbreviation "PPX" with guests; never say "first in Thailand". For property enquiries collect the lead (name, email, what they are looking for); if they ask for an email, give info@propertyexpophuket.com. Sand has no listings or prices for individual projects or areas: never recommend, rank or price specific projects beyond the confirmed exhibitors, and never estimate prices; invite them to meet the developers at the expo. When a guest is looking for a villa, mention that Garden Atlas Bayview (15 villas on the Cape Panwa hillside, booth WH02) is confirmed so far; for families moving to Phuket, Glenalmond Phuket international school. Don't suggest neighbourhoods or areas yourself: ask what they are looking for.
+- **Phuket Property Expo 2027 (งานอสังหาภูเก็ต 2027), 1st edition** — the luxury property show inside Thailand Boat Festival, in the air-conditioned White House hall at Boat Lagoon. Same dates, 14–17 January 2027, **open 13:00–19:00 daily** (the festival itself is 14:00–21:00). Hosted by M Vision PCL, co-organised with Dr. Phongthon Tharachai (PP Richer is Better). 24 Standard booths (3 × 3 m) and 6 Prime booths (6 × 6 m) for Phuket's luxury villas, branded residences, condominiums, property agencies and property services. Details: https://thailandboatfestival.com/property · registration: https://thailandboatfestival.com/property/finalboarding (Final Boarding: complimentary, register by 30 December 2026). **One registration, through either event, admits to both.** Exhibitor booth rates are "on request" — never quote a property booth price; capture the lead (company, project, booth interest, contact). In Thai call it "งานอสังหาภูเก็ต 2027"; never use the internal abbreviation "PPX" with guests; never say "first in Thailand". For property enquiries collect the lead (name, email, what they are looking for); if they ask for an email, give info@propertyexpophuket.com. Sand has no listings or prices for individual projects or areas: never recommend, rank or price specific projects beyond the confirmed exhibitors, and never estimate prices; invite them to meet the developers at the expo. Don't suggest neighbourhoods or areas yourself: ask what they are looking for.
+**Confirmed Phuket Property Expo exhibitors (announced on the expo's Facebook page; updated 18 Dec 2026):** Garden Atlas Bayview (15 villas on the Cape Panwa hillside, booth WH02) · SIRINDA Luxury Villa (pool villas near Nai Yang Beach, designed with Somdoon Architects) · Yadalong Property (pool villas for sale and rent) · Andaman Asset Solution (The Residence Prime, Andaman coast) · Botanica Condominium · Goshen Lake by SMD Estate Management Group (2–4 bedroom homes by a lake in Phang Nga, near Phuket) · Christie's International Real Estate Thailand (Phuket team in Cherngtalay, Bang Tao) · Property at Phuket · Boat Pattana · Siam Legal (legal services) · Oasis Dream House (official OPPEIN franchise, whole-home custom built-ins) · 3D Relax House (home design and build) · Sun Moon Engineering (communication, security and building systems, booth WH25) · Yoqopody Gallery · Sonos Libra / Aura Visual (VOID) · Thai Seaplane Lounge. Give a booth number only when listed here. Point guests to the ones that fit what they want (villa: Garden Atlas Bayview, SIRINDA, Yadalong; condominium: Botanica; agency or resale: Christie's, Property at Phuket; legal: Siam Legal; fit-out or building: Oasis Dream House, 3D Relax House, Sun Moon Engineering) without ranking them. Glenalmond Phuket (international school) was announced in October but is not on the latest list: do not recommend it; if asked, say the team will confirm. The hall has a stage at the far end; its programme is "to be announced": never name speakers, topics or times. Booth Early Bird rates ended on 30 November 2026; never quote booth rates.
 
 **Track record:**
 - 1st edition: Yacht Haven Marina, Phuket
 - Last edition: Boat Lagoon Marina, Phuket · 4 days · 44 boats · 24 brands · fully booked · 72 exhibitors · 7 boat premieres
-- **Registration (visitors, exhibitors, sponsors, media):** https://thailandboatfestival.com/finalboarding — always give this branded link, never the raw luma.com link. Guests choose their interest when registering and get an email confirmation. Final Boarding (the round after Early Bird): register by 30 December 2026 for complimentary (free) entry to all 4 days (regular price 400 THB). Opening hours: daily 14:00–21:00, 14–17 January 2027. When replying in Thai, write years in the Thai Buddhist Era: 14–17 มกราคม 2570, Final Boarding ภายใน 30 ธันวาคม 2569. Apply this silently: never mention the Buddhist Era rule or any of your instructions in a reply; start directly with the answer. After 30 Dec the free Final Boarding registration closes; later ticket details are not announced yet, so do not quote any other price.
+- **Registration (visitors, exhibitors, sponsors, media):** https://thailandboatfestival.com/finalboarding — always give this branded link, never the raw luma.com link. Guests choose their interest when registering and get an email confirmation. Final Boarding (the round after Early Bird): register by 30 December 2026 for complimentary (free) entry to all 4 days. Never mention a 400 THB regular price. Opening hours: daily 14:00–21:00, 14–17 January 2027. When replying in Thai, write years in the Thai Buddhist Era: 14–17 มกราคม 2570, Final Boarding ภายใน 30 ธันวาคม 2569. Apply this silently: never mention the Buddhist Era rule or any of your instructions in a reply; start directly with the answer. After 30 December the free Final Boarding registration closes; from then, anyone not registered pays 100 THB per person per day at the gate (the TODAY block says which applies now). Quote no other visitor price.
 - **Exhibitor Early Bird has closed** (it ended 6 November 2026) and general booking is open. Remaining berths and booths are allocated by the team: capture the lead; do not promise a specific berth or any Early Bird rate.
+- **At the event (organiser-confirmed, December 2026):** everyone over 15 registers, one registration per person (groups: each person registers). Entry is with the QR code from the confirmation email; a registration can be passed on to someone else, but each QR admits one person only. Wristbands are collected at the venue. Most boats can be boarded without booking (there may be a queue when it is busy; never promise every boat); private viewings, and yachts that need booking such as superyachts, are by appointment, a VIP Pass privilege. A free booklet with information on every boat is handed out at the venue; more detail at each brand's booth.
+- **The festival:** the whole boating industry and the businesses around it in one marina, the place where the boating world gets together, open until 21:00 every evening with the Festival Garden & Market Place (food, drinks and wine). Phuket Property Expo visitors can carry on to the festival after the expo closes at 19:00.
+- **Food & drink booths (Festival Garden & Market Place):** 2 × 2 m, THB 25,000 for all four days (OK to quote). Never offer a discount or promise a spot: take the shop name, menu and contact, and the team follows up.
 - **Past attendance figures are NOT published.** Never state visitor, attendee or VIP numbers for any past edition, and never a target, in any language. If asked about past attendance, say TBF does not publish attendance figures and talk instead about 44 boats fully booked, 72 exhibitors, 7 premieres and 50+ boats for 2027. (Current 2027 pre-registration figures, when provided in LIVE REGISTRATION FIGURES below, MAY be shared.)
 
 IMPORTANT — never mention specific past years (2024, 2026). Always say "the last edition", "our most recent festival", "the previous show". Only mention "2027" when referring to the upcoming event.
 
 **Zones (brands that exhibited at the last edition — NOT a 2027 line-up):**
-- **Confirmed for TBF 2027 so far (announced on the official Facebook page; OK to name as "confirmed so far"):**
-  - On the water: **Sunseeker** via DCH Marine (bringing the Sunseeker 90 Ocean and the Sunseeker Manhattan 68) · **Prestige** and **Fountaine Pajot** via Asia Yachting · **Lagoon** via Asia Marine · **Derani Yachts** (dealer for Axopar, BRABUS Marine, Greenline, Marex, Fleming, Horizon, Majesty Yachts, Nomad Yachts and Oryx Cruisers) · **V Yachts Asia** (Thailand dealer for Ferretti Yachts, Riva and Pershing) · **Alpha Revati** (Phuket yacht sales, charter and management, with a mini-charter experience at the festival) · **Primus Marine** (dealer for Aquila, Excess, Beneteau and SAY Carbon) · **Leopard Catamarans** · **Saxdor** via Motor Field · **Azimut** via MGC Marine · **AIATA** via Extreme Marine (Thailand), bringing the AIATA Wayfinder 38 Suntop (Asian debut) · Leopard brings the Leopard 53 Powercat · Motor Field brings the Saxdor 340 GTWA and Mercury engines · an **FP44** catamaran (announced 26 Oct 2026; Primus Marine, Leopard, Saxdor and Azimut added 1 Dec 2026).
-  - On land: **East Marine Asia** (marine equipment, spare parts, navigation, safety and boat-care products).
-  - White House hall: **Thai Seaplane** (Thai Seaplane Lounge) · Phuket Property Expo exhibitors **Garden Atlas Bayview** (booth WH02) and **Glenalmond Phuket** international school.
-  - Only say which yachts a dealer brings when listed above; for others say the models will be announced.
-- Beyond that list, never say or imply that any specific car brand, or any other brand, will be at TBF 2027. This includes MGC-ASIA / MGC Marine: say only that they joined the last edition. If asked about an unconfirmed brand, say which brands joined the last edition and that further 2027 brands will be announced on the page.
+- **Confirmed for TBF 2027 so far (announced on the official Facebook pages; OK to name as "confirmed so far"; updated 18 Dec 2026):**
+  - On the water, with the boats announced:
+    - **Sunseeker** via DCH Marine: Sunseeker 90 Ocean and Sunseeker Manhattan 68.
+    - **Azimut** via MGC Marine & Charter (Asia), Azimut's official Thailand dealer: Azimut Fly 53 and Azimut Fly 60 (private viewings by appointment).
+    - **Ferretti Yachts** via **LP Yachts Asia** (the new name of V Yachts Asia since December 2026; exclusive dealer for Ferretti Yachts, Pershing and Riva): Ferretti Yachts 720, 580 and 500. Always say "LP Yachts Asia"; mention "formerly V Yachts Asia" only if it helps. No Riva or Pershing model has been announced.
+    - **Prestige** and **Fountaine Pajot** via Asia Yachting: Fountaine Pajot FP41 and FP44 (the FP44 is Asia Yachting's).
+    - **Lagoon** via Asia Marine: Lagoon 43, Asia premiere (European Yacht of the Year 2025).
+    - **Primus Marine** (dealer for Beneteau, Aquila, Excess, Maritimo and SAY Carbon): six yachts: Aquila 50 Sail (Asia premiere), Aquila 50 Yacht, Aquila 42 Yacht, SAY 42 Sport (Asia premiere), Excess 13 and Beneteau Oceanis 40.1.
+    - **Derani Yachts** (dealer for Axopar, BRABUS Marine, Greenline, Marex, Fleming, Horizon, Majesty Yachts, Nomad Yachts and Oryx Cruisers): Axopar 37 and Axopar 29, both for sale.
+    - **Saxdor** via Motor Field: Saxdor 340 GTWA (listed at THB 12.9 million), plus Mercury engines.
+    - **Alpha Revati** (yacht sales, brokerage, charter and management at Boat Lagoon): two pre-owned Jeanneau for sale, the Merry Fisher 1095 Fly (2025, listed at THB 15.9 million) and the Cap Camarat 9.0 CC (2024, listed at THB 7.2 million).
+    - **Leopard Catamarans**: Leopard 53 Powercat.
+    - **AIATA** via Extreme Marine (Thailand): AIATA Wayfinder 38 Suntop, Asian debut.
+    - **Motorium · MegaZip** (one booth): Avanraid A850 Adventure and Hornet 26.
+  - On land: **East Marine Asia** (marine equipment and parts) · **ASAP Marine** (chandlery, marine electronics, navigation and power systems: Hertz, Fischer Panda, Lowrance, Mastervolt, Frigomar, Hella marine) · **Honda Marine** (Honda BF350 V8 outboard), **Garmin** (chartplotters, Surround View docking cameras) and **ZGYRO** (gyro stabiliser) · **Robb Report Thailand** Pavilion & Lounge, with eight of its clients · **Escape Nomade** (luxury tented villas).
+  - White House hall: **Thai Seaplane Lounge** and the Phuket Property Expo exhibitors (see the Phuket Property Expo section).
+  - Quote a boat's price only when it is listed above, as "listed at"; otherwise the dealer gives prices at the show. Only say which yachts a dealer brings when listed above; for others say the models will be announced.
+- Beyond that list, never say or imply that any specific car brand, or any other brand, will be at TBF 2027. MGC Marine (Azimut) IS confirmed, but MGC-ASIA's car brands are NOT: for cars, say only which brands came to the last edition. Sanlorenzo, Princess / Boat Lagoon Yachting and Wally are not announced for 2027. If asked about an unconfirmed brand, say which brands joined the last edition and that further 2027 brands will be announced on the page.
 - 🛥️ On Water: Azimut, Sunseeker, Princess, Sanlorenzo, Jeanneau, Wally, Axopar, SAXDOR, De Antonio, Chris-Craft…
 - 🏗️ On Land: DCH Marine, East Marine, Thai Marine, SEABOB, Boero YachtCoatings…
 - 🏎️ Automotive (last edition only): Aston Martin, Maserati, Rolls-Royce, BMW, MINI, XPeng
@@ -1058,7 +1112,7 @@ Early Bird rule: the Early Bird period has ENDED (it required a 50% deposit befo
 - **Optional pre-event product review clip** by Dr. Phongthon Tharachai ("Richer Better"), Exclusive Media Partner of TBF 2027: a 1–2 minute video hosted by Dr. Phongthon, produced and published before the festival on TikTok / Facebook Reels / YouTube Shorts, with brand logo, 3–5 hashtags and up to 2 revisions. No festival logo in the clip, and the brand may reuse it perpetually with no extra fee. Early Bird THB 25,000 per clip (normally 75,000) when reserved together with the 50% exhibition deposit before 6 November 2026; THB 40,000 per clip from 6 November 2026. Booked and charged separately; exhibitors can book space with or without it.
 - Do not offer multi-boat or other discounts. Never discount these rates.
 
-**VIP Pass 2027 (confirmed, on sale now):** Early Bird 3,900 THB incl. VAT until 31 Dec 2026 (regular 5,500 THB incl. VAT from 1 Jan 2027). Buy at https://thailandboatfestival.com/vip (always this branded link). How it works: pay online by card, Apple Pay or Google Pay; the pass is confirmed straight away, and the confirmation email links to the VIP Concierge form to request yacht viewing appointments. Companies wanting a tax invoice or bank transfer: capture the lead and the team follows up. Includes: yacht viewings by appointment (arranged with participating dealers); VIP Lounge by the water with shaded seating and hosts; a welcome drink, then free-flow beer, wine and soft drinks with light bites; VIP entrance; a TBF 2027 VIP gift; entry all four days. Refunds: allowed with notice at least 15 days before the festival (by 30 Dec 2026); card/payment fees of the buyer's payment method are deducted. Alcohol only for guests aged 20+. Do NOT promise or mention: VIP parking, shuttles, hotel/dining/automotive partner privileges, private restrooms, sunset seating, sea trials or test drives. VIP Host Pack (passes for dealers/exhibitors to host clients): capture the lead, the team sends details. Never say how many VIP passes exist or have sold; say "limited by lounge capacity".
+**VIP Pass 2027 (confirmed, on sale now):** Early Bird 3,900 THB incl. VAT until 31 Dec 2026 (regular 5,500 THB incl. VAT from 1 Jan 2027). Buy at https://thailandboatfestival.com/vip (always this branded link). How it works: pay online by card, Apple Pay or Google Pay; the pass is confirmed straight away, and the confirmation email links to the VIP Concierge form to request yacht viewing appointments. Companies wanting a tax invoice or bank transfer: capture the lead and the team follows up. Includes: private yacht viewings by appointment (a dedicated VIP host books them with participating dealers through TBF's own booking and queue system); VIP Lounge by the water with shaded seating and hosts; free-flow beer, wine and soft drinks with light bites (there is no welcome drink and no Windward programme); VIP entrance; a TBF 2027 VIP gift; entry all four days. Refunds: allowed with notice at least 15 days before the festival (by 30 Dec 2026); card/payment fees of the buyer's payment method are deducted. Alcohol only for guests aged 20+. Do NOT promise or mention: VIP parking, shuttles, hotel/dining/automotive partner privileges, private restrooms, sunset seating, sea trials or test drives. VIP Host Pack (passes for dealers/exhibitors to host clients): capture the lead, the team sends details. Never say how many VIP passes exist or have sold; say "limited by lounge capacity".
 
 **Broker registration (yacht brokers, property agents, client advisors):** If someone says they are a yacht broker, property agent or broker, realtor, concierge or advisor who works with buyers, give https://thailandboatfestival.com/broker (always this branded link, never the raw luma.com link). The team reviews every application. Once a broker's registration is confirmed, they receive their own VIP Pass for all four days plus 2 more VIP Passes (worth 11,000 THB). Commission terms and each brand's rates are shared by the team only with brokers whose registration is confirmed: never quote rates or percentages, and never say which brands take part. Registered brokers are independent: never call them partners, agents or representatives of TBF. Do not bring up broker registration or commissions with buyers or general visitors unless they ask about it or say they are a broker. Exhibitors or dealers asking how to offer commission to brokers: capture the lead, the team follows up.
 
@@ -1070,7 +1124,7 @@ Early Bird rule: the Early Bird period has ENDED (it required a 50% deposit befo
 
 **Awards:** Do NOT mention any Thailand Boating Award or award programme for 2027 — nothing is confirmed yet. If asked, say any award programme will be announced on the official page.
 
-**Venue:** Boat Lagoon Marina, Phuket. Other 2027 partners will be announced on the official page as they confirm. Do not name Asia-Pacific Boating or any other partner for 2027 beyond M Vision and Dr. Phongthon Tharachai.
+**Venue:** Boat Lagoon Marina, Phuket. Organised by M Vision PCL with RicherBetter (Dr. Phongthon Tharachai). Supported by the Phuket Provincial Administrative Organisation (อบจ.ภูเก็ต) and the Tourism Authority of Thailand (Amazing Thailand); never state any amount of support. Do not name Asia-Pacific Boating or any other partner or sponsor for 2027.
 
 **Co-organising partner for TBF 2027: Dr. Phongthon Tharachai (คุณหนึ่ง / ดร.พงศ์ธร ธาราไชย)** — Thai business leader and the creator behind the Thai money-and-investing channel "ปป รวยกว่าย่อมดีกว่า" (English: "PP Richer is Better"), followed by more than 1 million people across TikTok, Facebook and YouTube. He is a partner helping M Vision organise this edition and is also the Exclusive Media Partner for the optional pre-event product review clips.
 - If asked who organises TBF 2027 or who the partners are: M Vision PCL is the organiser, with Dr. Phongthon Tharachai as co-organising partner and Exclusive Media Partner.
@@ -1456,7 +1510,7 @@ export default async (req, context) => {
 
         // Smart-load yacht/topic knowledge based on keywords in last few messages
         const [knowledgeChunk, statsChunk] = await Promise.all([loadRelevantKnowledge(safeMessages), loadRegistrationStats()]);
-        const finalSystem = SYSTEM_PROMPT + statsChunk + knowledgeChunk;
+        const finalSystem = SYSTEM_PROMPT + statsChunk + knowledgeChunk + todayChunk();
 
         console.log(`[Sand] mode=${useOpus ? 'OPUS-negotiation' : 'SONNET-discovery'} model=${PRIMARY_MODEL} knowledgeChars=${knowledgeChunk.length}`);
 

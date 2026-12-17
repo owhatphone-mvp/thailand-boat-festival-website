@@ -1,9 +1,9 @@
 # Wally
 
-> **File path:** `knowledge/yachts/wally.md`
-> **Keywords:** `["wally", "วอลลี่", "wally yachts", "wallypower", "wallywhy"]`
-> **Last updated:** 2026-10-03
+> **Last updated:** 2026-12-18 (TBF 2027 status)
 > **Source confidence:** Web-sourced (wally.com, Ferretti Group, Pressmare, Boote, YachtBuyer, Yacht Style, Bloomberg)
+
+> **TBF 2027:** LP Yachts Asia (formerly V Yachts Asia) is confirmed with Ferretti Yachts models only. Never say or imply that a Wally will be at TBF 2027.
 
 ## Identity
 
@@ -11,7 +11,7 @@ Wally is an avant-garde Italian-Monegasque yacht brand founded in 1994 and part 
 
 ## Asian Market & Thai Dealer
 
-As of 2026, **V Yachts Asia** (Phuket Boat Lagoon) is Ferretti Group's dealer in Thailand. It has represented Ferretti Yachts, Pershing and Riva since 2021. For Wally, contact V Yachts Asia or Ferretti Group Asia Pacific; confirm current Wally coverage with the brand.
+As of 2026, **LP Yachts Asia** (formerly V Yachts Asia; Phuket Boat Lagoon) is Ferretti Group's dealer in Thailand. It has represented Ferretti Yachts, Pershing and Riva since 2021. For Wally, contact V Yachts Asia or Ferretti Group Asia Pacific; confirm current Wally coverage with the brand.
 
 ## Lineup (current models)
 
@@ -50,4 +50,3 @@ At the last edition (TBF 2026), V Yachts Asia presented Ferretti Group brands. R
 - Describe Wally as independent. It has been part of Ferretti Group since 2019.
 - Comment on the Ferretti shareholder dispute beyond the public facts.
 - Quote definitive prices or overstate production volume.
-- Say or imply that Wally or V Yachts Asia will exhibit at TBF 2027.

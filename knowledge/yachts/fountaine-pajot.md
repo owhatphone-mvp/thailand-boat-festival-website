@@ -2,8 +2,10 @@
 
 > **File path:** `knowledge/yachts/fountaine-pajot.md`
 > **Keywords:** `["fountaine-pajot", "fp-catamaran", "ฟองแตน ปาโช", "dufour-yachts"]`
-> **Last updated:** 2026-10-03
+> **Last updated:** 2026-12-18 (TBF 2027 status)
 > **Source confidence:** Web-sourced (catamarans-fountaine-pajot.com, FP Group press release Jul 2026, Marine Industry News, Yacht Style, Figaro Nautisme)
+
+> **Confirmed for TBF 2027 (announced 2 Dec 2026):** Asia Yachting brings the Fountaine Pajot FP41 and FP44.
 
 ## Identity
 
@@ -53,4 +55,3 @@ Whether Fountaine Pajot exhibited at the last edition (TBF 2026) is not confirme
 - List the Bali 5.4 as a Fountaine Pajot model. Bali belongs to the Catana Group.
 - Use the old range names (Isla, Tanna, Aura) as current models without checking.
 - Quote definitive prices.
-- Say or imply that Fountaine Pajot or Asia Yachting will exhibit at TBF 2027.

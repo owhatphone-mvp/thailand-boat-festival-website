@@ -1,9 +1,9 @@
 # Lagoon Catamarans
 
-> **File path:** `knowledge/yachts/lagoon.md`
-> **Keywords:** `["lagoon", "lagoon-catamarans", "ลากูน", "catamaran-lagoon"]`
-> **Last updated:** 2026-10-03
+> **Last updated:** 2026-12-18 (TBF 2027 status)
 > **Source confidence:** Web-sourced (Groupe Beneteau press, Yacht Style, Figaro Nautisme, Multihulls World, Katamarans.com)
+
+> **Confirmed for TBF 2027 (announced 2 Dec 2026):** Asia Marine, Lagoon dealer for Thailand, brings the Lagoon 43 as an Asia premiere (European Yacht of the Year 2025).
 
 ## Identity
 
@@ -50,4 +50,3 @@ Whether Lagoon exhibited at the last edition (TBF 2026) is not confirmed. ASIAMA
 - Describe Lagoon as a custom builder. It is a production builder, with semi-custom options only on its largest models.
 - Quote definitive prices; give ballpark ranges only.
 - Name owners.
-- Say or imply that Lagoon or ASIAMARINE will exhibit at TBF 2027.

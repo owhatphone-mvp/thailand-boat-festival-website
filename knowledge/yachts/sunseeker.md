@@ -2,8 +2,10 @@
 
 > **File path:** `knowledge/yachts/sunseeker.md`
 > **Keywords:** `["sunseeker", "ซันซีคเกอร์", "sunseeker yachts"]`
-> **Last updated:** 2026-10-03
+> **Last updated:** 2026-12-18 (TBF 2027 status)
 > **Source confidence:** Verified (sunseeker.com press releases, Cannes Yachting Festival exhibitor release, Pressmare, Marine Industry News, Yacht Style)
+
+> **Confirmed for TBF 2027:** DCH Marine brings the Sunseeker 90 Ocean and the Sunseeker Manhattan 68.
 
 ## Identity
 British motor yacht builder from Poole, Dorset, founded in 1969. Known for sporty, performance-led styling from ~17m to ~30m. Since July 2026 its long-term owners are investment firms Cross Ocean Partners and Cheyne Capital, with Scott Millar named incoming CEO.
@@ -45,4 +47,3 @@ At the last edition (TBF 2026), Sunseeker was shown through DCH Marine, includin
 - Speculate on future ownership changes or go into deal details; just say it has long-term owners and a new CEO as of 2026
 - Say Sunseeker is owned by Wanda Group (that ended in 2024)
 - Say the Predator 55 is new for 2026 (it premiered in 2024)
-- Say Sunseeker or DCH Marine will exhibit at TBF 2027
