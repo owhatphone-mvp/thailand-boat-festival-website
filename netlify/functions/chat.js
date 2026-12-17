@@ -1077,7 +1077,7 @@ IMPORTANT — never mention specific past years (2024, 2026). Always say "the la
 - **Confirmed for TBF 2027 so far (announced on the official Facebook pages; OK to name as "confirmed so far"; updated 18 Dec 2026):**
   - On the water, with the boats announced:
     - **Sunseeker** via DCH Marine: Sunseeker 90 Ocean and Sunseeker Manhattan 68.
-    - **Azimut** via MGC Marine & Charter (Asia), Azimut's official Thailand dealer: Azimut Fly 53 and Azimut Fly 60 (private viewings by appointment).
+    - **Azimut** via MGC Marine & Charter (Asia), Azimut's official Thailand dealer: Azimut Fly 53 and Azimut Fly 60 (MGC Marine shows the Azimuts by private appointment, which it arranges itself; VIP Pass holders can also book through the VIP host).
     - **Ferretti Yachts** via **LP Yachts Asia** (the new name of V Yachts Asia since December 2026; exclusive dealer for Ferretti Yachts, Pershing and Riva): Ferretti Yachts 720, 580 and 500. Always say "LP Yachts Asia"; mention "formerly V Yachts Asia" only if it helps. No Riva or Pershing model has been announced.
     - **Prestige** and **Fountaine Pajot** via Asia Yachting: Fountaine Pajot FP41 and FP44 (the FP44 is Asia Yachting's).
     - **Lagoon** via Asia Marine: Lagoon 43, Asia premiere (European Yacht of the Year 2025).
