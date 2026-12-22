@@ -143,6 +143,19 @@ tr.row:hover { background: rgba(201,168,76,0.06); }
 }
 .flag-btn:hover { background: rgba(201, 48, 48, 0.22); color: #ffbcbc; }
 .flag-btn.flagged { background: rgba(45, 122, 79, 0.18); border-color: rgba(45, 122, 79, 0.4); color: #a0e0b5; cursor: default; }
+.tr-btn {
+    margin-top: 0.5rem; margin-right: 0.4rem; padding: 0.35rem 0.75rem; font-size: 0.75rem;
+    background: rgba(96,165,250,0.12); border: 1px solid rgba(96,165,250,0.35); color: #a9cdfd;
+    border-radius: 5px; cursor: pointer; font-family: inherit;
+}
+.tr-btn:hover { background: rgba(96,165,250,0.22); }
+.tr-btn:disabled { opacity: 0.6; cursor: default; }
+.tr-out {
+    margin-top: 0.6rem; padding: 0.6rem 0.8rem; border-left: 3px solid var(--blue);
+    background: rgba(96,165,250,0.08); border-radius: 4px; white-space: pre-wrap; line-height: 1.65; font-size: 0.88rem;
+}
+.tr-out:empty { display: none; }
+.tr-line { color: #a9cdfd; margin-top: 0.2rem; white-space: normal; }
 .lead-block {
     margin-top: 1.5rem; padding: 1rem 1.2rem;
     background: rgba(201,168,76,0.08); border: 1px solid var(--glass-border);
@@ -157,6 +170,8 @@ tr.row:hover { background: rgba(201,168,76,0.06); }
 @media (max-width: 720px) {
     th.hide-mobile, td.hide-mobile { display: none; }
     .stat-value { font-size: 1.4rem; }
+    #trList { display: none; }
+    .modal-foot { flex-wrap: wrap; }
 }
 </style>
 </head>
@@ -187,6 +202,7 @@ tr.row:hover { background: rgba(201,168,76,0.06); }
         <button class="filter-btn"        data-filter="hot"      onclick="setFilter('hot')">🔥 Hot</button>
         <button class="filter-btn"        data-filter="followup" onclick="setFilter('followup')">🟡 Follow-up</button>
         <button class="filter-btn"        data-filter="cold"     onclick="setFilter('cold')">❄️ Cold</button>
+        <button class="tr-btn" id="trList" style="margin:0" onclick="translateList()">🌐 แปลข้อความแรกเป็นไทย</button>
     </div>
 
     <div class="table-wrap">
@@ -219,6 +235,7 @@ tr.row:hover { background: rgba(201,168,76,0.06); }
         </div>
         <div class="modal-body" id="mBody"></div>
         <div class="modal-foot">
+            <button class="btn primary" id="trAll" onclick="translateAll()">🌐 แปลไทยทั้งหมด</button>
             <button class="btn" id="bCopyLead" onclick="copyLead()">📋 Copy LEAD</button>
             <button class="btn" id="bCopyFull" onclick="copyFull()">📜 Copy Full</button>
             <button class="btn" onclick="downloadMd()">💾 Download .md</button>
@@ -315,7 +332,7 @@ function renderTable() {
             <td class="hide-mobile">${escapeHtml(c.company || '—')}</td>
             <td><span class="badge ${statusBadgeClass(status)}">${escapeHtml(status)}</span></td>
             <td class="hide-mobile">${c.messageCount || 0}</td>
-            <td class="hide-mobile preview">${escapeHtml(c.firstMessage || '')}</td>
+            <td class="hide-mobile preview">${escapeHtml(c.firstMessage || '')}${firstTh[c.id] ? `<div class="tr-line">🇹🇭 ${escapeHtml(firstTh[c.id])}</div>` : ''}</td>
             <td>${escapeHtml(c.lang || '—')}</td>
         </tr>`;
     }).join('');
@@ -350,6 +367,8 @@ async function openConv(id) {
         body += `<div class="msg ${m.role}" data-idx="${idx}">
             <div class="msg-role">${role}</div>
             <div class="msg-content">${escapeHtml(m.content || '')}</div>
+            <div class="tr-out" id="tr-${idx}" lang="th"></div>
+            ${needsThai(m.content) ? `<button class="tr-btn" id="trb-${idx}" onclick="translateOne(${idx})">🌐 แปลไทย</button>` : ''}
             ${flagBtn}
         </div>`;
     });
@@ -360,12 +379,97 @@ async function openConv(id) {
         </div>`;
     }
     document.getElementById('mBody').innerHTML = body || '<p class="empty">No messages.</p>';
+    const all = document.getElementById('trAll');
+    all.style.display = pendingIdx().length ? '' : 'none';
+    all.disabled = false; all.textContent = '🌐 แปลไทยทั้งหมด';
     document.getElementById('modalBg').classList.add('active');
 }
 
 function closeModal() {
     document.getElementById('modalBg').classList.remove('active');
     currentId = null;
+}
+
+// ─── TRANSLATE TO THAI ───
+const firstTh = {}; // conversation id → Thai version of its first message
+
+// True when the text has words but they are mostly not Thai.
+function needsThai(t) {
+    const s = String(t || '').replace(/https?:\/\/\S+|\S+@\S+/g, '');
+    const thai = (s.match(/[\u0E00-\u0E7F]/g) || []).length;
+    const other = (s.match(/\p{L}/gu) || []).length - (s.match(/[\u0E00-\u0E7F]/g) || []).filter(c => /\p{L}/u.test(c)).length;
+    return other > 1 && thai < other * 0.5;
+}
+
+async function requestThai(items) {
+    const r = await fetch('/api/admin-conversations?action=translate', {
+        method: 'POST', credentials: 'include',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ items })
+    });
+    const d = await r.json().catch(() => ({}));
+    if (!r.ok) throw new Error(d.error || ('HTTP ' + r.status));
+    return d.items || [];
+}
+
+function pendingIdx() {
+    return (currentConv?.messages || []).map((m, i) => i)
+        .filter(i => { const b = document.getElementById('trb-' + i); return b && b.style.display !== 'none'; });
+}
+
+// Shows the results; ignores them if another conversation has been opened meanwhile.
+async function translateIdx(list) {
+    const id = currentId;
+    list.forEach(i => { const b = document.getElementById('trb-' + i); b.disabled = true; b.textContent = 'กำลังแปล…'; });
+    let failed = '';
+    try {
+        const res = await requestThai(list.map(idx => ({ id, idx })));
+        if (currentId !== id) return false;
+        res.forEach(x => {
+            if (!x.th) return;
+            document.getElementById('tr-' + x.idx).textContent = x.th;
+            document.getElementById('trb-' + x.idx).style.display = 'none';
+        });
+    } catch (e) { console.error('translate', e); failed = e.message; }
+    if (currentId !== id) return false;
+    list.forEach(i => {
+        const b = document.getElementById('trb-' + i);
+        if (b.style.display !== 'none') { b.disabled = false; b.textContent = '🌐 แปลไม่สำเร็จ กดอีกครั้ง'; b.title = failed; }
+    });
+    return !failed;
+}
+function translateOne(idx) { return translateIdx([idx]); }
+
+async function translateAll() {
+    const btn = document.getElementById('trAll');
+    const list = pendingIdx();
+    btn.disabled = true;
+    let ok = true;
+    for (let i = 0; i < list.length && ok; i += 4) {
+        btn.textContent = `กำลังแปล… ${i}/${list.length}`;
+        ok = await translateIdx(list.slice(i, i + 4));
+    }
+    if (!currentId) return;
+    const left = pendingIdx().length;
+    btn.disabled = false;
+    btn.textContent = left ? '🌐 แปลส่วนที่เหลือ' : '🌐 แปลไทยทั้งหมด';
+    btn.style.display = left ? '' : 'none';
+}
+
+async function translateList() {
+    const btn = document.getElementById('trList');
+    const list = applyFilter().filter(c => needsThai(c.firstMessage) && !firstTh[c.id]).slice(0, 40);
+    if (!list.length) { btn.textContent = '✓ ไม่มีข้อความต้องแปล'; setTimeout(() => { btn.textContent = '🌐 แปลข้อความแรกเป็นไทย'; }, 2000); return; }
+    btn.disabled = true;
+    let label = '🌐 แปลข้อความแรกเป็นไทย';
+    try {
+        for (let i = 0; i < list.length; i += 8) {
+            btn.textContent = `กำลังแปล… ${i}/${list.length}`;
+            (await requestThai(list.slice(i, i + 8).map(c => ({ id: c.id, idx: -1 })))).forEach(x => { if (x.th) firstTh[x.id] = x.th; });
+            renderTable();
+        }
+    } catch (e) { console.error('translate', e); label = '🌐 แปลไม่สำเร็จ กดอีกครั้ง'; }
+    btn.disabled = false; btn.textContent = label;
 }
 
 // ─── EXPORT HELPERS (modal action buttons) ───
