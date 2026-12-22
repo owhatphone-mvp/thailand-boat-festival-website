@@ -463,6 +463,31 @@ footer .legal{grid-column:1/-1;border-top:1px solid #163946;padding-top:20px;fon
 .plan-sand{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center;margin:0 0 44px;font-size:.95rem;color:var(--muted)}
 @media (max-width:980px){.plan{grid-template-columns:1fr 1fr}.plan>div:nth-child(2){border-right:0}.plan>div:nth-child(-n+2){border-bottom:1px solid #c9d3cc}}
 @media (max-width:560px){.plan{grid-template-columns:1fr}.plan>div{border-right:0;border-bottom:1px solid #c9d3cc}.plan>div:last-child{border-bottom:0}}
+
+/* festive layer: on until 1 Jan 2027 (Bangkok), set by the script at the top of <body> */
+.fx{display:none}
+.festive{--gold:#e8c67a;--gold-2:#f6e3b0;--pine:#2f7d5b}
+.festive .hero h1 em{color:var(--gold)}
+.festive .hero .tag{border-color:var(--gold);color:var(--gold-2)}
+.festive .fx-greet{display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center;margin:0 0 18px;color:var(--gold-2);letter-spacing:.14em}
+.festive .fx-greet i{font-style:normal;color:var(--gold);animation:fxPulse 2.6s ease-in-out infinite}
+.festive .fx-greet a{color:var(--foam);text-decoration:none;border-bottom:1px solid var(--gold);padding-bottom:2px}
+.festive .fx-greet a:hover{color:var(--gold)}
+.festive .fx-lights{display:block;position:absolute;left:0;right:0;top:0;height:34px;z-index:2;pointer-events:none}
+.festive .fx-lights::before{content:"";position:absolute;left:0;right:0;top:9px;height:1px;background:rgba(246,227,176,.35)}
+.festive .fx-lights span{position:absolute;top:10px;width:8px;height:11px;border-radius:50% 50% 50% 50%/40% 40% 60% 60%;background:var(--c);box-shadow:0 0 10px 2px var(--c);animation:fxTwinkle 3.2s ease-in-out infinite;animation-delay:var(--d)}
+.festive .fx-snow{display:block;position:absolute;inset:0;z-index:1;pointer-events:none;overflow:hidden}
+.festive .fx-snow span{position:absolute;top:-12px;width:var(--s);height:var(--s);border-radius:50%;background:var(--gold-2);opacity:0;filter:blur(.4px);animation:fxFall var(--t) linear infinite;animation-delay:var(--d)}
+.festive .hero .wrap{position:relative;z-index:3}
+.festive .head .mono::before{content:"✦";color:var(--gold);margin-right:8px;font-size:.8em}
+.festive section.dark .conf27{border-color:var(--gold)}
+.festive .conf27>.mono{color:var(--gold)}
+.festive .fx-gift{display:inline-block;align-self:flex-start;background:var(--pine);color:#fff;padding:4px 10px;font-family:"IBM Plex Mono",monospace;font-size:.68rem;letter-spacing:.1em;text-transform:uppercase}
+.festive .fx-foot{display:block;margin-top:6px;color:var(--gold)}
+@keyframes fxTwinkle{0%,100%{opacity:1}50%{opacity:.35}}
+@keyframes fxPulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.55;transform:scale(.85)}}
+@keyframes fxFall{0%{transform:translate3d(0,0,0);opacity:0}10%{opacity:.75}85%{opacity:.5}100%{transform:translate3d(var(--x),640px,0);opacity:0}}
+@media (prefers-reduced-motion:reduce){.festive .fx-lights span,.festive .fx-snow span,.festive .fx-greet i{animation:none}.festive .fx-snow{display:none}}
 </style>
 <script type="application/ld+json">{
  "@context": "https://schema.org",
@@ -506,7 +531,7 @@ footer .legal{grid-column:1/-1;border-top:1px solid #163946;padding-top:20px;fon
    "name": "What is there to see?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "50+ yachts in the water across five docks, from day boats to yachts of about 29 m, and 100+ booths on land with supercars and luxury cars, coastal real estate, private aviation, marine equipment and lifestyle brands. Confirmed for 2027 so far: Sunseeker (DCH Marine), Sanlorenzo, Bluegame (Sanlorenzo Thailand), Princess, Jeanneau (Boat Lagoon Yachting), Azimut (MGC Marine), Ferretti Yachts (LP Yachts Asia), Prestige, Fountaine Pajot (Asia Yachting), Lagoon (Asia Marine), Bali Catamarans (Fairview), Aquila, Excess, Beneteau (Primus Marine), Axopar, BRABUS Marine, Greenline, Marex, Fleming, Horizon, Majesty Yachts, Nomad Yachts, Oryx Cruisers (Derani Yachts), Saxdor (Motor Field), Leopard Catamarans, AIATA (Extreme Marine Thailand), Avanraid, Hornet (Motorium, MegaZip), Sea-Doo (Siam Watercraft), Alpha Revati, East Marine Asia, ASAP Marine, Honda Marine, Garmin, ZGYRO, Thai Seaplane, Robb Report Thailand and Escape Nomade, with more announced as brands confirm. The Festival Garden & Market Place serves food, drinks and wine until 21:00."
+    "text": "50+ yachts in the water across five docks, from day boats to yachts of about 29 m, and 100+ booths on land with supercars and luxury cars, coastal real estate, private aviation, marine equipment and lifestyle brands. Confirmed for 2027 so far: Sunseeker (DCH Marine), Sanlorenzo, Bluegame (Sanlorenzo Thailand), Princess, Jeanneau (Boat Lagoon Yachting), Azimut (MGC Marine), Ferretti Yachts (LP Yachts Asia), Prestige, Fountaine Pajot (Asia Yachting), Lagoon (Asia Marine), Bali Catamarans (Fairview), Aquila, Excess, Beneteau (Primus Marine), Axopar, BRABUS Marine, Greenline, Marex, Fleming, Horizon, Majesty Yachts, Nomad Yachts, Oryx Cruisers (Derani Yachts), Saxdor (Motor Field), Leopard Catamarans, AIATA (Extreme Marine Thailand), Avanraid, Hornet (Motorium, MegaZip), Free Bird, Sea-Doo (Siam Watercraft), MiniCat, Alpha Revati, East Marine Asia, ASAP Marine, Honda Marine, Garmin, ZGYRO, HondaJet, Bangkok Jets, Thai Seaplane, BMW (BMW Millennium Auto), XPENG, Robb Report Thailand and Escape Nomade, with more announced as brands confirm. The Festival Garden & Market Place serves food, drinks and wine until 21:00."
    }
   },
   {
@@ -538,6 +563,7 @@ footer .legal{grid-column:1/-1;border-top:1px solid #163946;padding-top:20px;fon
 </head>
 <body>
 
+<script>(function(){if(Date.now()<Date.parse('2027-01-01T17:00:00Z'))document.documentElement.classList.add('festive')})();</script>
 <header class="top">
   <div class="wrap">
     <a href="#top" aria-label="Thailand Boat Festival home"><img src="/images/cropped-log-01.png" alt="Thailand Boat Festival"></a>
@@ -560,6 +586,7 @@ footer .legal{grid-column:1/-1;border-top:1px solid #163946;padding-top:20px;fon
 <section class="hero" style="padding:0">
   <div class="photo" role="img" aria-label="Visitors walking the floating pontoons between yachts at Thailand Boat Festival 2026, Boat Lagoon Marina" style="background-image:url('/images/7.jpg')"></div>
   <div class="wrap">
+    <p class="fx fx-greet mono"><span><i>✦</i> Season's greetings from Phuket</span><a href="https://www.facebook.com/reel/1709581434219332/" target="_blank" rel="noopener">▶ Watch our Christmas film</a></p>
     <div class="eyebrow mono"><span class="tag">3rd Edition</span><span>Thailand Boat Festival 2027</span></div>
     <h1>The boat festival<em>in the heart of Phuket</em></h1>
     <p class="lede">50+ yachts in the water, 100+ booths on land and a resort hotel inside the marina. Four days at Boat Lagoon, 9 km from Phuket Town.<span class="th" lang="th">เรือยอชท์ในน้ำ 50+ ลำ บูธบนบก 100+ บูธ และรีสอร์ตในมารีน่า 4 วันที่ Boat Lagoon ห่างตัวเมืองภูเก็ต 9 กม.</span></p>
@@ -597,6 +624,7 @@ footer .legal{grid-column:1/-1;border-top:1px solid #163946;padding-top:20px;fon
     <p class="plan-sand"><span>Questions about your visit? Sand, our concierge, answers day and night in your language.</span><a class="btn btn-ink" href="/ask-sand">Ask Sand</a></p>
     <div class="passes">
       <div class="pass">
+        <span class="fx fx-gift">This season's gift</span>
         <span class="mono" data-dl>Final Boarding · closes 30 Dec 2026</span>
         <h3>4-Day Pass</h3>
         <div class="price">Complimentary<small>all four days</small></div>
@@ -634,7 +662,7 @@ footer .legal{grid-column:1/-1;border-top:1px solid #163946;padding-top:20px;fon
       <div><div class="mono">On the dock</div><h2>The <em>line-up</em></h2></div>
       <p>Brands and exhibitors confirmed for 2027, on the water and on land.<span class="th" lang="th">แบรนด์และผู้ร่วมงานที่ยืนยันสำหรับปี 2027 ทั้งในน้ำและบนบก</span></p>
     </div>
-    <div class="conf27"><span class="mono">Confirmed for 2027 so far</span><ul><li>Sunseeker<small>DCH Marine · 90 Ocean, Manhattan 68</small></li><li>Sanlorenzo · Bluegame<small>Sanlorenzo Thailand · SL86A, SX88, BG42</small></li><li>Princess · Jeanneau<small>Boat Lagoon Yachting · Y95, F55, DB37</small></li><li>Azimut<small>MGC Marine · Fly 53, Fly 60</small><a class="vid" href="https://www.facebook.com/reel/1684257250164522/" target="_blank" rel="noopener">▶ Watch video</a></li><li>Ferretti Yachts<small>LP Yachts Asia · 720, 580, 500</small><a class="vid" href="https://www.facebook.com/reel/2201385573802890/" target="_blank" rel="noopener">▶ Watch video</a></li><li>Prestige · Fountaine Pajot<small>Asia Yachting · FP41, FP44</small></li><li>Lagoon<small>Asia Marine · Lagoon 43</small></li><li>Bali Catamarans<small>Fairview</small></li><li>Aquila · Excess · Beneteau<small>Primus Marine</small></li><li>Axopar · BRABUS Marine · Greenline · Marex · Fleming · Horizon · Majesty Yachts · Nomad Yachts · Oryx Cruisers<small>Derani Yachts</small><a class="vid" href="https://www.facebook.com/reel/1823143695471204/" target="_blank" rel="noopener">▶ Watch video</a></li><li>Saxdor · Mercury<small>Motor Field · Saxdor 340 GTWA</small><a class="vid" href="https://www.facebook.com/reel/2119156635451430/" target="_blank" rel="noopener">▶ Watch video</a></li><li>Leopard Catamarans<small>Leopard 53 Powercat</small></li><li>AIATA<small>Extreme Marine (Thailand) · Wayfinder 38 Suntop</small></li><li>Avanraid · Hornet<small>Motorium · MegaZip</small><a class="vid" href="https://www.facebook.com/reel/4573438192920481/" target="_blank" rel="noopener">▶ Watch video</a></li><li>Sea-Doo<small>Siam Watercraft</small></li><li>Alpha Revati<small>Yacht sales · charter · management</small></li><li>East Marine Asia<small>Marine equipment &amp; parts</small></li><li>ASAP Marine</li><li>Honda Marine · Garmin · ZGYRO<a class="vid" href="https://www.facebook.com/reel/1156194387291176/" target="_blank" rel="noopener">▶ Watch video</a></li><li>Thai Seaplane<small>Thai Seaplane Lounge</small><a class="vid" href="https://www.facebook.com/reel/1795327301545960/" target="_blank" rel="noopener">▶ Watch video</a></li><li>Robb Report Thailand<small>Pavilion &amp; Lounge</small></li><li>Escape Nomade<small>Luxury tented villas</small></li></ul><p>More are announced as brands confirm.</p></div>
+    <div class="conf27"><span class="mono">Confirmed for 2027 so far</span><ul><li>Sunseeker<small>DCH Marine · 90 Ocean, Manhattan 68</small></li><li>Sanlorenzo · Bluegame<small>Sanlorenzo Thailand · SL86A, SX88, BG42</small></li><li>Princess · Jeanneau<small>Boat Lagoon Yachting · Y95, F55, DB37</small></li><li>Azimut<small>MGC Marine · Fly 53, Fly 60</small><a class="vid" href="https://www.facebook.com/reel/1684257250164522/" target="_blank" rel="noopener">▶ Watch video</a></li><li>Ferretti Yachts<small>LP Yachts Asia · 720, 580, 500</small><a class="vid" href="https://www.facebook.com/reel/2201385573802890/" target="_blank" rel="noopener">▶ Watch video</a></li><li>Prestige · Fountaine Pajot<small>Asia Yachting · FP41, FP44</small></li><li>Lagoon<small>Asia Marine · Lagoon 43</small></li><li>Bali Catamarans<small>Fairview</small></li><li>Aquila · Excess · Beneteau<small>Primus Marine</small></li><li>Axopar · BRABUS Marine · Greenline · Marex · Fleming · Horizon · Majesty Yachts · Nomad Yachts · Oryx Cruisers<small>Derani Yachts</small><a class="vid" href="https://www.facebook.com/reel/1823143695471204/" target="_blank" rel="noopener">▶ Watch video</a></li><li>Saxdor · Mercury<small>Motor Field · Saxdor 340 GTWA</small><a class="vid" href="https://www.facebook.com/reel/2119156635451430/" target="_blank" rel="noopener">▶ Watch video</a></li><li>Leopard Catamarans<small>Leopard 53 Powercat</small></li><li>AIATA<small>Extreme Marine (Thailand) · Wayfinder 38 Suntop</small></li><li>Avanraid · Hornet<small>Motorium · MegaZip</small><a class="vid" href="https://www.facebook.com/reel/4573438192920481/" target="_blank" rel="noopener">▶ Watch video</a></li><li>Free Bird<small>34 m superyacht, built in Thailand</small><a class="vid" href="https://www.facebook.com/reel/1952121596165549/" target="_blank" rel="noopener">▶ Watch video</a></li><li>Sea-Doo<small>Siam Watercraft</small></li><li>MiniCat<small>MiniCat 310, 420</small><a class="vid" href="https://www.facebook.com/reel/1172328385608340/" target="_blank" rel="noopener">▶ Watch video</a></li><li>Alpha Revati<small>Yacht sales · charter · management</small></li><li>East Marine Asia<small>Marine equipment &amp; parts</small></li><li>ASAP Marine</li><li>Honda Marine · Garmin · ZGYRO<a class="vid" href="https://www.facebook.com/reel/1156194387291176/" target="_blank" rel="noopener">▶ Watch video</a></li><li>HondaJet · Bangkok Jets<small>Private aviation</small></li><li>Thai Seaplane<small>Thai Seaplane Lounge</small><a class="vid" href="https://www.facebook.com/reel/1795327301545960/" target="_blank" rel="noopener">▶ Watch video</a></li><li>BMW<small>BMW Millennium Auto</small><a class="vid" href="https://www.facebook.com/reel/1630206091761499/" target="_blank" rel="noopener">▶ Watch video</a></li><li>XPENG</li><li>Robb Report Thailand<small>Pavilion &amp; Lounge</small></li><li>Escape Nomade<small>Luxury tented villas</small></li></ul><p>More are announced as brands confirm.</p></div>
     <div class="partners26">
       <span class="mono">Partners 2027</span>
       <ul>
@@ -710,7 +738,7 @@ footer .legal{grid-column:1/-1;border-top:1px solid #163946;padding-top:20px;fon
       <details><summary>How much is entry?</summary>
         <p data-fb-faq>Register for the Final Boarding 4-Day Pass by 30 December 2026 and entry is complimentary for all four days. The VIP Pass is 3,900 THB including VAT until 31 December 2026 (regular 5,500 THB). <a href="/finalboarding">Get your Final Boarding Pass</a>. Everyone over 15 registers individually. Entry is by the QR code in your confirmation email: one QR admits one person, and you collect a wristband at the entrance.</p></details>
       <details><summary>What is there to see?</summary>
-        <p>50+ yachts in the water across five docks, from day boats to yachts of about 29 m, and 100+ booths on land with supercars and luxury cars, coastal real estate, private aviation, marine equipment and lifestyle brands. Confirmed for 2027 so far: Sunseeker (DCH Marine), Sanlorenzo, Bluegame (Sanlorenzo Thailand), Princess, Jeanneau (Boat Lagoon Yachting), Azimut (MGC Marine), Ferretti Yachts (LP Yachts Asia), Prestige, Fountaine Pajot (Asia Yachting), Lagoon (Asia Marine), Bali Catamarans (Fairview), Aquila, Excess, Beneteau (Primus Marine), Axopar, BRABUS Marine, Greenline, Marex, Fleming, Horizon, Majesty Yachts, Nomad Yachts, Oryx Cruisers (Derani Yachts), Saxdor (Motor Field), Leopard Catamarans, AIATA (Extreme Marine Thailand), Avanraid, Hornet (Motorium, MegaZip), Sea-Doo (Siam Watercraft), Alpha Revati, East Marine Asia, ASAP Marine, Honda Marine, Garmin, ZGYRO, Thai Seaplane, Robb Report Thailand and Escape Nomade, with more announced as brands confirm. The Festival Garden &amp; Market Place serves food, drinks and wine until 21:00.</p></details>
+        <p>50+ yachts in the water across five docks, from day boats to yachts of about 29 m, and 100+ booths on land with supercars and luxury cars, coastal real estate, private aviation, marine equipment and lifestyle brands. Confirmed for 2027 so far: Sunseeker (DCH Marine), Sanlorenzo, Bluegame (Sanlorenzo Thailand), Princess, Jeanneau (Boat Lagoon Yachting), Azimut (MGC Marine), Ferretti Yachts (LP Yachts Asia), Prestige, Fountaine Pajot (Asia Yachting), Lagoon (Asia Marine), Bali Catamarans (Fairview), Aquila, Excess, Beneteau (Primus Marine), Axopar, BRABUS Marine, Greenline, Marex, Fleming, Horizon, Majesty Yachts, Nomad Yachts, Oryx Cruisers (Derani Yachts), Saxdor (Motor Field), Leopard Catamarans, AIATA (Extreme Marine Thailand), Avanraid, Hornet (Motorium, MegaZip), Free Bird, Sea-Doo (Siam Watercraft), MiniCat, Alpha Revati, East Marine Asia, ASAP Marine, Honda Marine, Garmin, ZGYRO, HondaJet, Bangkok Jets, Thai Seaplane, BMW (BMW Millennium Auto), XPENG, Robb Report Thailand and Escape Nomade, with more announced as brands confirm. The Festival Garden &amp; Market Place serves food, drinks and wine until 21:00.</p></details>
       <details><summary>Can I see the yachts up close?</summary>
         <p>Yes. Visitors walk the floating pontoons and see each yacht up close as it floats. Most yachts can be boarded without booking, though there may be a short wait. Private viewings and superyachts are by appointment, arranged for VIP Pass holders by a VIP host. A booklet covering every boat is handed out at the venue.</p></details>
       <details><summary>How do I exhibit a boat or take a booth?</summary>
@@ -774,6 +802,18 @@ footer .legal{grid-column:1/-1;border-top:1px solid #163946;padding-top:20px;fon
   if(t)t.textContent='VIP';var c=q('[data-vip-cta]');if(c)c.firstChild.nodeValue=L?'บัตร VIP · 5,500 บาท ':'VIP Pass · 5,500 THB ';if(p)p.innerHTML=L?'5,500 บาท<small>รวม VAT</small>':'5,500 THB<small>incl. VAT</small>';}
 })();
 </script>
+<script>
+(function(){if(!document.documentElement.classList.contains('festive'))return;
+ var h=document.querySelector('.hero');if(!h)return;
+ var L=document.createElement('div');L.className='fx fx-lights';L.setAttribute('aria-hidden','true');
+ var cols=['#f6e3b0','#e04a1f','#e8c67a','#2f9d6f'],n=Math.max(10,Math.round(window.innerWidth/46));
+ for(var i=0;i<n;i++){var b=document.createElement('span');b.style.left=((i+.5)/n*100)+'%';b.style.setProperty('--c',cols[i%4]);b.style.setProperty('--d',(-(i*37%32)/10)+'s');L.appendChild(b)}
+ var S=document.createElement('div');S.className='fx fx-snow';S.setAttribute('aria-hidden','true');
+ var m=window.innerWidth<700?12:22;
+ for(var j=0;j<m;j++){var f=document.createElement('span');f.style.left=((j*53+7)%100)+'%';f.style.setProperty('--s',(2+j%3)+'px');f.style.setProperty('--t',(11+(j*7)%9)+'s');f.style.setProperty('--d',(-(j*13)%17)+'s');f.style.setProperty('--x',((j%2?1:-1)*(10+j%4*8))+'px');S.appendChild(f)}
+ h.insertBefore(S,h.children[1]||null);h.insertBefore(L,S);
+})();
+</script>
 </main>
 
 <footer>
@@ -782,7 +822,7 @@ footer .legal{grid-column:1/-1;border-top:1px solid #163946;padding-top:20px;fon
     <div><span class="mono">Organiser</span><b>M Vision Public Company Limited</b></div>
     <div><span class="mono">Co-organising &amp; Exclusive Media Partner</span><b><a href="/co-organiser/" style="color:inherit">Dr. Phongthon Tharachai</a></b><br>PP Richer is Better</div>
     <div><span class="mono">Venue</span><b>Boat Lagoon Marina, Phuket</b></div>
-    <div class="legal"><span>© 2026 Thailand Boat Festival · Organised by M Vision PCL</span><span><a href="https://www.facebook.com/thailandboatfestival">Facebook</a> · <a href="https://www.youtube.com/@ThailandBoatFestival">YouTube</a> · <a href="/exhibit/">Exhibit</a> · <a href="/2026/">2026 edition</a> · <a href="/broker">Brokers</a> · <a href="https://thailandboatfestival.com/privacy">Privacy</a> · <a href="/th/" hreflang="th" lang="th">ภาษาไทย</a></span></div>
+    <div class="legal"><span><span class="fx fx-foot">Happy holidays from the Thailand Boat Festival team ✦ </span>© 2026 Thailand Boat Festival · Organised by M Vision PCL</span><span><a href="https://www.facebook.com/thailandboatfestival">Facebook</a> · <a href="https://www.youtube.com/@ThailandBoatFestival">YouTube</a> · <a href="/exhibit/">Exhibit</a> · <a href="/2026/">2026 edition</a> · <a href="/broker">Brokers</a> · <a href="https://thailandboatfestival.com/privacy">Privacy</a> · <a href="/th/" hreflang="th" lang="th">ภาษาไทย</a></span></div>
   </div>
 </footer>
 
