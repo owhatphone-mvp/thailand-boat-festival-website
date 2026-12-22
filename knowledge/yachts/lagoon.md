@@ -1,9 +1,9 @@
 # Lagoon Catamarans
 
-> **Last updated:** 2026-12-18 (TBF 2027 status)
+> **Last updated:** 2026-12-22 (TBF 2027 status)
 > **Source confidence:** Web-sourced (Groupe Beneteau press, Yacht Style, Figaro Nautisme, Multihulls World, Katamarans.com)
 
-> **Confirmed for TBF 2027 (announced 2 Dec 2026):** Asia Marine, Lagoon dealer for Thailand, brings the Lagoon 43 as an Asia premiere (European Yacht of the Year 2025).
+> **Confirmed for TBF 2027 (announced 2 Dec 2026):** Asia Marine, Lagoon dealer for Thailand, brings the Lagoon 43 (European Yacht of the Year 2025).
 
 ## Identity
 

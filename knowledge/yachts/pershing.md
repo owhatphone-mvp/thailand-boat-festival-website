@@ -2,10 +2,10 @@
 
 > **File path:** `knowledge/yachts/pershing.md`
 > **Keywords:** `["pershing", "เปอร์ชิ่ง", "pershing yacht"]`
-> **Last updated:** 2026-12-18 (TBF 2027 status)
+> **Last updated:** 2026-12-22 (TBF 2027 status)
 > **Source confidence:** Verified (pershing-yacht.com, Yacht Style, YachtBuyer, Forbes Italia, Pressmare, Ferretti Group releases)
 
-> **TBF 2027:** the dealer LP Yachts Asia (the new name of V Yachts Asia) is confirmed, but the boats announced so far are Ferretti Yachts (720, 580, 500). No Pershing model has been announced: never say a Pershing will be on display.
+> **TBF 2027:** the dealer LP Yachts Asia (the new name of V Yachts Asia) is confirmed, but the boats announced so far are Ferretti Yachts (720, 580, 500). Pershing is NOT coming to TBF 2027.
 
 ## Identity
 Pershing is the high-performance sport yacht brand of **Ferretti Group**, built in Mondolfo, Italy. Founded in 1985 (40th anniversary in 2025) and part of Ferretti Group since 2004, it is known for aggressive styling, lightweight construction and very high speeds. Since 2022 its GTX "Sport Utility Yacht" line adds more outdoor space and comfort.

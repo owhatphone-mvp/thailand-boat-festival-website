@@ -2,10 +2,10 @@
 
 > **File path:** `knowledge/yachts/azimut.md`
 > **Keywords:** `["azimut", "อาซิมุท", "azimut yachts"]`
-> **Last updated:** 2026-12-18 (TBF 2027 status)
+> **Last updated:** 2026-12-22 (TBF 2027 status)
 > **Source confidence:** Verified (azimutyachts.com, YachtBuyer, Pressmare, Boat International Global Order Book via Forbes Italia, Milano Finanza, MGC-Asia)
 
-> **Confirmed for TBF 2027 (announced 9 Dec 2026):** MGC Marine & Charter (Asia), Azimut's official Thailand dealer, brings the Azimut Fly 53 and Azimut Fly 60. Private viewings by appointment. (MGC-ASIA's car brands are NOT confirmed for 2027.)
+> **Confirmed for TBF 2027 (announced 9 Dec 2026):** MGC Marine & Charter (Asia), Azimut's official Thailand dealer, brings the Azimut Fly 53 and Azimut Fly 60. Private viewings by appointment. 
 
 ## Identity
 Italian motor yacht builder based in Avigliana (Turin), part of the privately held Azimut|Benetti Group — ranked No. 1 in Boat International's Global Order Book for the 26th straight year (Dec 2025). Known for contemporary flybridge, efficiency-led and Grande yachts from ~16m to ~44m.

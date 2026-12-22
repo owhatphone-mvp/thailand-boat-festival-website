@@ -5,6 +5,8 @@
 > **Last updated:** 2026-10-03
 > **Source confidence:** Verified (sanlorenzoyacht.com, Sanlorenzo H1 2026 results via Teleborsa, Marine Industry News, Simpson Marine, Yacht Style, YachtBuyer)
 
+> **Confirmed for TBF 2027 (22 Dec 2026):** Sanlorenzo Thailand brings the Sanlorenzo SL86A and SX88 and the Bluegame BG42.
+
 ## Identity
 Italian semi-custom ("made-to-measure") yacht and superyacht builder, founded 1958, headquartered in Ameglia (La Spezia). Listed on Euronext Milan (STAR) since 2019 and led by Massimo Perotti. The group also owns Bluegame, Nautor Swan and Asia-Pacific dealer Simpson Marine.
 
@@ -46,4 +48,3 @@ At the last edition (TBF 2026), Sanlorenzo was shown through Simpson Marine / Sa
 - Say Sanlorenzo owns Perini Navi (The Italian Sea Group bought it)
 - Misspell the chairman's name — it is Perotti
 - Quote definitive prices — each semi-custom build is priced individually
-- Say Sanlorenzo, Simpson Marine or Sanlorenzo Thailand will exhibit at TBF 2027

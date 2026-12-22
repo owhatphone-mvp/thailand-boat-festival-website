@@ -1,9 +1,9 @@
 # Jeanneau
 
-> **Last updated:** 2026-12-18 (TBF 2027 status)
+> **Last updated:** 2026-12-22 (TBF 2027 status)
 > **Source confidence:** Web-sourced (jeanneau.com, Groupe Beneteau press, Marine Industry News, Figaro Nautisme, Yacht Style)
 
-> **TBF 2027 (announced 8 Dec 2026):** Alpha Revati brings two pre-owned Jeanneau boats for sale, the Merry Fisher 1095 Fly (2025, listed at THB 15.9M) and the Cap Camarat 9.0 CC (2024, THB 7.2M). Jeanneau's own dealer is not announced: never say the Jeanneau dealer will exhibit.
+> **TBF 2027 (announced 8 Dec 2026):** Alpha Revati brings two pre-owned Jeanneau boats for sale, the Merry Fisher 1095 Fly (2025, listed at THB 15.9M) and the Cap Camarat 9.0 CC (2024, THB 7.2M). Boat Lagoon Yachting also brings the Jeanneau DB37.
 
 ## Identity
 

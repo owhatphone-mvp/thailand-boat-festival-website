@@ -1,9 +1,9 @@
 # Phuket Property Expo 2027 (งานอสังหาภูเก็ต 2027)
 
-> **Last updated:** 2026-12-18 · **Source:** propertyexpophuket.com (= thailandboatfestival.com/property, EN + TH) + expo Facebook page
+> **Last updated:** 2026-12-22 · **Source:** propertyexpophuket.com (= thailandboatfestival.com/property, EN + TH) + expo Facebook page
 
 ## Key facts
-- 1st edition. The luxury property show inside Thailand Boat Festival 2027.
+- 1st edition. The luxury property show held together with Thailand Boat Festival 2027, at the same place (do not say "inside" the festival).
 - 14–17 January 2027, 13:00–19:00 daily (festival docks 14:00–21:00).
 - White House hall (air-conditioned, 50 × 20 m), Boat Lagoon Marina, steps from the docks; 9 km from Phuket Town, ~20 min from the airport.
 - Entry by registration, no ticket. One registration, through either event, admits to both. Final Boarding registration (the round after Early Bird) closes 30 December 2026: https://thailandboatfestival.com/property/finalboarding
@@ -13,7 +13,7 @@
 - Property agents/brokers: one registration covers both events: https://thailandboatfestival.com/broker
 
 ## Confirmed in the hall so far
-The 16 confirmed exhibitors (updated 18 Dec 2026) are listed in the main instructions under "Confirmed Phuket Property Expo exhibitors": name only those, and booth numbers only where given (Garden Atlas Bayview WH02, Sun Moon Engineering WH25). Glenalmond is not on the latest list: do not recommend it.
+The 17 confirmed exhibitors (updated 18 Dec 2026) are listed in the main instructions under "Confirmed Phuket Property Expo exhibitors": name only those, and booth numbers only where given (Garden Atlas Bayview WH02, Sun Moon Engineering WH25, SOLE MIO Residences WH05). Glenalmond is not on the latest list: do not recommend it.
 
 ## What visitors will find
 Luxury villas, branded residences, condominiums and new launches from their developers; agencies (resale, long-term leases); advisers for foreign buyers. Every booth has a table and seats to sit with the developer.

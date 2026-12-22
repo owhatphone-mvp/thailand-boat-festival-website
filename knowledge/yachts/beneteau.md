@@ -2,10 +2,10 @@
 
 > **File path:** `knowledge/yachts/beneteau.md`
 > **Keywords:** `["beneteau", "beneteau-boats", "เบเนโต", "groupe-beneteau"]`
-> **Last updated:** 2026-12-18 (TBF 2027 status)
+> **Last updated:** 2026-12-22 (TBF 2027 status)
 > **Source confidence:** Web-sourced (Groupe Beneteau press, Marine Industry News, Yacht Style, Figaro Nautisme, Ancasta)
 
-> **Confirmed for TBF 2027 (announced 29 Nov 2026):** Primus Marine brings the Beneteau Oceanis 40.1 among its six yachts.
+> **Confirmed for TBF 2027 (announced 29 Nov 2026):** Primus Marine brings the Beneteau Oceanis 40.1, with the Aquila 50 Yacht, Aquila 42 Yacht and Excess 13.
 
 ## Identity
 

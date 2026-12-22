@@ -5,6 +5,8 @@
 > **Last updated:** 2026-10-03
 > **Source confidence:** Verified (princessyachts.com, British Marine/Princess business update Jun 2026, YachtBuyer, Boat International, boote, Yacht Style)
 
+> **Confirmed for TBF 2027 (22 Dec 2026):** Boat Lagoon Yachting brings the Princess Y95 and F55, plus the Jeanneau DB37.
+
 ## Identity
 British luxury motor yacht builder, founded 1965 in Plymouth, Devon, where it still builds its yachts. Owned by US investor KPS Capital Partners since 2023; CEO Will Green. Known for comfortable, high-quality flybridge, sportbridge and tri-deck yachts from ~15m to ~29m.
 
@@ -44,4 +46,3 @@ At the last edition (TBF 2026), BLY — based at Boat Lagoon, Phuket — showed 
 - Present the C48, F54, S74 or 106 Odyssey as yachts already on the water in Asia
 - Call the 106 Odyssey hybrid or say Princess builds electric yachts
 - Give exact revenue/profit figures beyond what Princess published
-- Say Princess or BLY will exhibit at TBF 2027
