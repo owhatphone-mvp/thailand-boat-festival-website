@@ -3,7 +3,7 @@
 > **Last updated:** 2026-12-22 (TBF 2027 status)
 > **Source confidence:** Web-sourced (axopar.com, Yacht Style, YachtBuyer, Figaro Nautisme, Derani Yachts)
 
-> **Confirmed for TBF 2027 (announced 12 Nov 2026):** Derani Yachts brings six Axopars, including the Axopar 37 (800 hp, up to 50 knots) and Axopar 29 (400 hp), plus the Oryx 47LX.
+> **Confirmed for TBF 2027 (announced 12 Nov 2026):** Derani Yachts brings the Axopar 45 XC Cross Cabin, 37 XC Cross Cabin, 37 Sun Top, 29 XC Cross Cabin, 29 CCX and 22 Spyder, plus the Oryx 47LX.
 
 ## Identity
 

@@ -22,7 +22,7 @@ Luxury villas, branded residences, condominiums and new launches from their deve
 - Plan (Dec 2026): 24 Standard booths 3 × 3 m on the two long walls (WH numbers) and 6 Prime booths 6 × 6 m (P1–P6) in the centre. Entrance on the short side, two aisles, a stage at the far end, food and drinks beside it.
 - Every booth has a table, chairs and a power outlet in the air-conditioned hall. Website images are illustrative; never promise more than this.
 - Ways to take part: Standard booth, Prime booth, title partner ("presented by", one per edition). Booth Early Bird ended 30 Nov 2026. All **rates on request**: never quote a price; take name, company/project, email/phone and booth interest.
-- Floor plan on /property is to scale; positions confirmed on site.
+- Exhibitor page with the hall plan and pack request: https://thailandboatfestival.com/property/exhibit/ (Thai: /property/th/exhibit/). Floor plan is to scale; positions confirmed on site.
 
 ## Why exhibit
 - Visitors come to a marina in January, high season, when international buyers are on the island.

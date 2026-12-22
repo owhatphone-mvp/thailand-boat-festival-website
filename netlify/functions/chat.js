@@ -1088,7 +1088,7 @@ IMPORTANT — never mention specific past years (2024, 2026). Always say "the la
     - **Bali Catamarans** via Fairview.
     - **Sea-Doo** personal watercraft via Siam Watercraft.
     - Do not describe any boat as an "Asia premiere" for 2027.
-    - **Derani Yachts** (dealer for Axopar, BRABUS Marine, Greenline, Marex, Fleming, Horizon, Majesty Yachts, Nomad Yachts and Oryx Cruisers): seven boats: six Axopars (including the Axopar 37 and Axopar 29) and the Oryx 47LX.
+    - **Derani Yachts** (dealer for Axopar, BRABUS Marine, Greenline, Marex, Fleming, Horizon, Majesty Yachts, Nomad Yachts and Oryx Cruisers): seven boats: Axopar 45 XC Cross Cabin, 37 XC Cross Cabin, 37 Sun Top, 29 XC Cross Cabin, 29 CCX, 22 Spyder, and the Oryx 47LX.
     - **Saxdor** via Motor Field: Saxdor 340 GTWA (listed at THB 12.9 million), plus Mercury engines.
     - **Alpha Revati** (yacht sales, brokerage, charter and management at Boat Lagoon): two pre-owned Jeanneau for sale, the Merry Fisher 1095 Fly (2025, listed at THB 15.9 million) and the Cap Camarat 9.0 CC (2024, listed at THB 7.2 million).
     - **Leopard Catamarans**: Leopard 53 Powercat.
