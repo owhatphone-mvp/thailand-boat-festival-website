@@ -2,14 +2,14 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://thailandboatfestival.com/</loc>
-    <lastmod>2026-10-09</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://thailandboatfestival.com/"/>
     <xhtml:link rel="alternate" hreflang="th" href="https://thailandboatfestival.com/th/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://thailandboatfestival.com/"/>
   </url>
   <url>
     <loc>https://thailandboatfestival.com/th/</loc>
-    <lastmod>2026-10-09</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://thailandboatfestival.com/"/>
     <xhtml:link rel="alternate" hreflang="th" href="https://thailandboatfestival.com/th/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://thailandboatfestival.com/"/>
@@ -35,5 +35,21 @@
   <url>
     <loc>https://thailandboatfestival.com/co-organiser/</loc>
     <lastmod>2026-10-11</lastmod>
+  </url>
+  <url>
+    <loc>https://thailandboatfestival.com/exhibit/</loc>
+    <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
+    <loc>https://thailandboatfestival.com/th/exhibit/</loc>
+    <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
+    <loc>https://thailandboatfestival.com/2026/</loc>
+    <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
+    <loc>https://thailandboatfestival.com/th/2026/</loc>
+    <lastmod>2026-12-22</lastmod>
   </url>
 </urlset>
