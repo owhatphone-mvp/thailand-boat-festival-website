@@ -65,6 +65,8 @@
 }
 </script>
 <link rel="preload" as="font" type="font/woff2" href="/property/assets/v5/fonts/fahkwang-thai-300-normal.woff2" crossorigin>
+<link rel="preload" as="image" href="/property/assets/v5/hall-wh.webp" imagesrcset="/property/assets/v5/hall-wh-1280.webp 1280w, /property/assets/v5/hall-wh.webp 1680w" imagesizes="100vw" media="(min-aspect-ratio: 9/10)">
+<link rel="preload" as="image" href="/property/assets/v5/hall-wh-m.webp" media="(max-aspect-ratio: 9/10)">
 <link rel="stylesheet" href="/property/assets/v5/v5.css">
 <script src="/property/assets/v5/v5.js" defer></script>
 </head>
@@ -75,9 +77,9 @@
 <header class="arrival" id="top">
   <div class="walk" aria-hidden="false">
     <picture>
-      <source media="(max-aspect-ratio: 9/10)" srcset="/property/assets/v5/hall-open-m.webp" width="720" height="1280">
-      <img class="hall-hero" src="/property/assets/v5/hall-open.webp" srcset="/property/assets/v5/hall-open-1280.webp 1280w, /property/assets/v5/hall-open.webp 1680w" sizes="100vw" width="1680" height="944" alt="ภาพจำลองภายในฮอลล์ White House มองจากทางเข้า ทางเดินกลางยาวไปถึงเวที มีบูธอยู่สองข้าง" fetchpriority="high">
-    </picture><script>(function(){if(!document.documentElement.classList.contains('festive'))return;var p=document.currentScript.previousElementSibling;p.querySelectorAll('source,img').forEach(function(e){e.srcset=e.srcset.replace(/hall-open/g,'hall-xmas');if(e.src)e.src=e.src.replace('hall-open','hall-xmas')})})();</script>
+      <source media="(max-aspect-ratio: 9/10)" srcset="/property/assets/v5/hall-wh-m.webp" width="720" height="1280">
+      <img class="hall-hero" src="/property/assets/v5/hall-wh.webp" srcset="/property/assets/v5/hall-wh-1280.webp 1280w, /property/assets/v5/hall-wh.webp 1680w" sizes="100vw" width="1680" height="944" alt="ภาพจำลองภายในฮอลล์ White House มองจากทางเข้า: บูธ Prime เรียงกลางฮอลล์ บูธ Standard ตามผนังสองฝั่ง และเวทีท้ายฮอลล์" fetchpriority="high">
+    </picture>
   </div>
   <div class="wrap bar">
     <a class="brand" href="/property/th/"><img src="/property/assets/logo-horizontal-reversed.svg" alt="Phuket Property Expo" width="198" height="40"></a>
@@ -109,7 +111,7 @@
         <a class="door door-exhibit" href="#exhibitors"><span class="door-h">ผู้ออกงาน</span><span class="door-s">ยืนยันแล้ว 17 ราย · <span class="nw">วิลล่า</span> <span class="nw">เรซิเดนซ์</span> <span class="nw">คอนโด</span></span></a>
       </div>
     </div>
-    <p class="walk-cap"><span>ภายใน<span class="nw">ฮอลล์</span> White House · ภาพจำลอง</span></p>
+    <p class="walk-cap"><span>ภายใน<span class="nw">ฮอลล์</span> White House · ภาพจำลอง ตามสัดส่วนจริงของ<span class="nw">ฮอลล์</span></span></p>
   </div>
 </header>
 
@@ -240,16 +242,7 @@
  var L=document.createElement('div');L.className='fx fx-lights';L.setAttribute('aria-hidden','true');
  var cols=['#f6e3b0','#c0492b','#c9a56a','#2f8f6b'],n=Math.max(10,Math.round(window.innerWidth/46));
  for(var i=0;i<n;i++){var b=document.createElement('span');b.style.left=((i+.5)/n*100)+'%';b.style.setProperty('--c',cols[i%4]);b.style.setProperty('--d',(-(i*37%32)/10)+'s');L.appendChild(b)}
- var S=document.createElement('div');S.className='fx fx-snow';S.setAttribute('aria-hidden','true');
- var m=window.innerWidth<700?10:20;
- for(var j=0;j<m;j++){var f=document.createElement('span');f.style.left=((j*53+7)%100)+'%';f.style.setProperty('--s',(2+j%3)+'px');f.style.setProperty('--t',(11+(j*7)%9)+'s');f.style.setProperty('--d',(-(j*13)%17)+'s');f.style.setProperty('--x',((j%2?1:-1)*(10+j%4*8))+'px');S.appendChild(f)}
- var G=document.createElement('p');G.className='fx fx-greet';G.innerHTML='<i>✦</i>สุขสันต์วันคริสต์มาสและสวัสดีปีใหม่ จากภูเก็ต';
- var w=h.querySelector('.walk');h.insertBefore(S,w.nextSibling);h.appendChild(L);h.appendChild(G);
- var im=h.querySelector('.hall-hero'),K=document.createElement('div'),P=[[727,668],[713,682],[707,574],[710,542],[716,520],[683,567],[684,582],[781,705],[696,494],[750,540],[644,662],[784,637],[627,683],[650,703],[753,674],[765,645],[724,714],[700,694],[727,458],[728,685],[739,515],[698,514],[732,642],[682,616],[649,614],[733,551],[759,616],[779,664],[714,494]],C=['#ffe2a0','#ff6a4d','#ffd36b','#7fe0a8'];K.className='fx fx-bulbs';K.setAttribute('aria-hidden','true');
- P.forEach(function(q,i){var b=document.createElement('span');b.style.setProperty('--c',C[i%4]);b.style.setProperty('--d',(-(i*7%18)/10)+'s');K.appendChild(b)});w.appendChild(K);
- function place(){var m=/-m\.webp/.test(im.currentSrc),nw=m?531:1680,nh=944,ox=m?545:0,W=im.offsetWidth,H=im.offsetHeight,s=Math.max(W/nw,H/nh),o=getComputedStyle(im).objectPosition.split(' ').map(parseFloat),L=(W-nw*s)*o[0]/100,T=(H-nh*s)*o[1]/100;
-  K.style.setProperty('--b',Math.max(6,8*s)+'px');[].forEach.call(K.children,function(b,i){b.style.left=(L+(P[i][0]-ox)*s)+'px';b.style.top=(T+P[i][1]*s)+'px'})}
- if(im.complete)place();im.addEventListener('load',place);window.addEventListener('resize',place);
+ h.appendChild(L);
 })();
 </script>
 </body>
