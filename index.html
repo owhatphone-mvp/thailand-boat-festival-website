@@ -484,6 +484,18 @@ footer .legal{grid-column:1/-1;border-top:1px solid #163946;padding-top:20px;fon
 .festive .conf27>.mono{color:var(--gold)}
 .festive .fx-gift{display:inline-block;align-self:flex-start;background:var(--pine);color:#fff;padding:4px 10px;font-family:"IBM Plex Mono",monospace;font-size:.68rem;letter-spacing:.1em;text-transform:uppercase}
 .festive .fx-foot{display:block;margin-top:6px;color:var(--gold)}
+.festive .fx-tree{display:block;position:absolute;right:6%;bottom:var(--fxb,120px);width:104px;z-index:2;pointer-events:none}
+.festive .fx-tree svg{display:block;width:100%;height:auto;overflow:visible}
+.festive .fx-tree .bulb{animation:fxTwinkle 2.8s ease-in-out infinite}
+.festive .fx-tree .bulb:nth-of-type(2n){animation-delay:-1.1s}
+.festive .fx-tree .bulb:nth-of-type(3n){animation-delay:-1.9s}
+.festive .fx-tree .star{transform-origin:60px 14px;animation:fxPulse 2.6s ease-in-out infinite}
+.festive .fx-santa{display:block;position:absolute;left:0;top:76px;width:120px;z-index:1;pointer-events:none;transform:translate3d(-160px,0,0);animation:fxSail 36s linear infinite;animation-delay:2s}
+.festive .fx-santa svg{display:block;width:100%;height:auto;overflow:visible;animation:fxBob 2.4s ease-in-out infinite}
+@keyframes fxSail{0%{transform:translate3d(-160px,0,0)}55%,100%{transform:translate3d(calc(100vw + 40px),0,0)}}
+@keyframes fxBob{0%,100%{transform:translateY(0) rotate(-1.5deg)}50%{transform:translateY(-4px) rotate(1.5deg)}}
+@media (max-width:860px){.festive .fx-tree{right:14px;bottom:auto;top:44px;width:62px}.festive .fx-santa{width:78px;top:52px}}
+@media (prefers-reduced-motion:reduce){.festive .fx-santa{display:none}.festive .fx-tree .bulb,.festive .fx-tree .star{animation:none}}
 @keyframes fxTwinkle{0%,100%{opacity:1}50%{opacity:.35}}
 @keyframes fxPulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.55;transform:scale(.85)}}
 @keyframes fxFall{0%{transform:translate3d(0,0,0);opacity:0}10%{opacity:.75}85%{opacity:.5}100%{transform:translate3d(var(--x),640px,0);opacity:0}}
@@ -812,6 +824,10 @@ footer .legal{grid-column:1/-1;border-top:1px solid #163946;padding-top:20px;fon
  var m=window.innerWidth<700?12:22;
  for(var j=0;j<m;j++){var f=document.createElement('span');f.style.left=((j*53+7)%100)+'%';f.style.setProperty('--s',(2+j%3)+'px');f.style.setProperty('--t',(11+(j*7)%9)+'s');f.style.setProperty('--d',(-(j*13)%17)+'s');f.style.setProperty('--x',((j%2?1:-1)*(10+j%4*8))+'px');S.appendChild(f)}
  h.insertBefore(S,h.children[1]||null);h.insertBefore(L,S);
+ var cl=h.querySelector('.chartline'),bb=(cl?cl.offsetHeight:0)+10;
+ var T=document.createElement('div');T.className='fx fx-tree';T.setAttribute('aria-hidden','true');T.style.setProperty('--fxb',bb+'px');T.innerHTML='<svg viewBox="0 0 120 150" xmlns="http://www.w3.org/2000/svg"><rect x="53" y="126" width="14" height="18" fill="#6b4a2b"/><path d="M60 18 92 62H74l26 34H80l28 34H12l28-34H20l26-34H28z" fill="#1f6b4c" stroke="#144a35" stroke-width="2" stroke-linejoin="round"/><path class="star" d="M60 2l3.6 8 8.6 1-6.4 5.8 1.8 8.6L60 21l-7.6 4.4 1.8-8.6L47.800 11l8.600-1z" fill="#f6e3b0" stroke="#e8c67a" stroke-width="1"/><g><circle class="bulb" cx="52" cy="50" r="3.6" fill="#f6e3b0"/><circle class="bulb" cx="70" cy="58" r="3.600" fill="#e04a1f"/><circle class="bulb" cx="44" cy="80" r="3.600" fill="#e04a1f"/><circle class="bulb" cx="62" cy="84" r="3.600" fill="#f6e3b0"/><circle class="bulb" cx="80" cy="90" r="3.600" fill="#e8c67a"/><circle class="bulb" cx="34" cy="116" r="3.600" fill="#e8c67a"/><circle class="bulb" cx="54" cy="112" r="3.600" fill="#e04a1f"/><circle class="bulb" cx="74" cy="118" r="3.600" fill="#f6e3b0"/><circle class="bulb" cx="92" cy="122" r="3.600" fill="#e04a1f"/></g></svg>';
+ var N=document.createElement('div');N.className='fx fx-santa';N.setAttribute('aria-hidden','true');N.style.setProperty('--fxb',bb+'px');N.innerHTML='<svg viewBox="0 0 150 90" xmlns="http://www.w3.org/2000/svg"><path d="M96 34c10-6 22-4 26 6 3 8-2 18-12 20l-16-2z" fill="#7a4a2a"/><path d="M58 36h30l4 24H54z" fill="#d63a1c"/><rect x="54" y="52" width="38" height="6" fill="#16252b"/><rect x="69" y="51" width="8" height="8" fill="#e8c67a"/><circle cx="73" cy="24" r="11" fill="#f2c9a6"/><path d="M61 26c0 12 5 20 12 20s12-8 12-20c-4 4-8 5-12 5s-8-1-12-5z" fill="#fff"/><path d="M61 20c2-12 14-16 24-8l10-6c2 8-2 14-8 16H61z" fill="#d63a1c"/><rect x="59" y="18" width="28" height="6" rx="3" fill="#fff"/><circle cx="96" cy="6" r="5" fill="#fff"/><path d="M6 58h132c-4 16-16 24-34 24H34C20 82 10 72 6 58z" fill="#f7f9f6"/><path d="M12 66h118l-3 5H16z" fill="#e8c67a"/><path d="M118 58l8-18h8l-4 18z" fill="#9dc0c7"/><path d="M0 84c10-6 20 6 30 0s20 6 30 0 20 6 30 0 20 6 30 0 20 6 30 0" fill="none" stroke="#9dc0c7" stroke-width="3" stroke-linecap="round" opacity=".8"/></svg>';
+ h.insertBefore(T,S);h.insertBefore(N,S);
 })();
 </script>
 </main>
