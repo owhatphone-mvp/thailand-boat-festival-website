@@ -71,6 +71,7 @@
 <script src="/property/assets/v5/v5.js" defer></script>
 </head>
 <body>
+<script>(function(){if(Date.now()<Date.parse('2027-01-01T17:00:00Z'))document.documentElement.classList.add('festive')})();</script>
 <a class="skip" href="#main">Skip to content</a>
 
 <header class="arrival" id="top">
@@ -84,7 +85,8 @@
     <a class="brand" href="/property/"><img src="/property/assets/logo-horizontal-reversed.svg" alt="Phuket Property Expo" width="198" height="40"></a>
     <nav aria-label="Main">
       <a href="#visit">Visit</a>
-      <a href="#exhibit">Exhibit</a>
+      <a href="#exhibitors">Exhibitors</a>
+      <a href="#plan">Plan your visit</a>
       <a href="/broker">Brokers</a>
       <a class="lang" href="/property/th/" lang="th" hreflang="th">ภาษาไทย</a>
     </nav>
@@ -101,11 +103,12 @@
         <div><dt>Dates</dt><dd>14–17 January 2027</dd></div>
         <div><dt>Open</dt><dd>13:00–19:00 daily</dd></div>
         <div><dt>Venue</dt><dd>White House hall, Boat Lagoon Marina</dd></div>
-        <div><dt>Entry</dt><dd>By registration · Final Boarding until 30 December</dd></div>
+        <div><dt>Entry</dt><dd data-after="Day passes at the entrance · 100 THB per day">By registration · Final Boarding closes 30 December</dd></div>
       </dl>
+      <p class="dl-strip" data-after-hide><b>Final Boarding closes 30 Dec 2026</b><span>Reserve your pass before registration closes</span></p>
       <div class="doors">
-        <a class="door door-visit" href="/property/finalboarding"><span class="door-h">Visit</span><span class="door-s">Reserve your pass · Final Boarding until 30 December</span></a>
-        <a class="door door-exhibit" href="#exhibit"><span class="door-h">Exhibit</span><span class="door-s">Book a booth · 24 Standard and 6 Prime</span></a>
+        <a class="door door-visit" href="/property/finalboarding" data-after-href="#plan"><span class="door-h">Visit</span><span class="door-s" data-after="Plan your visit">Reserve your pass · Final Boarding closes 30 December</span></a>
+        <a class="door door-exhibit" href="#exhibitors"><span class="door-h">Exhibitors</span><span class="door-s">17 confirmed · villas, residences, condominiums</span></a>
       </div>
     </div>
     <p class="walk-cap"><span>Inside the White House hall · concept illustration, drawn to scale</span></p>
@@ -132,6 +135,15 @@
   </div>
 </section>
 
+<section class="roster" id="exhibitors" aria-labelledby="ro-h">
+  <div class="wrap">
+    <div class="col-head">
+      <h2 id="ro-h">Meet them in the hall</h2><p>The developers, agencies and advisers confirmed so far. More are added as exhibitors confirm.</p>
+    </div>
+    <ul class="roster-list"><li>Garden Atlas Bayview</li><li>SIRINDA Luxury Villa</li><li>Yadalong Property</li><li>Andaman Asset Solution</li><li>Botanica Condominium</li><li>Goshen Lake &amp; SMD Estate</li><li>Christie's International Real Estate Thailand</li><li>Property at Phuket</li><li>Boat Pattana</li><li>Siam Legal</li><li>Oasis Dream House</li><li>3D Relax House</li><li>Sun Moon Engineering</li><li>Yoqopody Gallery</li><li>Sonos Libra / Aura Visual (VOID)</li><li>SOLE MIO Residences</li><li>Thai Seaplane Lounge</li></ul>
+  </div>
+</section>
+
 <section class="site" id="visit" aria-labelledby="site-h">
   <div class="wrap site-grid">
     <figure class="mount">
@@ -145,12 +157,46 @@
         <li><span>Phuket Property Expo, daily</span><b>13:00–19:00</b></li>
         <li><span>Thailand Boat Festival docks, daily</span><b>14:00–21:00</b></li>
       </ul>
-      <p class="both">One registration, through either event, admits you to both. Final Boarding registration closes on 30 December 2026.</p>
-      <a class="btn" href="/property/finalboarding">Reserve your Final Boarding pass</a>
+      <p class="both" data-after="Day passes at the entrance, 100 THB per day. Registered guests enter with the QR code in their confirmation email.">One registration, through either event, admits you to both. <b>Final Boarding registration closes on 30 December 2026.</b></p>
+      <a class="btn" data-after-hide href="/property/finalboarding">Reserve your Final Boarding pass</a>
     </div>
   </div>
 </section>
 
+<section class="details" aria-labelledby="det-h">
+  <div class="wrap">
+    <ol class="steps" id="plan">
+      <li><b>Before you come</b><h3>Keep your QR code</h3><p>Everyone over 15 registers. The QR code in your confirmation email admits one person to both the expo and the boat festival, on all four days.</p></li>
+      <li><b>Arriving</b><h3>Open 13:00–19:00 daily</h3><p>The White House hall is air-conditioned and a short walk from the docks at Boat Lagoon Marina, 9 km from Phuket Town. Show your QR at the entrance and collect a wristband.</p></li>
+      <li><b>In the hall</b><h3>Sit down with each developer</h3><p>Every booth has a table and seats, so you can go through a project properly. The stage is at the far end of the hall; its programme will be announced.</p></li>
+      <li><b>After 19:00</b><h3>Carry on to the docks</h3><p>Thailand Boat Festival stays open until 21:00, with the Festival Garden &amp; Market Place serving food, drinks and wine.</p></li>
+    </ol>
+  </div>
+  <div class="wrap det-grid">
+    <div>
+      <h2 id="det-h">Plan your visit</h2>
+      <dl class="ledger ledger-visit">
+        <div><dt>When</dt><dd>14–17 January 2027, 13:00–19:00 daily</dd></div>
+        <div><dt>Where</dt><dd>White House hall (air-conditioned), Boat Lagoon Marina, Phuket, at the same venue as Thailand Boat Festival</dd></div>
+        <div><dt>Getting there</dt><dd>9 km from Phuket Town, about 20 minutes by car from the airport</dd></div>
+        <div><dt>Entry</dt><dd data-after="Day passes at the entrance, 100 THB per day. Registered guests enter with the QR code in their confirmation email.">By registration. Final Boarding registration closes on 30 December 2026</dd></div>
+        <div><dt>Organisers</dt><dd>M Vision Public Company Limited, co-organised with Dr. Phongthon Tharachai of PP Richer is Better (phongthon@richerbetter.com)</dd></div>
+      </dl>
+      <a class="fb-link" href="https://www.facebook.com/profile.php?id=61594883987623" target="_blank" rel="noopener"><svg class="fb-i" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path fill="currentColor" d="M24 12.07C24 5.4 18.63 0 12 0S0 5.4 0 12.07C0 18.1 4.39 23.1 10.13 24v-8.44H7.08v-3.49h3.05V9.41c0-3.02 1.79-4.69 4.53-4.69 1.31 0 2.69.24 2.69.24v2.97h-1.51c-1.5 0-1.96.93-1.96 1.88v2.26h3.33l-.53 3.49h-2.8V24C19.61 23.1 24 18.1 24 12.07z"/></svg><span><strong>Follow the expo on Facebook</strong> News of exhibiting developers and projects as they are announced.</span></a>
+    </div>
+    <div class="det-side">
+      <div class="qa">
+        <h3>Do I need a ticket for the property expo?</h3><p data-after="No. One registration covers both events. Day passes at the entrance, 100 THB per day. Registered guests enter with the QR code in their confirmation email.">No. Entry is by registration, and one registration covers both events, whether you register through Phuket Property Expo or Thailand Boat Festival. Final Boarding registration closes on 30 December 2026.</p>
+        <h3>Who will be exhibiting?</h3><p>Developers of luxury villas, branded residences and condominiums, presenting their own projects, together with property agencies and advisers for foreign buyers. Seventeen are confirmed so far: see <a href="#exhibitors">the exhibitors</a>.</p>
+      </div>
+      <div class="brokers">
+        <h3>Property agents and brokers</h3>
+        <p>Register once for the expo and the festival. Your VIP Pass, VIP Passes for your clients, and your introductions on record. Terms shown at registration.</p>
+        <a class="text-link" href="/broker">Broker registration</a>
+      </div>
+    </div>
+  </div>
+</section>
 <section class="exhibit" id="exhibit" aria-labelledby="ex-h">
   <div class="wrap">
     <div class="ex-head">
@@ -215,33 +261,6 @@
     </div>
   </div>
 </section>
-
-<section class="details" aria-labelledby="det-h">
-  <div class="wrap det-grid">
-    <div>
-      <h2 id="det-h">Plan your visit</h2>
-      <dl class="ledger ledger-visit">
-        <div><dt>When</dt><dd>14–17 January 2027, 13:00–19:00 daily</dd></div>
-        <div><dt>Where</dt><dd>White House hall (air-conditioned), Boat Lagoon Marina, Phuket, at the same venue as Thailand Boat Festival</dd></div>
-        <div><dt>Getting there</dt><dd>9 km from Phuket Town, about 20 minutes by car from the airport</dd></div>
-        <div><dt>Entry</dt><dd>By registration. Final Boarding registration closes on 30 December 2026</dd></div>
-        <div><dt>Organisers</dt><dd>M Vision Public Company Limited, co-organised with Dr. Phongthon Tharachai of PP Richer is Better (phongthon@richerbetter.com)</dd></div>
-      </dl>
-      <a class="fb-link" href="https://www.facebook.com/profile.php?id=61594883987623" target="_blank" rel="noopener"><svg class="fb-i" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path fill="currentColor" d="M24 12.07C24 5.4 18.63 0 12 0S0 5.4 0 12.07C0 18.1 4.39 23.1 10.13 24v-8.44H7.08v-3.49h3.05V9.41c0-3.02 1.79-4.69 4.53-4.69 1.31 0 2.69.24 2.69.24v2.97h-1.51c-1.5 0-1.96.93-1.96 1.88v2.26h3.33l-.53 3.49h-2.8V24C19.61 23.1 24 18.1 24 12.07z"/></svg><span><strong>Follow the expo on Facebook</strong> News of exhibiting developers and projects as they are announced.</span></a>
-    </div>
-    <div class="det-side">
-      <div class="qa">
-        <h3>Do I need a ticket for the property expo?</h3><p>No. Entry is by registration, and one registration covers both events, whether you register through Phuket Property Expo or Thailand Boat Festival. Final Boarding registration closes on 30 December 2026.</p>
-        <h3>Who will be exhibiting?</h3><p>Developers of luxury villas, branded residences and condominiums, presenting their own projects, together with property agencies and advisers for foreign buyers. Confirmed so far: Garden Atlas Bayview, SIRINDA Luxury Villa, Yadalong Property, Andaman Asset Solution, Botanica Condominium, Goshen Lake &amp; SMD Estate, Christie's International Real Estate Thailand, Property at Phuket, Boat Pattana, Siam Legal, Oasis Dream House, 3D Relax House, Sun Moon Engineering, Yoqopody Gallery, Sonos Libra / Aura Visual (VOID), SOLE MIO Residences and Thai Seaplane Lounge. More are added as exhibitors confirm.</p>
-      </div>
-      <div class="brokers">
-        <h3>Property agents and brokers</h3>
-        <p>Register once for the expo and the festival. Your VIP Pass, VIP Passes for your clients, and your introductions on record. Terms shown at registration.</p>
-        <a class="text-link" href="/broker">Broker registration</a>
-      </div>
-    </div>
-  </div>
-</section>
 </main>
 
 <footer class="foot">
@@ -249,7 +268,7 @@
     <div class="foot-brand">
       <img src="/property/assets/logo-horizontal-reversed.svg" alt="Phuket Property Expo" width="198" height="40" loading="lazy">
       <p>1st edition, 14–17 January 2027, at <a href="/">Thailand Boat Festival 2027</a>, Boat Lagoon Marina, Phuket.</p>
-      <a class="btn btn-plaque" href="/property/finalboarding">Reserve your Final Boarding pass</a>
+      <a class="btn btn-plaque" data-after-hide href="/property/finalboarding">Reserve your Final Boarding pass</a>
     </div>
     <div>
       <h2>Organised by</h2>
@@ -270,8 +289,28 @@
   </div>
 </footer>
 <div class="dock" id="dock" hidden>
-  <a class="dock-a dock-primary" href="/property/finalboarding">Reserve your pass</a>
-  <a class="dock-a" href="#exhibit">Exhibit</a>
+  <a class="dock-a dock-primary" href="/property/finalboarding" data-after-href="#plan" data-after="Plan your visit">Reserve your pass</a>
+  <a class="dock-a" href="#exhibitors">Exhibitors</a>
 </div>
+<script>
+(function(){
+ if(Date.now()>=Date.parse('2026-12-30T17:00:00Z')){
+  document.querySelectorAll('[data-after-hide]').forEach(function(e){e.style.display='none'});
+  document.querySelectorAll('[data-after]').forEach(function(e){e.innerHTML=e.getAttribute('data-after')});
+  document.querySelectorAll('[data-after-href]').forEach(function(e){e.setAttribute('href',e.getAttribute('data-after-href'))});
+ }
+ if(!document.documentElement.classList.contains('festive'))return;
+ var h=document.querySelector('.arrival');if(!h)return;var bar=h.querySelector('.bar');h.style.setProperty('--fxt',(bar?bar.offsetHeight:84)+'px');
+ var L=document.createElement('div');L.className='fx fx-lights';L.setAttribute('aria-hidden','true');
+ var cols=['#f6e3b0','#c0492b','#c9a56a','#2f8f6b'],n=Math.max(10,Math.round(window.innerWidth/46));
+ for(var i=0;i<n;i++){var b=document.createElement('span');b.style.left=((i+.5)/n*100)+'%';b.style.setProperty('--c',cols[i%4]);b.style.setProperty('--d',(-(i*37%32)/10)+'s');L.appendChild(b)}
+ var S=document.createElement('div');S.className='fx fx-snow';S.setAttribute('aria-hidden','true');
+ var m=window.innerWidth<700?10:20;
+ for(var j=0;j<m;j++){var f=document.createElement('span');f.style.left=((j*53+7)%100)+'%';f.style.setProperty('--s',(2+j%3)+'px');f.style.setProperty('--t',(11+(j*7)%9)+'s');f.style.setProperty('--d',(-(j*13)%17)+'s');f.style.setProperty('--x',((j%2?1:-1)*(10+j%4*8))+'px');S.appendChild(f)}
+ var T=document.createElement('div');T.className='fx fx-tree';T.setAttribute('aria-hidden','true');T.innerHTML='<svg viewBox="0 0 120 150" xmlns="http://www.w3.org/2000/svg"><rect x="53" y="126" width="14" height="18" fill="#6b4a2b"/><path d="M60 18 92 62H74l26 34H80l28 34H12l28-34H20l26-34H28z" fill="#1f5c58" stroke="#163f3c" stroke-width="2" stroke-linejoin="round"/><path class="star" d="M60 2l3.6 8 8.6 1-6.4 5.8 1.8 8.6L60 21l-7.6 4.4 1.8-8.6L47.8 11l8.6-1z" fill="#f6e3b0" stroke="#c9a56a" stroke-width="1"/><g><circle class="bulb" cx="52" cy="50" r="3.6" fill="#f6e3b0"/><circle class="bulb" cx="70" cy="58" r="3.6" fill="#c0492b"/><circle class="bulb" cx="44" cy="80" r="3.6" fill="#c0492b"/><circle class="bulb" cx="62" cy="84" r="3.6" fill="#f6e3b0"/><circle class="bulb" cx="80" cy="90" r="3.6" fill="#c9a56a"/><circle class="bulb" cx="34" cy="116" r="3.6" fill="#c9a56a"/><circle class="bulb" cx="54" cy="112" r="3.6" fill="#c0492b"/><circle class="bulb" cx="74" cy="118" r="3.6" fill="#f6e3b0"/><circle class="bulb" cx="92" cy="122" r="3.6" fill="#c0492b"/></g></svg>';
+ var G=document.createElement('p');G.className='fx fx-greet';G.innerHTML='<i>✦</i>Season&rsquo;s greetings from Phuket';
+ var w=h.querySelector('.walk');h.insertBefore(S,w.nextSibling);h.appendChild(L);h.appendChild(T);h.appendChild(G);
+})();
+</script>
 </body>
 </html>
