@@ -70,13 +70,13 @@
 # The 3D walkthrough shows the superseded 52-booth layout (Oct 2026). Files stay in the repo; visitors go to the current plan.
 [[redirects]]
   from = "/property/3d/*"
-  to = "/property/#exhibit"
+  to = "/property/exhibit/"
   status = 302
   force = true
 
 [[redirects]]
   from = "/property/3d"
-  to = "/property/#exhibit"
+  to = "/property/exhibit/"
   status = 302
   force = true
 
@@ -410,6 +410,30 @@
 [[redirects]]
   from = "https://propertyexpophuket.com/th/*"
   to = "https://www.thailandboatfestival.com/property/th/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://propertyexpophuket.com/exhibit"
+  to = "https://www.thailandboatfestival.com/property/exhibit/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://www.propertyexpophuket.com/exhibit"
+  to = "https://www.thailandboatfestival.com/property/exhibit/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "http://propertyexpophuket.com/exhibit"
+  to = "https://www.thailandboatfestival.com/property/exhibit/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "http://www.propertyexpophuket.com/exhibit"
+  to = "https://www.thailandboatfestival.com/property/exhibit/"
   status = 301
   force = true
 
