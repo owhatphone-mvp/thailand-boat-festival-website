@@ -340,27 +340,17 @@ p{margin:0 0 1em;max-width:68ch}
 .festive .fx-snow span{position:absolute;top:-12px;width:var(--s);height:var(--s);border-radius:50%;background:#f6e3b0;opacity:0;animation:fxFall var(--t) linear infinite;animation-delay:var(--d)}
 .festive .fx-greet{display:block;position:absolute;right:var(--gut);top:calc(var(--fxt,84px) + 40px);z-index:1;margin:0;font-size:.8125rem;letter-spacing:.14em;text-transform:uppercase;color:#f6e3b0;background:rgba(16,39,43,.72);padding:7px 12px}
 .festive .fx-greet i{font-style:normal;color:var(--brass-l);margin-right:8px;display:inline-block;animation:fxPulse 2.6s ease-in-out infinite}
-.festive .fx-tree{display:block;position:absolute;right:5%;bottom:84px;width:96px;z-index:1;pointer-events:none}
-.festive .fx-tree svg{display:block;width:100%;height:auto;overflow:visible}
-.festive .fx-tree .bulb{animation:fxTwinkle 2.8s ease-in-out infinite}
-.festive .fx-tree .bulb:nth-of-type(2n){animation-delay:-1.1s}
-.festive .fx-tree .bulb:nth-of-type(3n){animation-delay:-1.9s}
-.festive .fx-tree .star{transform-origin:60px 14px;animation:fxPulse 2.6s ease-in-out infinite}
 @keyframes fxTwinkle{0%,100%{opacity:1}50%{opacity:.35}}
 @keyframes fxPulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.55;transform:scale(.85)}}
 @keyframes fxFall{0%{transform:translate3d(0,0,0);opacity:0}10%{opacity:.7}85%{opacity:.45}100%{transform:translate3d(var(--x),640px,0);opacity:0}}
-@media (max-width:860px){.festive .fx-tree{width:58px;right:12px;bottom:auto;top:calc(var(--fxt,84px) + 30px)}.festive .fx-greet{right:auto;left:var(--gut);font-size:.68rem;letter-spacing:.1em;max-width:calc(100% - 100px)}}
-@media (prefers-reduced-motion:reduce){.festive .fx-lights span,.festive .fx-tree .bulb,.festive .fx-tree .star,.festive .fx-greet i{animation:none}.festive .fx-snow{display:none}}
+@media (max-width:860px){.festive .fx-greet{right:auto;left:var(--gut);font-size:.68rem;letter-spacing:.1em;max-width:calc(100% - 100px)}}
+@media (prefers-reduced-motion:reduce){.festive .fx-lights span,.festive .fx-snow{display:none}}
 
-/* Santa walking the hall + larger lit tree (festive only) */
-.festive .fx-tree{width:150px;right:7%;bottom:auto;top:calc(var(--fy,560px) - 188px);z-index:1}
-.festive .fx-walk{display:block;position:absolute;left:var(--wx,46%);top:calc(var(--fy,560px) - 146px);width:104px;z-index:1;pointer-events:none;animation:fxWalk var(--wt,26s) linear infinite}
-.festive .fx-walk svg{display:block;width:100%;height:auto;overflow:visible;animation:fxStep .5s ease-in-out infinite alternate}
-.festive .fx-walk .legA{transform-origin:34px 78px;animation:fxLeg .5s ease-in-out infinite alternate}
-.festive .fx-walk .legB{transform-origin:46px 78px;animation:fxLeg .5s ease-in-out infinite alternate-reverse}
-.festive .fx-walk .arm{transform-origin:44px 50px;animation:fxLeg .5s ease-in-out infinite alternate-reverse}
-@keyframes fxWalk{0%{transform:translateX(0) scaleX(1)}48%{transform:translateX(var(--wd,300px)) scaleX(1)}50%{transform:translateX(var(--wd,300px)) scaleX(-1)}98%{transform:translateX(0) scaleX(-1)}100%{transform:translateX(0) scaleX(1)}}
-@keyframes fxStep{from{transform:translateY(0)}to{transform:translateY(-3px)}}
-@keyframes fxLeg{from{transform:rotate(-16deg)}to{transform:rotate(16deg)}}
-@media (max-width:860px){.festive .fx-tree{width:84px;right:10px;bottom:auto;top:calc(var(--fy,520px) - 106px)}.festive .fx-walk{width:50px;top:calc(var(--fy,520px) - 70px)}}
-@media (prefers-reduced-motion:reduce){.festive .fx-walk,.festive .fx-walk svg,.festive .fx-walk .legA,.festive .fx-walk .legB,.festive .fx-walk .arm{animation:none}}
+/* open-aisle hall picture; Santa and the lit tree are in the festive version of the picture */
+@media (min-width:961px){.walk picture{width:120%}.walk picture img{object-position:0 50%}}
+.festive .walk .hall-hero{animation:none}
+.festive .fx-bulbs{display:block;position:absolute;inset:0;pointer-events:none;overflow:hidden}
+.festive .fx-bulbs span{position:absolute;width:var(--b,9px);height:var(--b,9px);margin:calc(var(--b,9px)/-2) 0 0 calc(var(--b,9px)/-2);border-radius:50%;background:radial-gradient(circle,#fffbe8 0 22%,var(--c) 45%,transparent 72%);box-shadow:0 0 calc(var(--b,9px)*1.3) calc(var(--b,9px)*.25) var(--c);animation:fxBulb 1.8s ease-in-out infinite;animation-delay:var(--d)}
+@keyframes fxBulb{0%,100%{opacity:0;transform:scale(.6)}50%{opacity:1;transform:scale(1.15)}}
+@media (prefers-reduced-motion:reduce){.festive .fx-bulbs span{animation:none;opacity:.7}}
+@media (max-width:960px) and (max-aspect-ratio:9/10){.festive .walk{height:72vh;height:72svh}.festive .walk picture img{object-position:50% 65%}}
