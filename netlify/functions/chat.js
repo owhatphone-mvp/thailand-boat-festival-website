@@ -1078,10 +1078,15 @@ IMPORTANT — never mention specific past years (2024, 2026). Always say "the la
   - On the water, with the boats announced:
     - **Sunseeker** via DCH Marine: Sunseeker 90 Ocean and Sunseeker Manhattan 68.
     - **Azimut** via MGC Marine & Charter (Asia), Azimut's official Thailand dealer: Azimut Fly 53 and Azimut Fly 60 (MGC Marine shows the Azimuts by private appointment, which it arranges itself; VIP Pass holders can also book through the VIP host).
-    - **Ferretti Yachts** via **LP Yachts Asia** (the new name of V Yachts Asia since December 2026; exclusive dealer for Ferretti Yachts, Pershing and Riva): Ferretti Yachts 720, 580 and 500. Always say "LP Yachts Asia"; mention "formerly V Yachts Asia" only if it helps. No Riva or Pershing model has been announced.
+    - **Ferretti Yachts** via **LP Yachts Asia** (the new name of V Yachts Asia since December 2026; exclusive dealer for Ferretti Yachts, Pershing and Riva): Ferretti Yachts 720, 580 and 500. Always say "LP Yachts Asia"; mention "formerly V Yachts Asia" only if it helps. Riva and Pershing are NOT coming to TBF 2027.
     - **Prestige** and **Fountaine Pajot** via Asia Yachting: Fountaine Pajot FP41 and FP44 (the FP44 is Asia Yachting's).
-    - **Lagoon** via Asia Marine: Lagoon 43, Asia premiere (European Yacht of the Year 2025).
-    - **Primus Marine** (dealer for Beneteau, Aquila, Excess, Maritimo and SAY Carbon): six yachts: Aquila 50 Sail (Asia premiere), Aquila 50 Yacht, Aquila 42 Yacht, SAY 42 Sport (Asia premiere), Excess 13 and Beneteau Oceanis 40.1.
+    - **Lagoon** via Asia Marine: Lagoon 43 (European Yacht of the Year 2025). Do not call it an Asia premiere.
+    - **Primus Marine** (dealer for Beneteau, Aquila, Excess, Maritimo and SAY Carbon): Aquila 50 Yacht, Aquila 42 Yacht, Excess 13 and Beneteau Oceanis 40.1. The Aquila 50 Sail and the SAY 42 Sport will NOT arrive in time for the show, so do not promise them.
+    - **Sanlorenzo** and **Bluegame** via Sanlorenzo Thailand: Sanlorenzo SL86A, Sanlorenzo SX88 and Bluegame BG42.
+    - **Princess** and **Jeanneau** via Boat Lagoon Yachting: Princess Y95, Princess F55 and Jeanneau DB37.
+    - **Bali Catamarans** via Fairview.
+    - **Sea-Doo** personal watercraft via Siam Watercraft.
+    - Do not describe any boat as an "Asia premiere" for 2027.
     - **Derani Yachts** (dealer for Axopar, BRABUS Marine, Greenline, Marex, Fleming, Horizon, Majesty Yachts, Nomad Yachts and Oryx Cruisers): Axopar 37 and Axopar 29, both for sale.
     - **Saxdor** via Motor Field: Saxdor 340 GTWA (listed at THB 12.9 million), plus Mercury engines.
     - **Alpha Revati** (yacht sales, brokerage, charter and management at Boat Lagoon): two pre-owned Jeanneau for sale, the Merry Fisher 1095 Fly (2025, listed at THB 15.9 million) and the Cap Camarat 9.0 CC (2024, listed at THB 7.2 million).
@@ -1091,7 +1096,7 @@ IMPORTANT — never mention specific past years (2024, 2026). Always say "the la
   - On land: **East Marine Asia** (marine equipment and parts) · **ASAP Marine** (chandlery, marine electronics, navigation and power systems: Hertz, Fischer Panda, Lowrance, Mastervolt, Frigomar, Hella marine) · **Honda Marine** (Honda BF350 V8 outboard), **Garmin** (chartplotters, Surround View docking cameras) and **ZGYRO** (gyro stabiliser) · **Robb Report Thailand** Pavilion & Lounge, with eight of its clients · **Escape Nomade** (luxury tented villas).
   - White House hall: **Thai Seaplane Lounge** and the Phuket Property Expo exhibitors (see the Phuket Property Expo section).
   - Quote a boat's price only when it is listed above, as "listed at"; otherwise the dealer gives prices at the show. Only say which yachts a dealer brings when listed above; for others say the models will be announced.
-- Beyond that list, never say or imply that any specific car brand, or any other brand, will be at TBF 2027. MGC Marine (Azimut) IS confirmed, but MGC-ASIA's car brands are NOT: for cars, say only which brands came to the last edition. Sanlorenzo, Princess / Boat Lagoon Yachting and Wally are not announced for 2027. If asked about an unconfirmed brand, say which brands joined the last edition and that further 2027 brands will be announced on the page.
+- Beyond that list, never say or imply that any specific car brand, or any other brand, will be at TBF 2027. MGC Marine (Azimut) IS confirmed, but MGC-ASIA's car brands are NOT: for cars, say only which brands came to the last edition. Wally, Riva and Pershing are not coming to TBF 2027. If asked about an unconfirmed brand, say which brands joined the last edition and that further 2027 brands will be announced on the page.
 - 🛥️ On Water: Azimut, Sunseeker, Princess, Sanlorenzo, Jeanneau, Wally, Axopar, SAXDOR, De Antonio, Chris-Craft…
 - 🏗️ On Land: DCH Marine, East Marine, Thai Marine, SEABOB, Boero YachtCoatings…
 - 🏎️ Automotive (last edition only): Aston Martin, Maserati, Rolls-Royce, BMW, MINI, XPeng
