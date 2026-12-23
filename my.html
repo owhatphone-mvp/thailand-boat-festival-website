@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex">
+<title>My VIP Pass sales · Thailand Boat Festival 2027</title>
+<link rel="icon" type="image/png" href="/images/cropped-log-01-90x56.png">
+<style>
+:root{--sea:#0a2530;--foam:#f7f9f6;--contour:#9dc0c7;--buoy:#e04a1f}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;display:grid;place-items:center;background:var(--sea);color:var(--foam);font-family:"Helvetica Neue",Arial,"Noto Sans Thai",sans-serif;padding:24px 16px;text-align:center}
+main{width:100%;max-width:420px}
+img{height:56px;width:auto;margin:0 auto 28px;display:block}
+h1{font-size:1.3rem;margin:0;overflow-wrap:anywhere}
+.n{font-size:7rem;font-weight:700;line-height:1;margin:20px 0 10px;font-variant-numeric:tabular-nums}
+p{margin:0 0 4px;line-height:1.6}
+.s{color:var(--contour);font-size:.9rem}
+.link{margin:28px 0 12px;padding:12px;border:1px solid rgba(247,249,246,.3);overflow-wrap:anywhere}
+button{font:inherit;font-weight:600;width:100%;min-height:48px;border:0;background:var(--buoy);color:#fff;cursor:pointer}
+#upd{margin-top:20px}
+</style>
+</head>
+<body>
+<main>
+  <img src="/images/cropped-log-01.png" alt="Thailand Boat Festival">
+  <h1 id="code">–</h1>
+  <div class="n" id="paid">–</div>
+  <p>VIP Passes sold through your link</p>
+  <p class="s" lang="th">บัตร VIP ที่ขายได้ผ่านลิงก์ของคุณ</p>
+  <div id="share" hidden>
+    <p class="link" id="link"></p>
+    <button id="copy" type="button">Copy my link · คัดลอกลิงก์</button>
+  </div>
+  <p class="s" id="upd" role="status"></p>
+</main>
+<script>
+(() => {
+  const $ = (id) => document.getElementById(id);
+  const m = location.pathname.match(/^\/my\/([A-Za-z0-9_-]{1,40})\/?$/);
+  if (!m) { $("code").textContent = "Name not found in this link · ไม่พบชื่อในลิงก์"; return; }
+  const code = m[1].toLowerCase();
+  const link = "https://thailandboatfestival.com/go/" + code;
+  $("code").textContent = code;
+  $("link").textContent = link.replace("https://", "");
+  $("share").hidden = false;
+  $("copy").onclick = async () => {
+    try { await navigator.clipboard.writeText(link); $("copy").textContent = "Copied · คัดลอกแล้ว"; }
+    catch { prompt("Copy this link · คัดลอกลิงก์นี้", link); }
+  };
+  async function load() {
+    try {
+      const d = await (await fetch("/.netlify/functions/my-stats?code=" + encodeURIComponent(code))).json();
+      if (!d.ok) throw 0;
+      $("paid").textContent = d.paid;
+      const o = { day: "numeric", month: "short", hour: "2-digit", minute: "2-digit", timeZone: "Asia/Bangkok" };
+      $("upd").textContent = "Updated " + new Date(d.updatedAt).toLocaleString("en-GB", o) + " (Phuket time) · อัปเดตทุก 5 นาที";
+    } catch {
+      $("upd").textContent = "Sales count is not available right now. Your link still works. · ยังดูยอดไม่ได้ตอนนี้ แต่ลิงก์ใช้ขายได้ตามปกติ";
+    }
+  }
+  load(); setInterval(load, 300000);
+})();
+</script>
+</body>
+</html>

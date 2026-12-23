@@ -637,6 +637,12 @@
   status = 302
   force = true
 
+# Sellers check their own VIP Pass count: /my/<name>
+[[redirects]]
+  from = "/my/*"
+  to = "/my.html"
+  status = 200
+
 [[redirects]]
   from = "/vip"
   to = "https://luma.com/thailand-a0ah"
