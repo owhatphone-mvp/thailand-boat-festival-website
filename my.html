@@ -54,7 +54,7 @@ button{font:inherit;font-weight:600;width:100%;min-height:48px;border:0;backgrou
       if (!d.ok) throw 0;
       $("paid").textContent = d.paid;
       const o = { day: "numeric", month: "short", hour: "2-digit", minute: "2-digit", timeZone: "Asia/Bangkok" };
-      $("upd").textContent = "Updated " + new Date(d.updatedAt).toLocaleString("en-GB", o) + " (Phuket time) · อัปเดตทุก 5 นาที";
+      $("upd").textContent = "Updated " + new Date(d.updatedAt).toLocaleString("en-GB", o) + " (Phuket time) · อัปเดตวันละ 2 รอบ เช้าและเย็น";
     } catch {
       $("upd").textContent = "Sales count is not available right now. Your link still works. · ยังดูยอดไม่ได้ตอนนี้ แต่ลิงก์ใช้ขายได้ตามปกติ";
     }

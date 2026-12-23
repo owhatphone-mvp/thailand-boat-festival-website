@@ -1,52 +1,37 @@
 // VIP Pass seller stats for /my/<name>: how many paid VIP Passes came through /go/<name>.
-// Returns counts only, never buyer details. The Luma key lives in the Netlify env var LUMA_TBF_KEY.
-const EVENT_ID = 'evt-08TLKnKqEGEcBhl';
-const TTL_MS = 5 * 60 * 1000;
-let cache = null; // { at, counts }
+// POST: the TBF registration sync (tbf_luma_sync.py -> vip_sellers_push.py) sends {counts:{name:n}},
+//       using the same shared secret as vip-invite.js. No Luma key and no buyer details reach this site.
+// GET ?code=<name>: returns that seller's count only.
+import crypto from 'node:crypto';
+import { getStore } from '@netlify/blobs';
 
-async function loadCounts(key) {
-  const counts = {};
-  let cursor = '';
-  for (let page = 0; page < 40; page++) {
-    const q = new URLSearchParams({ event_api_id: EVENT_ID, approval_status: 'approved', pagination_limit: '100' });
-    if (cursor) q.set('pagination_cursor', cursor);
-    const r = await fetch(`https://public-api.luma.com/v1/event/get-guests?${q}`, {
-      headers: { 'x-luma-api-key': key, accept: 'application/json', 'user-agent': 'tbf-site/1.0 (M Vision)' }
-    });
-    if (!r.ok) throw new Error(`luma ${r.status}`);
-    const d = await r.json();
-    for (const e of d.entries || []) {
-      const g = e.guest || e;
-      const src = String(g.utm_source || '').toLowerCase();
-      if (!src) continue;
-      const paid = (g.event_tickets || []).filter((t) => t.is_captured && t.amount > 0).length;
-      if (paid) counts[src] = (counts[src] || 0) + paid;
-    }
-    if (!d.has_more) return counts;
-    cursor = d.next_cursor;
-  }
-  throw new Error('too many pages');
-}
+const SECRET_SHA256 = '5d9ab61bb437295524073ef2871a4223ce4e1037573eec9ec4507bebfa0ee688';
+const NAME = /^[a-z0-9_-]{1,40}$/;
+const json = (status, body) => new Response(JSON.stringify(body), {
+  status, headers: { 'Content-Type': 'application/json', 'Cache-Control': 'no-store' }
+});
 
-export async function handler(event) {
-  const out = (statusCode, body) => ({
-    statusCode,
-    headers: { 'Content-Type': 'application/json', 'Cache-Control': 'no-store' },
-    body: JSON.stringify(body)
-  });
-  const code = String(event.queryStringParameters?.code || '').toLowerCase();
-  if (!/^[a-z0-9_-]{1,40}$/.test(code)) return out(400, { ok: false, error: 'code' });
-  const key = process.env.LUMA_TBF_KEY;
-  if (!key) return out(503, { ok: false, error: 'setup' });
-  let stale = false;
-  if (!cache || Date.now() - cache.at > TTL_MS) {
-    try {
-      cache = { counts: await loadCounts(key), at: Date.now() };
-    } catch (err) {
-      console.error('[my-stats]', err.message);
-      if (!cache) return out(502, { ok: false, error: 'source' });
-      stale = true;
+export default async (req) => {
+  const store = getStore({ name: 'vip-sellers', consistency: 'strong' });
+
+  if (req.method === 'POST') {
+    const given = req.headers.get('x-vip-invite-secret') || '';
+    const hash = crypto.createHash('sha256').update(given).digest('hex');
+    if (!given || !crypto.timingSafeEqual(Buffer.from(hash), Buffer.from(SECRET_SHA256))) return json(401, { ok: false, error: 'auth' });
+    let b; try { b = await req.json(); } catch { return json(400, { ok: false, error: 'json' }); }
+    if (!b || typeof b.counts !== 'object' || !b.counts || Array.isArray(b.counts)) return json(400, { ok: false, error: 'counts' });
+    const counts = {};
+    for (const [k, v] of Object.entries(b.counts).slice(0, 500)) {
+      if (NAME.test(k) && Number.isInteger(v) && v >= 0) counts[k] = v;
     }
+    await store.setJSON('counts', { counts, at: Date.now() });
+    return json(200, { ok: true, sellers: Object.keys(counts).length });
   }
-  return out(200, { ok: true, code, paid: cache.counts[code] || 0, updatedAt: cache.at, stale });
-}
+
+  if (req.method !== 'GET') return json(405, { ok: false, error: 'method' });
+  const code = (new URL(req.url).searchParams.get('code') || '').toLowerCase();
+  if (!NAME.test(code)) return json(400, { ok: false, error: 'code' });
+  const d = await store.get('counts', { type: 'json' });
+  if (!d) return json(503, { ok: false, error: 'setup' });
+  return json(200, { ok: true, code, paid: Object.hasOwn(d.counts, code) ? d.counts[code] : 0, updatedAt: d.at });
+};
