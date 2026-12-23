@@ -21,7 +21,7 @@ const T = {
       cars: "You mentioned luxury cars. The festival brings yachts together with fine cars and lifestyle, and if you'd like to step aboard a few yachts while you're there, we can arrange the viewings for you."
     },
     partOf: 'That is part of our VIP Pass, together with:',
-    list: ['Private yacht viewings with a VIP host: advance booking only, first come, first served. We email you the booking link', 'Reserved seating in the VIP Lounge by the water', 'VIP entrance, a TBF 2027 VIP gift, and entry all four days'],
+    list: ['Private yacht viewings with a VIP host: advance booking only, first come, first served. We email you the booking link', 'Seating in the VIP Lounge by the water', 'VIP entrance, a TBF 2027 VIP gift, and entry all four days'],
     price: 'The VIP Pass is still at its <b>Early Bird price of 3,900 THB (incl. VAT) until 31 December</b>, then 5,500 THB. Passes are limited.',
     btn: 'Get Your VIP Pass',
     reply: "Or simply reply to this email and tell us which yachts you'd like to see. We'll take it from there.",
