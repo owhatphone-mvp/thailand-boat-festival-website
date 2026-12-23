@@ -624,6 +624,19 @@
   to = "/sand-admin.html"
   status = 200
 
+# VIP Pass seller links: /go/<name> -> VIP ticket page, name kept as utm_source
+[[redirects]]
+  from = "/go/:seller"
+  to = "https://luma.com/thailand-a0ah?utm_source=:seller&utm_medium=share&utm_campaign=aff"
+  status = 302
+  force = true
+
+[[redirects]]
+  from = "/go"
+  to = "https://luma.com/thailand-a0ah"
+  status = 302
+  force = true
+
 [[redirects]]
   from = "/vip"
   to = "https://luma.com/thailand-a0ah"
