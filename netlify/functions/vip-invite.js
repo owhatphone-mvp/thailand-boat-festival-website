@@ -21,7 +21,7 @@ const T = {
       cars: "You mentioned luxury cars. The festival brings yachts together with fine cars and lifestyle, and if you'd like to step aboard a few yachts while you're there, we can arrange the viewings for you."
     },
     partOf: 'That is part of our VIP Pass, together with:',
-    list: ['Private yacht viewings, booked in advance: a VIP host takes you aboard', 'Reserved seating in the VIP Lounge by the water', 'VIP entrance, a TBF 2027 VIP gift, and entry all four days'],
+    list: ['Private yacht viewings with a VIP host: advance booking only, first come, first served. We email you the booking link', 'Reserved seating in the VIP Lounge by the water', 'VIP entrance, a TBF 2027 VIP gift, and entry all four days'],
     price: 'The VIP Pass is still at its <b>Early Bird price of 3,900 THB (incl. VAT) until 31 December</b>, then 5,500 THB. Passes are limited.',
     btn: 'Get Your VIP Pass',
     reply: "Or simply reply to this email and tell us which yachts you'd like to see. We'll take it from there.",
@@ -38,7 +38,7 @@ const T = {
       cars: 'เห็นว่าคุณสนใจรถยนต์หรู ในงานมีทั้งเรือยอชท์ รถหรู และไลฟ์สไตล์อยู่ด้วยกัน ถ้าอยากขึ้นชมเรือสักลำระหว่างเดินงาน ทีมงานนัดให้ได้ค่ะ'
     },
     partOf: 'บริการนี้อยู่ในบัตร VIP ซึ่งมี:',
-    list: ['ชมเรือแบบ private viewing มี VIP host พาขึ้นชม (ต้องจองล่วงหน้า)', 'ที่นั่งใน VIP Lounge ริมน้ำ', 'ทางเข้า VIP ของที่ระลึก VIP TBF 2027 และเข้างานได้ทั้ง 4 วัน'],
+    list: ['ชมเรือแบบ private viewing มี VIP host พาขึ้นชม จองล่วงหน้าเท่านั้น จองก่อนได้ก่อน ส่งลิงก์จองให้ทางอีเมล', 'ที่นั่งใน VIP Lounge ริมน้ำ', 'ทางเข้า VIP ของที่ระลึก VIP TBF 2027 และเข้างานได้ทั้ง 4 วัน'],
     price: 'ตอนนี้บัตร VIP ยังเป็น<b>ราคา Early Bird 3,900 บาท (รวม VAT) ถึง 31 ธ.ค. นี้</b> จากนั้น 5,500 บาท จำนวนจำกัด',
     btn: 'ซื้อบัตร VIP',
     reply: 'หรือตอบกลับอีเมลนี้ บอกเราว่าอยากชมเรือแบบไหน ทีมงานจะดูแลต่อให้ค่ะ',
